@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "firstPerson": true,
+  "quickPortfolio": true,
+  "avatarRequested": false,
+  "mouseControl": "pointer-lock",
+  "audioStarted": true,
+  "fullRoute": true,
+  "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\browser",
+  "movement": {
+    "before": "-0.00, 0.90, 8.00",
+    "after": "0.00, 0.90, 5.09"
+  },
+  "errors": [],
+  "checks": [
+    "Mission opening and title",
+    "Quick Portfolio before starting, including three projects and resume response",
+    "Narrow Quick Portfolio layout",
+    "Quick Portfolio freezes held-input movement",
+    "Quick Portfolio returns to journal and pause dialog with focus",
+    "Professional access after controlled webglcontextlost event",
+    "Existing full keyboard route, cipher, recovery and saves",
+    "First-person eye, no avatar request, pointer lock and sound startup"
+  ]
+}

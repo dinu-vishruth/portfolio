@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Idle",
+    "sourceClip": "Idle_Loop",
+    "duration": 2.5,
+    "referenceSpeed": 0.0,
+    "referenceSpeedMethod": "measured source root distance / duration, scaled by target/source pelvis height",
+    "strideLength": 0.0,
+    "sourceRootDistance": 0.0,
+    "phaseOffsetFrames": 0,
+    "loop": true,
+    "source": "Quaternius Universal Animation Library Standard CC0"
+  },
+  {
+    "name": "Walk",
+    "sourceClip": "Walk_Loop",
+    "duration": 1.3333333333333333,
+    "referenceSpeed": 1.0545939751883564,
+    "referenceSpeedMethod": "estimated from twice mean fore-aft ankle excursion / cycle duration (in-place source); target/source pelvis scale",
+    "strideLength": 1.4061253002511418,
+    "sourceRootDistance": 0.0,
+    "phaseOffsetFrames": 0,
+    "loop": true,
+    "source": "Quaternius Universal Animation Library Standard CC0"
+  },
+  {
+    "name": "Jog",
+    "sourceClip": "Jog_Fwd_Loop",
+    "duration": 0.9333333333333333,
+    "referenceSpeed": 2.5784457204485456,
+    "referenceSpeedMethod": "estimated from twice mean fore-aft ankle excursion / cycle duration (in-place source); target/source pelvis scale",
+    "strideLength": 2.406549339085309,
+    "sourceRootDistance": 0.0,
+    "phaseOffsetFrames": 0,
+    "loop": true,
+    "source": "Quaternius Universal Animation Library Standard CC0"
+  },
+  {
+    "name": "Sprint",
+    "sourceClip": "Sprint_Loop",
+    "duration": 0.6666666666666666,
+    "referenceSpeed": 3.3965649289294357,
+    "referenceSpeedMethod": "estimated from twice mean fore-aft ankle excursion / cycle duration (in-place source); target/source pelvis scale",
+    "strideLength": 2.26437661928629,
+    "sourceRootDistance": 0.0,
+    "phaseOffsetFrames": 19,
+    "loop": true,
+    "source": "Quaternius Universal Animation Library Standard CC0"
+  },
+  {
+    "name": "Inspect",
+    "sourceClip": "Interact",
+    "duration": 2.0,
+    "referenceSpeed": 0.0,
+    "referenceSpeedMethod": "measured source root distance / duration, scaled by target/source pelvis height",
+    "strideLength": 0.0,
+    "sourceRootDistance": 0.0,
+    "phaseOffsetFrames": 0,
+    "loop": false,
+    "source": "Quaternius Universal Animation Library Standard CC0"
+  },
+  {
+    "name": "PickUp",
+    "sourceClip": "PickUp_Table",
+    "duration": 0.8333333333333334,
+    "referenceSpeed": 0.0,
+    "referenceSpeedMethod": "measured source root distance / duration, scaled by target/source pelvis height",
+    "strideLength": 0.0,
+    "sourceRootDistance": 0.0,
+    "phaseOffsetFrames": 0,
+    "loop": false,
+    "source": "Quaternius Universal Animation Library Standard CC0"
+  },
+  {
+    "name": "JumpStart",
+    "sourceClip": "Jump_Start",
+    "duration": 1.3333333333333333,
+    "referenceSpeed": 0.0,
+    "referenceSpeedMethod": "measured source root distance / duration, scaled by target/source pelvis height",
+    "strideLength": 0.0,
+    "sourceRootDistance": 0.0,
+    "phaseOffsetFrames": 0,
+    "loop": false,
+    "source": "Quaternius Universal Animation Library Standard CC0"
+  },
+  {
+    "name": "Jump",
+    "sourceClip": "Jump_Loop",
+    "duration": 2.5,
+    "referenceSpeed": 0.0,
+    "referenceSpeedMethod": "measured source root distance / duration, scaled by target/source pelvis height",
+    "strideLength": 0.0,
+    "sourceRootDistance": 0.0,
+    "phaseOffsetFrames": 0,
+    "loop": true,
+    "source": "Quaternius Universal Animation Library Standard CC0"
+  },
+  {
+    "name": "Land",
+    "sourceClip": "Jump_Land",
+    "duration": 1.2666666666666666,
+    "referenceSpeed": 0.0,
+    "referenceSpeedMethod": "measured source root distance / duration, scaled by target/source pelvis height",
+    "strideLength": 0.0,
+    "sourceRootDistance": 0.0,
+    "phaseOffsetFrames": 0,
+    "loop": false,
+    "source": "Quaternius Universal Animation Library Standard CC0"
+  },
+  {
+    "name": "Mechanical",
+    "sourceClip": "Push_Loop",
+    "duration": 2.6666666666666665,
+    "referenceSpeed": 0.0,
+    "referenceSpeedMethod": "measured source root distance / duration, scaled by target/source pelvis height",
+    "strideLength": 0.0,
+    "sourceRootDistance": 0.0,
+    "phaseOffsetFrames": 0,
+    "loop": true,
+    "source": "Quaternius Universal Animation Library Standard CC0"
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "name": "forgotten-citadel-v3",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort --configLoader native",
+    "build": "tsc -b && vite build --configLoader native",
+    "preview": "vite preview --host 127.0.0.1 --port 5174 --strictPort --configLoader native",
+    "test": "npm run test:core && npm run test:physics",
+    "test:core": "node --test tests/core.test.mjs tests/legacy.test.mjs tests/portfolio.test.mjs tests/mission.test.mjs tests/traversal.test.mjs tests/interactions.test.mjs tests/guidance.test.mjs tests/visuals.test.mjs tests/mechanism.test.mjs tests/route-puzzles.test.mjs tests/camera.test.mjs tests/animation.test.mjs tests/effort.test.mjs",
+    "test:physics": "node --test tests/physics.test.mjs",
+    "test:browser": "node scripts/phase0-browser.mjs",
+    "check:character": "node scripts/check-adventurer.mjs",
+    "check:contacts": "node scripts/check-effort-contacts.mjs && node scripts/check-effort-contacts.mjs --left && node scripts/check-effort-contacts.mjs --right",
+    "check:syntax": "node scripts/check-syntax.cjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.4.0",
+    "@react-three/rapier": "2.2.0",
+    "@dimforge/rapier3d-compat": "0.19.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.181.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.181.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.2"
+  }
+}

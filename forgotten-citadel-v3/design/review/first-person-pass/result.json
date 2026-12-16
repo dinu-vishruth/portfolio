@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "firstPerson": true,
+  "avatarRequested": false,
+  "mouseControl": "pointer-lock",
+  "audioStarted": true,
+  "fullRoute": true,
+  "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\browser",
+  "movement": {
+    "before": "-0.00, 0.90, 8.00",
+    "after": "0.00, 0.90, 5.87"
+  },
+  "errors": [],
+  "checks": [
+    "First-person eye elevation inside capsule",
+    "No explorer GLB request",
+    "Real mouse click acquires pointer lock and mouse movement changes look",
+    "Releasing mouse pauses exploration",
+    "Real click starts Web Audio context",
+    "Full keyboard route including broken bridge jump",
+    "Wrong/correct cipher answers and physical summit passage",
+    "Case studies and resume response",
+    "Narrow journal layout",
+    "Saved pages after reload",
+    "Explicit reset clears discoveries"
+  ]
+}

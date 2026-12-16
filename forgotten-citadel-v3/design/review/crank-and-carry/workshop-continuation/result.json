@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "resumedEarnedSave": true,
+  "fullRoute": false,
+  "workshopArtifacts": 3,
+  "summitContact": true,
+  "savedProgressRecovery": true,
+  "initialMission": {
+    "version": 2,
+    "journalRead": true,
+    "plankPlaced": true,
+    "plankAssisted": false,
+    "skillsRead": true,
+    "clockSolved": true,
+    "checkpoint": "chamber",
+    "clockAssisted": false,
+    "workshopEntered": false,
+    "timberCollected": true,
+    "ropeCrossed": true
+  },
+  "errors": []
+}

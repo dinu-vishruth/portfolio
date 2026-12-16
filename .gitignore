@@ -1,0 +1,12 @@
+# The older application keeps its own repository and hosting configuration.
+/uncharted-portfolio/
+/uncharted-portfolio.zip
+/backups/
+/node_modules/
+/.openai/
+/.art-tools/
+__pycache__/
+*.pyc
+/forgotten-citadel-v3/design/review/**/*.png
+/forgotten-citadel-v3/design/review/**/*.log
+/forgotten-citadel-v3/design/review/**/*.cpuprofile

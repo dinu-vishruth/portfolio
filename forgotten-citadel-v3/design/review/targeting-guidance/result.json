@@ -1,0 +1,248 @@
+{
+  "capturedAt": "2026-11-30T08:20:31.096925+00:00",
+  "status": "targeting-and-guidance-implemented-local-validation-passed",
+  "build": {
+    "command": "npm.cmd run build",
+    "exitCode": 0,
+    "warnings": [
+      "Existing large engine chunk"
+    ]
+  },
+  "tests": {
+    "command": "npm.cmd test",
+    "core": 45,
+    "physics": 23,
+    "total": 68,
+    "failures": 0,
+    "warnings": [
+      "Existing Rapier initialization deprecation"
+    ]
+  },
+  "browser": {
+    "medium": {
+      "passed": true,
+      "firstPerson": true,
+      "quickPortfolio": true,
+      "avatarRequested": false,
+      "mouseControl": "pointer-lock",
+      "audioStarted": true,
+      "fullRoute": true,
+      "adventureRoute": true,
+      "plankPauseAndQuick": true,
+      "gatePauseAndQuick": true,
+      "summitContactRecovery": true,
+      "reducedMotion": false,
+      "quality": "MEDIUM",
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\targeting-guidance\\medium-pass",
+      "movement": {
+        "before": "-0.00, 0.90, 8.00",
+        "after": "-0.00, 0.90, 4.43"
+      },
+      "errors": []
+    },
+    "low": {
+      "passed": true,
+      "firstPerson": true,
+      "quickPortfolio": true,
+      "avatarRequested": false,
+      "mouseControl": "pointer-lock",
+      "audioStarted": true,
+      "fullRoute": true,
+      "adventureRoute": true,
+      "plankPauseAndQuick": false,
+      "gatePauseAndQuick": true,
+      "summitContactRecovery": true,
+      "reducedMotion": true,
+      "quality": "LOW",
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\targeting-guidance\\low-pass",
+      "movement": {
+        "before": "-0.00, 0.90, 8.00",
+        "after": "0.00, 0.91, 4.55"
+      },
+      "errors": []
+    }
+  },
+  "browserConditions": {
+    "concurrentRuns": true,
+    "headless": true,
+    "realTouchDevice": false,
+    "notAPerformanceBenchmark": true
+  },
+  "newBrowserAssertions": [
+    "Offscreen E rejects the notebook",
+    "Centered portrait target remains available",
+    "Requested hints do not grant discoveries",
+    "Native pointer drags aim before each world interaction"
+  ],
+  "harnessSha256": "0c0a6844882997e0f6f405d255579fdaeee9f9a96cca56c1bf915a4ccd95a1c1",
+  "preservation": {
+    "capturedAt": "2026-11-30T08:05:37.635456+00:00",
+    "checkedFiles": 37,
+    "unchanged": true,
+    "files": [
+      {
+        "path": "forgotten-citadel-v3/design/blender/arrival-preview.png",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/design/blender/citadel-source.glb",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/design/blender/collision-course.json",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/design/blender/forgotten-citadel.blend",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/design/blender/forgotten-citadel.blend1",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/design/blender/textures/paving-basecolor.jpg",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/design/blender/textures/paving-normal.png",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/design/blender/textures/roof-basecolor.jpg",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/design/blender/textures/roof-normal.png",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/design/blender/textures/stone-basecolor.jpg",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/design/blender/textures/stone-normal.png",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/design/blender/textures/wood-basecolor.jpg",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/design/blender/textures/wood-normal.png",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/public/assets/Dinuvishruth_NV_AI_Engineer.pdf",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/public/assets/models/citadel-environment.glb",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/public/assets/models/explorer.glb",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/public/assets/textures/coastal-material-atlas.png",
+        "unchanged": true
+      },
+      {
+        "path": "forgotten-citadel-v3/public/favicon.svg",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/.gitignore",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/.openai/hosting.json",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/Dinuvishruth_NV_AI_Engineer.pdf",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/dist/app.js",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/dist/assets/compass.svg",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/dist/assets/Dinuvishruth_NV_AI_Engineer.pdf",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/dist/assets/lost-city.webp",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/dist/index.html",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/dist/styles.css",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/dist/world-gl.js",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/dist/world-scene.js",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/dist/world.css",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/dist/world.js",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/package.json",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/README.md",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/scripts/check.mjs",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/scripts/smoke.mjs",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/scripts/trail.mjs",
+        "unchanged": true
+      },
+      {
+        "path": "uncharted-portfolio/server.mjs",
+        "unchanged": true
+      }
+    ],
+    "lockfiles": [
+      {
+        "path": "forgotten-citadel-v3/package-lock.json",
+        "unchanged": true
+      }
+    ]
+  },
+  "remaining": [
+    "Unfamiliar-user 2-3 minute pacing acceptance",
+    "Real touch hardware",
+    "One visual reference area",
+    "Physical clock, reveal and workshop",
+    "Representative performance and release hosting"
+  ]
+}

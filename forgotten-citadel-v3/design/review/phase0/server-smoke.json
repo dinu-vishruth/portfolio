@@ -1,0 +1,34 @@
+{
+  "capturedAt": "2026-11-29T14:03:06.608416+00:00",
+  "devStartupMsReportedByVite": 592,
+  "responses": [
+    {
+      "url": "http://127.0.0.1:5173/",
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 956,
+      "v3TitlePresent": true
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/main.tsx",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 1198,
+      "v3TitlePresent": null
+    },
+    {
+      "url": "http://127.0.0.1:5174/",
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 999,
+      "v3TitlePresent": true
+    },
+    {
+      "url": "http://127.0.0.1:5174/assets/models/citadel-environment.glb",
+      "status": 200,
+      "contentType": "model/gltf-binary",
+      "bytes": 8964996,
+      "v3TitlePresent": null
+    }
+  ]
+}

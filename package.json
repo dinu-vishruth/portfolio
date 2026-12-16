@@ -1,0 +1,21 @@
+{
+  "name": "dinuvishruth-portfolio-workspace",
+  "private": true,
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "dev": "npm run dev:v3",
+    "start": "npm run preview:v3",
+    "preview": "npm run preview:v3",
+    "build": "npm run build:v3",
+    "test": "npm run test:v3",
+    "dev:v3": "npm --prefix forgotten-citadel-v3 run dev",
+    "preview:v3": "npm --prefix forgotten-citadel-v3 run preview",
+    "build:v3": "npm --prefix forgotten-citadel-v3 run build",
+    "test:v3": "npm --prefix forgotten-citadel-v3 test",
+    "test:browser:v3": "npm --prefix forgotten-citadel-v3 run test:browser --",
+    "dev:legacy": "npm --prefix uncharted-portfolio run dev",
+    "start:legacy": "npm --prefix uncharted-portfolio start",
+    "build:legacy": "npm --prefix uncharted-portfolio run build",
+    "test:legacy": "npm --prefix uncharted-portfolio test"
+  }
+}

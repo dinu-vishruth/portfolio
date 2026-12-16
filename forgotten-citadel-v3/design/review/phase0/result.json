@@ -1,0 +1,79 @@
+{
+  "capturedAt": "2026-11-29T14:05:52.284342+00:00",
+  "status": "phase0-complete-local-with-git-permission-limitation",
+  "sourceAndLegacyUnchanged": true,
+  "protectedFilesChecked": 83,
+  "productionOutputHashesUnchanged": true,
+  "packageLocksUnchanged": true,
+  "newDocumentationLinksValid": true,
+  "build": {
+    "exitCode": 0,
+    "command": "npm.cmd run build:v3",
+    "wallTimeMs": 17358,
+    "capturedAt": "2026-11-29T13:57:37.3039202Z"
+  },
+  "tests": {
+    "exitCode": 0,
+    "command": "npm.cmd run test:v3",
+    "wallTimeMs": 8496,
+    "capturedAt": "2026-11-29T13:57:29.2174035Z"
+  },
+  "testCounts": {
+    "core": 34,
+    "physics": 20,
+    "total": 54,
+    "failures": 0
+  },
+  "legacyChecksPassed": true,
+  "browser": {
+    "desktop": {
+      "passed": true,
+      "firstPerson": true,
+      "quickPortfolio": true,
+      "avatarRequested": false,
+      "mouseControl": "pointer-lock",
+      "audioStarted": true,
+      "fullRoute": true,
+      "adventureRoute": true,
+      "plankPauseAndQuick": true,
+      "summitContactRecovery": true,
+      "reducedMotion": false,
+      "quality": "MEDIUM",
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\phase0\\desktop",
+      "movement": {
+        "before": "-0.00, 0.90, 8.00",
+        "after": "-0.00, 0.90, 4.73"
+      },
+      "errors": []
+    },
+    "low": {
+      "passed": true,
+      "firstPerson": true,
+      "quickPortfolio": true,
+      "avatarRequested": false,
+      "mouseControl": "pointer-lock",
+      "audioStarted": true,
+      "fullRoute": true,
+      "adventureRoute": true,
+      "plankPauseAndQuick": false,
+      "summitContactRecovery": true,
+      "reducedMotion": true,
+      "quality": "LOW",
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\phase0\\low",
+      "movement": {
+        "before": "-0.00, 0.90, 8.00",
+        "after": "-0.00, 0.90, 5.75"
+      },
+      "errors": []
+    }
+  },
+  "git": {
+    "baselineCommitCreated": false,
+    "archiveVerified": true,
+    "reason": "Workspace .git/index.lock write denied; no global Git config modified."
+  },
+  "deploymentChanged": false,
+  "runtimeSourceFilesModified": []
+}

@@ -1,0 +1,169 @@
+{
+  "backup": "backups\\performance\\before-20261204T050223Z.zip",
+  "backupSha256": "6e57b95457c58a2c0fbf9a1df3f3fa461336fb4ec306c854b01f2eeb57b537e2",
+  "backupCrcVerified": true,
+  "modifiedExistingFiles": [
+    "src\\core\\config.ts",
+    "src\\player\\movement.ts",
+    "src\\player\\Player.tsx",
+    "tests\\effort.test.mjs",
+    "scripts\\browser-check.mjs",
+    "README.md",
+    "ARCHITECTURE.md"
+  ],
+  "unchangedSourceTestsScripts": 101,
+  "protectedAssetsMissionAndDependencyFiles": [
+    {
+      "path": "package-lock.json",
+      "sha256": "08d4dc2919e02bb7fbd56f233f80ae8e73ed88814fdefdd57de11629114e1635",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/build-blender-assets.py",
+      "sha256": "3cff8f4ccf50395860fd24c16d767e4a1c7fd201b09bb63c839afd1aae1dac6e",
+      "unchanged": true
+    },
+    {
+      "path": "src/mission/mechanism.ts",
+      "sha256": "e28596faaffe74dd91616bb7bbf3d89ae71494c8d73598fc54bcb42d93d0feb1",
+      "unchanged": true
+    },
+    {
+      "path": "src/mission/progress.ts",
+      "sha256": "73eadff7357517557b7fb9353aab3aef50c0f95c36725de337ce84a8f906fe48",
+      "unchanged": true
+    },
+    {
+      "path": "src/physics/characterMotor.ts",
+      "sha256": "455f5c10b83d4054a5c22fcf7f95b530eca974b4450c3dd1cfec6289d430b8a8",
+      "unchanged": true
+    },
+    {
+      "path": "src/portfolio/content.ts",
+      "sha256": "b779a3941a55843d265fa468caaf84a646961a778575263e7372cbcb2d86e719",
+      "unchanged": true
+    },
+    {
+      "path": "src/world/mission.ts",
+      "sha256": "de5322103a7f69f9caa5cdeb6c4a1bebe40540d55c961a62bf0c2ce0c25b07a2",
+      "unchanged": true
+    },
+    {
+      "path": "src/world/adventureDressing.ts",
+      "sha256": "0112b2cbefe65d0f9642cd4d0de8980a14f680bba0d7b5c59910cf2e5f8a6c0e",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/models/citadel-environment.glb",
+      "sha256": "ec733056a7ae4f01eb2f6b2d81a0bcea074fb383519f8b1bfa06f4f136167236",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/models/explorer.glb",
+      "sha256": "9c695f73c256dcf9da4b02b4896e5163a1b14ba3a36e63e217c5448401c1905f",
+      "unchanged": true
+    },
+    {
+      "path": "design/blender/forgotten-citadel.blend",
+      "sha256": "83d41a6c462f4a1941448f304b1be7543d8d84a24c08634c1e93b27b07b21693",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/models/adventurer.glb",
+      "sha256": "b082058411c5baf26076fb005d083a3f2ae094b03829e206fe583fc1644bf087",
+      "unchanged": true
+    }
+  ],
+  "tests": {
+    "corePassed": 77,
+    "rapierPassed": 33,
+    "failures": 0
+  },
+  "build": "Strict TypeScript and Vite production build passed",
+  "browser": {
+    "passed": true,
+    "thirdPerson": true,
+    "firstPerson": false,
+    "quickPortfolio": true,
+    "avatarRequested": true,
+    "characterRequired": true,
+    "mouseControl": "pointer-lock",
+    "audioStarted": true,
+    "fullRoute": true,
+    "adventureRoute": true,
+    "plankPauseAndQuick": true,
+    "gatePauseAndQuick": true,
+    "summitContactRecovery": true,
+    "reducedMotion": false,
+    "quality": "MEDIUM",
+    "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\performance\\verified-mission-medium",
+    "movement": {
+      "before": "-5.80, 0.90, 11.40",
+      "after": "-5.80, 0.90, 8.03"
+    },
+    "errors": []
+  },
+  "movementBefore": {
+    "normal": {
+      "speedMps": 3.6,
+      "start90Ms": 183.33333333333331,
+      "turn90Ms": 166.66666666666666,
+      "stopMs": 150
+    },
+    "carrying": {
+      "speedMps": 1.6615384615384614,
+      "start90Ms": 183.33333333333331,
+      "turn90Ms": 400,
+      "stopMs": 116.66666666666667
+    },
+    "conditions": "Actual movement controller at fixed 60 Hz; 90-degree turn to within 9 degrees; no renderer or input automation overhead."
+  },
+  "movementAfter": {
+    "normal": {
+      "speedMps": 3.6,
+      "start90Ms": 150,
+      "turn90Ms": 116.66666666666667,
+      "stopMs": 133.33333333333334
+    },
+    "carrying": {
+      "speedMps": 2.5,
+      "start90Ms": 150,
+      "turn90Ms": 166.66666666666666,
+      "stopMs": 116.66666666666667
+    },
+    "conditions": "Actual movement controller at fixed 60 Hz; 90-degree turn to within 9 degrees; no renderer or input automation overhead."
+  },
+  "runtimeSourceFiles": [
+    {
+      "path": "src/core/config.ts",
+      "sha256": "f922c03799706c070e1979d2ee879712d9f4e637a47dd9e196d584aaa7bd83c4"
+    },
+    {
+      "path": "src/player/movement.ts",
+      "sha256": "77b98fa2b56044d69aa00f57c4a8891767d7686eeae406d86c2641f5412fac52"
+    },
+    {
+      "path": "src/player/Player.tsx",
+      "sha256": "0a04f9862be36278d5d033f0d67a1bfecd315e71dc2b0eb50050a454390479e1"
+    }
+  ],
+  "buildChunks": [
+    {
+      "path": "dist\\assets\\GameCanvas-ua8bPnO6.js",
+      "sha256": "c6df4fdf3bc73afb34b529914dd54336e4d591f501cbac129bc86c70b24de827"
+    },
+    {
+      "path": "dist\\assets\\index-XOfVybcW.js",
+      "sha256": "c2eb7c7ec9ad377ff1b80f770572cf380793be7429989ac66a90c3ea5f44b4aa"
+    }
+  ],
+  "interruptedBrowserRun": {
+    "path": "test-results/performance/mission-medium",
+    "lastCapture": "workshop-project-2.png",
+    "status": "Interrupted before result export; not counted as a full mission pass."
+  },
+  "browserEvidence": "mission-medium",
+  "verifiedAtUtc": "2026-12-04T06:00:30.893642+00:00",
+  "harnessCorrection": "Speed checks begin at (-7,10.7) in the clear stair aisle rather than at a screenshot-dependent point beside the notebook backing wall."
+}

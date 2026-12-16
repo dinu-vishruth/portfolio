@@ -1,0 +1,6 @@
+﻿{
+    "exitCode":  0,
+    "command":  "npm.cmd run test:browser:v3 -- --low",
+    "wallTimeMs":  81079,
+    "capturedAt":  "2026-11-29T14:02:59.4326408Z"
+}

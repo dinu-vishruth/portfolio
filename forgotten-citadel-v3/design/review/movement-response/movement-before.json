@@ -1,0 +1,15 @@
+{
+  "normal": {
+    "speedMps": 3.6,
+    "start90Ms": 183.33333333333331,
+    "turn90Ms": 166.66666666666666,
+    "stopMs": 150
+  },
+  "carrying": {
+    "speedMps": 1.6615384615384614,
+    "start90Ms": 183.33333333333331,
+    "turn90Ms": 400,
+    "stopMs": 116.66666666666667
+  },
+  "conditions": "Actual movement controller at fixed 60 Hz; 90-degree turn to within 9 degrees; no renderer or input automation overhead."
+}

@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-28",
+  "increment": {
+    "number": 2,
+    "status": "implemented-awaiting-browser-and-art-acceptance",
+    "next": "Verify harbor/plank in-browser at eye level, low quality and reduced motion before Increment 3"
+  },
+  "changes": [
+    "Versioned world facts independent of readable legacy page history",
+    "Journal-guarded 1.1 second placement with one bounded simulation clock; Q/journal/pause freeze it",
+    "Shared natural/reduced-motion/assisted plank finalizer; real fixed collider only when settled",
+    "Split harbor stair ramps and 38-face visual removal on a cloned compressed paving mesh",
+    "Flat pre/post stair recovery checkpoints; repair survives falls and reload; reset clears it",
+    "Original runtime timber/straps/bearings/entry arch using existing cloned PBR materials",
+    "Continuous rooftop bridge; route requires no bridge jump",
+    "Clock gate follows actual solve flag; migrated readable projects still expose the physical cipher interaction"
+  ],
+  "unitAndPhysicsTests": {
+    "passed": true,
+    "count": 44,
+    "stateAndCore": 27,
+    "physics": 17,
+    "command": "npm.cmd test",
+    "coverage": [
+      "Full route walking and sprinting with unchanged motor",
+      "No invisible elevated floor before repair",
+      "Stop/restart/retreat at both plank seams",
+      "All checkpoint spawns grounded",
+      "Placement guards, duplicate input, pause/Q/reading/recovery and long frame clamp",
+      "Assistance, reduced motion and reset during placement",
+      "Corrupt/future/blocked storage and legacy migration",
+      "Actual Meshopt export face removal; source geometry cache preserved",
+      "Original portfolio byte-for-byte integrity"
+    ]
+  },
+  "productionBuild": {
+    "passed": true,
+    "command": "npm.cmd run build",
+    "warning": "Existing large chunk warning remains; no performance budget is claimed"
+  },
+  "browser": {
+    "status": "unavailable",
+    "passed": null,
+    "discoveryResult": [],
+    "screenshots": [],
+    "reason": "Browser runtime initialized but iab unavailable; browser discovery returned no available browsers",
+    "previousVerifiedBaseline": "design/review/engineers-legacy-increment-1/result.json"
+  },
+  "pending": [
+    "Eye-level harbor composition and real visual/collision seams",
+    "Actual pointer lock/focus/Q/pause during placement",
+    "Low quality and reduced-motion presentation",
+    "Real touch interaction and narrow layout",
+    "Draw/GPU/frame-time measurements and final harbor material/edge polish"
+  ],
+  "artifacts": [
+    {
+      "path": "public/assets/models/citadel-environment.glb",
+      "bytes": 8964996,
+      "sha256": "ec733056a7ae4f01eb2f6b2d81a0bcea074fb383519f8b1bfa06f4f136167236"
+    },
+    {
+      "path": "design/blender/forgotten-citadel.blend",
+      "bytes": 10126179,
+      "sha256": "83d41a6c462f4a1941448f304b1be7543d8d84a24c08634c1e93b27b07b21693"
+    },
+    {
+      "path": "src/mission/progress.ts",
+      "bytes": 2284,
+      "sha256": "70edda66c1336c2287a920d9fc8b060eb281b7720f6ad382a82ee2d1727e6381"
+    },
+    {
+      "path": "src/game/store.ts",
+      "bytes": 8453,
+      "sha256": "c55749340d49c6802b9d4718394e19f948e4f88d8639c1f8d6471cf6403de446"
+    },
+    {
+      "path": "src/world/HarborRepair.tsx",
+      "bytes": 2977,
+      "sha256": "d2529a5a7e3c82321a8442799ebe626944c1d1dd2e8739ebca0d0bd7c0a24ab5"
+    },
+    {
+      "path": "src/world/harborGeometry.ts",
+      "bytes": 1031,
+      "sha256": "a891f8009208feaac1c687de0cbb58583ea19816d77bb4325d77caddb2bb77f6"
+    },
+    {
+      "path": "src/world/mission.ts",
+      "bytes": 6024,
+      "sha256": "bcd84f603ab26a00b1460eb410d1f614f40ccac616ece129fcd703e0201d17ab"
+    },
+    {
+      "path": "src/world/MissionWorld.tsx",
+      "bytes": 2567,
+      "sha256": "37904fbaa4abf0effa5df2acc7c5c72423c9876607d2e429af339dd8342f1a52"
+    },
+    {
+      "path": "src/ui/Interface.tsx",
+      "bytes": 11798,
+      "sha256": "31fc9dc19574597116ba5da61273f5ad4930f1f16d3a2496dbfe04b2a6b54aa6"
+    },
+    {
+      "path": "src/ui/FieldJournal.tsx",
+      "bytes": 11112,
+      "sha256": "62f1311ef57d38a7ff40410937f10cdf894ba4c77a39a1bcf76956fb256d8698"
+    },
+    {
+      "path": "tests/mission.test.mjs",
+      "bytes": 7499,
+      "sha256": "f2f900e30cd58844d3667bc4a35468d6718ecd6e0bf643ceaa5858773d758766"
+    },
+    {
+      "path": "tests/physics.test.mjs",
+      "bytes": 13836,
+      "sha256": "0a2f4823049e76ebb9ffbc84527165e6ed04db0df800cc388577679746eeeea1"
+    }
+  ],
+  "originalEnvironmentUnchanged": true,
+  "originalBlenderUnchanged": true,
+  "newThirdPartyAssets": false,
+  "published": false,
+  "warnings": [
+    "Rapier initialization deprecation warning remains",
+    "Historical browser results are for Increment 1; the edited standalone route script was not executed this session"
+  ],
+  "previousVerification": "design/review/engineers-legacy-increment-1/verification.json"
+}

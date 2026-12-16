@@ -1,0 +1,91 @@
+{
+  "status": "approved-by-user",
+  "date": "2026-11-26",
+  "reference": "concepts/portfolio-exploration-v2.png",
+  "product": "Dinuvishruth NV's portfolio experienced through continuous 3D exploration",
+  "identity": {
+    "name": "Dinuvishruth NV",
+    "role": "AI Engineer"
+  },
+  "sections": [
+    {
+      "location": "Harbor",
+      "content": "About and introduction",
+      "interaction": "Field notebook"
+    },
+    {
+      "location": "Rooftop workshop",
+      "content": "Skills",
+      "interaction": "Workbench notebook"
+    },
+    {
+      "location": "Clock tower",
+      "content": "Projects, architecture, live demos and case studies",
+      "interaction": "Clockmaker's desk"
+    },
+    {
+      "location": "Summit",
+      "content": "Contact, resume and social profiles",
+      "interaction": "Panoramic contact section"
+    }
+  ],
+  "invariants": [
+    "Keep the approved capsule movement tuning and checkpoint recovery",
+    "Use only verified career and project facts",
+    "Detailed pages unlock through ordered physical discoveries: harbor story, rooftop skills, clock cipher projects, summit contact. Journal tabs show clues until unlocked.",
+    "Discovered pages remain readable and persist locally; starting a new expedition clears discovery progress.",
+    "Remain first person during exploration and journal reading; no third-person camera cuts or avatar downloads.",
+    "Show Inspired by Uncharted credit while using original environment assets and audio.",
+    "Quick Portfolio is instantly available without discoveries or WebGL and does not change mission facts.",
+    "Detailed project artifact inspections are optional; no three-artifact collection quota.",
+    "Required puzzles have explicit assistance/bypass paths as their gameplay sequences are implemented."
+  ],
+  "art": {
+    "architecture": "Weathered Mediterranean coastal sandstone and terracotta",
+    "materials": "Stone, timber, brass, canvas and restrained foliage",
+    "lighting": "Warm late afternoon",
+    "ui": "Charcoal panels, ivory type, muted brass accents"
+  },
+  "authoring": {
+    "blender": "design/blender/forgotten-citadel.blend",
+    "environment": "public/assets/models/citadel-environment.glb",
+    "character": "public/assets/models/explorer.glb",
+    "requestedCharacter": "Cancelled by user; no character model is required or loaded"
+  },
+  "revised": "2026-11-27",
+  "userRevision": "One continuous first-person 3-5 minute cinematic mission; collapsed-stair plank, physical clock puzzle, mechanical reveal, hidden three-artifact workshop and balcony. Quick Portfolio always accessible; optional detailed inspections, progressive hints and puzzle bypasses.",
+  "visualTargetStatus": "Coastal architecture, materials and brass/charcoal UI remain the reference. First-person framing is the latest user-approved direction; exact realism remains an art goal.",
+  "viewpoint": "First person; approximately 1.65 m standing eye, 72-degree FOV; pointer-lock mouse look and drag/touch fallback; no visible avatar",
+  "challenges": [
+    "Harbor notebook",
+    "Rooftop workbench",
+    "Real broken-bridge jump with checkpoint recovery",
+    "Clock cipher opens a physical summit gate",
+    "Summit contact"
+  ],
+  "gameTitle": "The Forgotten Citadel",
+  "missionTitle": "The Engineer's Legacy",
+  "targetDuration": {
+    "minutes": [
+      3,
+      5
+    ],
+    "status": "Design target; not yet measured on redesigned route"
+  },
+  "designDocuments": [
+    "design/ENGINEERS_LEGACY_LEVEL_DESIGN.md",
+    "design/REPOSITORY_AUDIT.md",
+    "design/ASSET_INVENTORY.md",
+    "design/MISSION_STATE_MACHINE.md",
+    "design/IMPLEMENTATION_ROADMAP.md"
+  ],
+  "currentIncrement": {
+    "number": 1,
+    "status": "Verified: 36 tests, strict build and browser route",
+    "scope": "Narrative opening, harbor note framing, three verified project entries and independent Quick Portfolio"
+  },
+  "contentConfirmation": {
+    "Examly": "Existing MCQ Generator; confirmed by user in this conversation",
+    "DealerDesk": "Descriptive facts verified against dinu-vishruth/DealerDesk README on main; no demo URL verified"
+  }
+}

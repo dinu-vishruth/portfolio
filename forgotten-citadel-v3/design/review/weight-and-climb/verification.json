@@ -1,0 +1,46 @@
+{
+  "verifiedAtUtc": "2026-12-04T04:52:33.480852+00:00",
+  "automatedTests": {
+    "core": 75,
+    "rapier": 33,
+    "total": 108,
+    "failures": 0
+  },
+  "strictTypeScriptAndViteBuild": "passed",
+  "browser": {
+    "medium": {
+      "passed": true,
+      "fullMission": true,
+      "errors": [],
+      "reducedMotion": false
+    },
+    "low": {
+      "passed": true,
+      "fullMission": true,
+      "errors": [],
+      "reducedMotion": true
+    }
+  },
+  "rigContacts": {
+    "straight": {
+      "maxClimbHandErrorM": 1.2340884387300073e-07,
+      "maxClimbFootErrorM": 1.4426409608548736e-07,
+      "maxPlantedMantleHandErrorM": 1.1814252090527019e-07,
+      "minKneeZ": -23.039990770478084
+    },
+    "left": {
+      "maxClimbHandErrorM": 1.1495499391311114e-07,
+      "maxClimbFootErrorM": 1.4431178010859807e-07,
+      "maxPlantedMantleHandErrorM": 1.2462689152572627e-07,
+      "minKneeZ": -23.03997937013701
+    },
+    "right": {
+      "maxClimbHandErrorM": 1.4096791380765274e-07,
+      "maxClimbFootErrorM": 1.3670887623395456e-07,
+      "maxPlantedMantleHandErrorM": 1.0657780072345324e-07,
+      "minKneeZ": -23.039994862664294
+    }
+  },
+  "performanceNote": "Concurrent headless Chrome functional runs; captures are diagnostic evidence, not a controlled FPS benchmark.",
+  "preservation": "preservation.json"
+}

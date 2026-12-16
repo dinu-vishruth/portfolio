@@ -1,0 +1,261 @@
+{
+  "date": "2026-11-28T10:17:07.051915+00:00",
+  "request": "Add an Uncharted-inspired environment, building climbing and rope swinging to the portfolio.",
+  "status": "implemented-and-browser-verified-local",
+  "features": [
+    "Optional climbable rooftop ruin after the Skills workbench, with pale handholds, vertical climbing, bounded shimmy, jump-away and a two-phase mantle",
+    "A timber-supported rope crossing with gravity-driven pendulum motion, player pumping/braking and release that preserves capped tangent velocity",
+    "Every requested capsule displacement passes through the existing Rapier motor; unexpected collision cancels attachment",
+    "Transient attachment state pauses for Q/journal/pause and clears on recovery, reset, scene switch and reload",
+    "Native mouse Grab buttons restore canvas keyboard focus; on-screen climb/pump/brake/release controls and a directional landing cue",
+    "Original ruined masonry, coping/handholds, derrick, feathered palms, ferns, facade vines and roots, plus cooler material/light/fog calibration",
+    "Original lower walkway and professional access remain available"
+  ],
+  "play": {
+    "url": "http://127.0.0.1:5174/",
+    "route": "After Skills, approach the pale handholds on the western roof annex. E grabs; W/S climb; A/D shimmy; keep W held to mantle. Approach the hanging rope on top, E to grab, W to pump or S to brake, Space to release over the east rooftop. R recovers."
+  },
+  "automated": {
+    "command": "npm.cmd test",
+    "passed": true,
+    "count": 54,
+    "coreStateAndTraversal": 34,
+    "realRapier": 20,
+    "newCases": [
+      "Correct-floor attachment targeting",
+      "Input-driven climb and bounded shimmy",
+      "Mantle lifts before crossing wall",
+      "Constant rope length and tangent release",
+      "Guarded attachments and transient Q/pause/reset/recovery state",
+      "Abort rope mount with Space",
+      "Actual capsule mantle onto solid annex roof",
+      "Actual capsule natural swing to grounded far-roof landing",
+      "Actual capsule pumped swing to grounded far-roof landing"
+    ]
+  },
+  "build": {
+    "command": "npm.cmd run build",
+    "passed": true,
+    "strictTypeScript": true,
+    "warning": "Existing large engine chunk warning"
+  },
+  "browser": {
+    "tool": "Existing standalone headless Chrome harness, separate test profiles",
+    "inAppBrowserAvailable": false,
+    "normal": {
+      "record": "test-results/adventure-traversal/accepted-desktop/result.json",
+      "passed": true,
+      "firstPerson": true,
+      "quickPortfolio": true,
+      "avatarRequested": false,
+      "mouseControl": "pointer-lock",
+      "audioStarted": true,
+      "fullRoute": true,
+      "adventureRoute": true,
+      "plankPauseAndQuick": true,
+      "summitContactRecovery": true,
+      "reducedMotion": false,
+      "quality": "MEDIUM",
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\adventure-traversal\\accepted-desktop",
+      "movement": {
+        "before": "-0.00, 0.91, 8.00",
+        "after": "0.00, 0.91, 4.01"
+      },
+      "errors": []
+    },
+    "lowReducedMotion": {
+      "record": "test-results/adventure-traversal/accepted-low/result.json",
+      "passed": true,
+      "firstPerson": true,
+      "quickPortfolio": true,
+      "avatarRequested": false,
+      "mouseControl": "pointer-lock",
+      "audioStarted": true,
+      "fullRoute": true,
+      "adventureRoute": true,
+      "plankPauseAndQuick": false,
+      "summitContactRecovery": true,
+      "reducedMotion": true,
+      "quality": "LOW",
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\adventure-traversal\\accepted-low",
+      "movement": {
+        "before": "-0.00, 0.90, 8.00",
+        "after": "-0.00, 0.90, 4.24"
+      },
+      "errors": []
+    },
+    "covered": [
+      "Complete climb/mantle/rope-release/landing route followed by clock cipher and summit",
+      "Native mouse grabbing and canvas keyboard focus",
+      "Q freezes climbing and swinging; pause freezes rope swing",
+      "Narrow traversal-control layout at 390x844",
+      "Wrong/correct clock cipher, working resume response, saved Contact recovery without legacy cache",
+      "Reset, pointer lock, audio startup and Quick Portfolio after controlled context loss"
+    ],
+    "notes": [
+      "The Low run skips animated plank-pause checks because reduced motion settles that plank immediately.",
+      "A prior automated approach overshot the small launch roof using rounded 4 Hz diagnostics. The harness now approaches in short fully braked steps until the real Grab prompt appears.",
+      "Position-freeze assertions permit less than 2.5 cm for rounded diagnostics and sub-skin settling; meaningful movement still fails.",
+      "The desktop route passed before the final harness-only change to pulsed launch approach; the Low route verifies that refinement. Application sources are the same in both accepted runs."
+    ]
+  },
+  "visualReview": {
+    "inspected": [
+      "test-results/adventure-traversal/accepted-desktop/rope-swing.png",
+      "test-results/adventure-traversal/accepted-desktop/climbing-mobile.png",
+      "test-results/adventure-traversal/final-desktop/arrival.png"
+    ],
+    "refinements": [
+      "Replaced broad placeholder palm blades with feathered fronds",
+      "Removed ivy that obscured the climbing surface",
+      "Reduced handhold projection near the first-person eye",
+      "Reduced glove/rope scale to keep the landing view readable"
+    ],
+    "screenshots": {
+      "accepted-desktop": [
+        "test-results/adventure-traversal/accepted-desktop/arrival.png",
+        "test-results/adventure-traversal/accepted-desktop/climbing-ruin.png",
+        "test-results/adventure-traversal/accepted-desktop/climbing-wall.png",
+        "test-results/adventure-traversal/accepted-desktop/climbing-mobile.png",
+        "test-results/adventure-traversal/accepted-desktop/ruin-rooftop.png",
+        "test-results/adventure-traversal/accepted-desktop/rope-swing.png",
+        "test-results/adventure-traversal/accepted-desktop/rope-landing.png",
+        "test-results/adventure-traversal/accepted-desktop/summit-contact-recovered.png"
+      ],
+      "accepted-low": [
+        "test-results/adventure-traversal/accepted-low/arrival.png",
+        "test-results/adventure-traversal/accepted-low/climbing-ruin.png",
+        "test-results/adventure-traversal/accepted-low/climbing-wall.png",
+        "test-results/adventure-traversal/accepted-low/climbing-mobile.png",
+        "test-results/adventure-traversal/accepted-low/ruin-rooftop.png",
+        "test-results/adventure-traversal/accepted-low/rope-swing.png",
+        "test-results/adventure-traversal/accepted-low/rope-landing.png",
+        "test-results/adventure-traversal/accepted-low/summit-contact-recovered.png"
+      ]
+    },
+    "fidelity": "Initial original art pass; not a final photorealistic scene"
+  },
+  "staticGeometry": {
+    "batches": 3,
+    "stoneTriangles": 1068,
+    "woodTriangles": 61192,
+    "leafTriangles": 60816,
+    "totalTriangles": 123076,
+    "measurement": "Source geometry count; not GPU/frame-time performance"
+  },
+  "artifacts": [
+    {
+      "path": "src/player/traversal.ts",
+      "bytes": 4482,
+      "sha256": "cd9a0e840e9e93839e75cab6ee4b1a22fbfdee1537cd8e48575d3f0f070172f0"
+    },
+    {
+      "path": "src/player/Player.tsx",
+      "bytes": 6516,
+      "sha256": "54e9f975ab39fcd62af9e15f6cea6c0c048732f161b976e3a12b0d986bee0efd"
+    },
+    {
+      "path": "src/player/useInput.ts",
+      "bytes": 6453,
+      "sha256": "b9ceb1edfd3ffa20fcb970a2df7c1315fa6523a31de4ac6338fe4c2194aaf248"
+    },
+    {
+      "path": "src/game/store.ts",
+      "bytes": 9501,
+      "sha256": "5f5a2d17c1eb8eeddd64cbfcb32a10a864d4f852497189691c620cb6b6a97e4e"
+    },
+    {
+      "path": "src/core/config.ts",
+      "bytes": 1148,
+      "sha256": "cfde5aed5c903d868864edec040588222d5b2e70798577007562b704291f44d1"
+    },
+    {
+      "path": "src/world/adventureDressing.ts",
+      "bytes": 8087,
+      "sha256": "f3c2bd6063df450d960ad47ea94b92fe4c402ee7a4d377a1c5e8295c8f02d636"
+    },
+    {
+      "path": "src/world/AdventureTraversal.tsx",
+      "bytes": 3388,
+      "sha256": "ce0266b5f41eb786958ccb7c6daf369e0fcde403bba5b8b9ed72525276f403b5"
+    },
+    {
+      "path": "src/world/MissionWorld.tsx",
+      "bytes": 3417,
+      "sha256": "ddddc6f90da83121a8f0fc62055e664c0d504616b31ce4fd8beba5ef190182f7"
+    },
+    {
+      "path": "src/world/mission.ts",
+      "bytes": 6104,
+      "sha256": "f6ed7f22e9c8e088411ebb0e158bebc4f8df1caddd956d8e636948c3ee732622"
+    },
+    {
+      "path": "src/world/Atmosphere.tsx",
+      "bytes": 5958,
+      "sha256": "5e47a0c0889bb71132ff6632f6fb58c3453f0b2c592a398f7f3418a3826e6f2a"
+    },
+    {
+      "path": "src/game/GameCanvas.tsx",
+      "bytes": 3357,
+      "sha256": "b135c88880d7a82d68d6d8bebda7a53bf87bfdc98a198b6c438e85cb8dda3ff7"
+    },
+    {
+      "path": "src/ui/TraversalOverlay.tsx",
+      "bytes": 2401,
+      "sha256": "a62de9e78ca56d19919f3e02f70644ef279b24306550fbd336472aa00c70c900"
+    },
+    {
+      "path": "src/ui/Interface.tsx",
+      "bytes": 12437,
+      "sha256": "d1af9c156365b6c0c7abef3b32fdf9fb2dffaebd0e3a962a04b2ac6fb96c3440"
+    },
+    {
+      "path": "src/styles.css",
+      "bytes": 25242,
+      "sha256": "3f7428b3eae9391a2a02c19f04254530311351a58e1cdbe7b331dfd5c6e59831"
+    },
+    {
+      "path": "scripts/browser-check.mjs",
+      "bytes": 36743,
+      "sha256": "b5169d932ea12a25f3e8fb938214187463f3467737177a840b56a6c83400ca5e"
+    },
+    {
+      "path": "tests/traversal.test.mjs",
+      "bytes": 4038,
+      "sha256": "152e8de14f7c8a8515b40befeecea1a9e0886445d9b5d418441c84f2e02608f2"
+    },
+    {
+      "path": "tests/physics.test.mjs",
+      "bytes": 16182,
+      "sha256": "79d13682c0aaa492aa4d8559ba3755982d6a9ba5af4c9dce2c9f91435d1ab731"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1123,
+      "sha256": "e93235f41f6d58af79018af31f41dd10927d08622ea0988b705725e80858e272"
+    },
+    {
+      "path": "public/assets/models/citadel-environment.glb",
+      "bytes": 8964996,
+      "sha256": "ec733056a7ae4f01eb2f6b2d81a0bcea074fb383519f8b1bfa06f4f136167236"
+    },
+    {
+      "path": "design/blender/forgotten-citadel.blend",
+      "bytes": 10126179,
+      "sha256": "83d41a6c462f4a1941448f304b1be7543d8d84a24c08634c1e93b27b07b21693"
+    }
+  ],
+  "originalEnvironmentUnchanged": true,
+  "originalBlenderUnchanged": true,
+  "thirdPartyAssetsAdded": false,
+  "newTextureDownloads": false,
+  "limits": [
+    "One authored climbable ruin and rope crossing, not universal facade climbing",
+    "Real touch hardware and representative device/browser performance are unverified",
+    "Final close-up asset fidelity, environmental animation and formal GPU/texture-memory budgets remain future art/performance work",
+    "Existing Rapier initialization deprecation notice remains"
+  ],
+  "published": false
+}

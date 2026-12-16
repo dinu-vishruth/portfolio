@@ -1,0 +1,78 @@
+﻿[
+    {
+        "sha256":  "2CB41952B1F6245656A58FC5F0ABAA03E28F06C513A9AE08A3B7E20FDB9D374D",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\.gitignore"
+    },
+    {
+        "sha256":  "CACFDE30F79EE5EF8D3ECDB0395706DA6EF454E7C22C348AAB95D443F23B7175",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\Dinuvishruth_NV_AI_Engineer.pdf"
+    },
+    {
+        "sha256":  "99067F0C159E4498AEAFB390CF9FDEFD97B59DC05712979DD90C3CEFD3A1A36C",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\package.json"
+    },
+    {
+        "sha256":  "A43D45F1C1D61196AAFE82A0720CFBC70C84EB4DB351B8AA65FB67A261C00E2C",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\README.md"
+    },
+    {
+        "sha256":  "6C4A32A7F47731BAF092C09CA9974EACDDFECA6EEB30921B4DFDFD14562E3060",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\server.mjs"
+    },
+    {
+        "sha256":  "00B0B3DD437D4DFD49164E184518D9120C1FE0794E24F8FE940F176B07807BB2",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\.openai\\hosting.json"
+    },
+    {
+        "sha256":  "6D954DC145258FEADBA9C38FBEFD113A285FEAF1DFF5A267F07A63BD7AC83CF1",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\dist\\app.js"
+    },
+    {
+        "sha256":  "3CF7A8228F0693BBC2EC4D91E813404049E4F0B4DB721B82C46ABAEB4F3C4A25",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\dist\\index.html"
+    },
+    {
+        "sha256":  "5C5D57A97EC676B4762A0615B340499B67C8DB4927069041F05EA8D7E246E0AE",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\dist\\styles.css"
+    },
+    {
+        "sha256":  "D48CEF690B6E6E08539E4B0208DA43560FCAE83DC0A7CB4A0C4BD78E6C5979C6",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\dist\\world-gl.js"
+    },
+    {
+        "sha256":  "D1838F449988404B274E808367857A45C0D833EC8A63D56A08E49042E2985F81",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\dist\\world-scene.js"
+    },
+    {
+        "sha256":  "C668D409090161D7E65AE4A1314FE9706B207391E52E9780AF11E4EC4AC4473C",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\dist\\world.css"
+    },
+    {
+        "sha256":  "C8B5E80EF0A7B06DF6EF9CAA52A8DEA92790C4245393826235C7308C0FB3FA15",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\dist\\world.js"
+    },
+    {
+        "sha256":  "BB9C6CB50E4E4751244819D7D56B270F7F4F9042F5A5B0EB4C924BEEDA1A8A94",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\dist\\assets\\compass.svg"
+    },
+    {
+        "sha256":  "CACFDE30F79EE5EF8D3ECDB0395706DA6EF454E7C22C348AAB95D443F23B7175",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\dist\\assets\\Dinuvishruth_NV_AI_Engineer.pdf"
+    },
+    {
+        "sha256":  "9E28D99E81D6245939DD81A08357E2B693BC5B3811EDC1D79FFC4F383F84C10E",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\dist\\assets\\lost-city.webp"
+    },
+    {
+        "sha256":  "A356E6F380F694887B6AC3F768BF49E578D664CE998BE62DFC3BFDE4F81C3F88",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\scripts\\check.mjs"
+    },
+    {
+        "sha256":  "B228922A3AD76B2F380E28ACC49973E151555DCEB2165FD6748E947D71C72DFD",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\scripts\\smoke.mjs"
+    },
+    {
+        "sha256":  "290E632D3DD5BEEB53F88B4FD2BE17BE4E1A2BCF0D40948E0B8225930CE095E9",
+        "path":  "C:\\Users\\Dinu\\Documents\\portfolio\\uncharted-portfolio\\scripts\\trail.mjs"
+    }
+]

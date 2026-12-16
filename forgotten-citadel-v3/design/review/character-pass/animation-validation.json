@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "seamTolerance": 0.0005,
+  "skinVertices": 21137,
+  "clips": [
+    {
+      "name": "Idle",
+      "duration": 2.041015625,
+      "tracks": 48,
+      "maxSeam": 0
+    },
+    {
+      "name": "Walk",
+      "duration": 1.2080078125,
+      "tracks": 48,
+      "maxSeam": 0.0001220703125
+    },
+    {
+      "name": "Run",
+      "duration": 0.79150390625,
+      "tracks": 48,
+      "maxSeam": 0.0001220703125
+    },
+    {
+      "name": "Jump",
+      "duration": 1.0419921875,
+      "tracks": 48,
+      "maxSeam": null
+    },
+    {
+      "name": "Fall",
+      "duration": 1.0419921875,
+      "tracks": 48,
+      "maxSeam": null
+    }
+  ]
+}

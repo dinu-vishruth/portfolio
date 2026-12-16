@@ -1,0 +1,161 @@
+{
+  "capturedAt": "2026-11-30T09:01:04.714065+00:00",
+  "checkedFiles": 37,
+  "unchanged": true,
+  "files": [
+    {
+      "path": "forgotten-citadel-v3/design/blender/arrival-preview.png",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/citadel-source.glb",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/collision-course.json",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/forgotten-citadel.blend",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/forgotten-citadel.blend1",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/paving-basecolor.jpg",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/paving-normal.png",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/roof-basecolor.jpg",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/roof-normal.png",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/stone-basecolor.jpg",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/stone-normal.png",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/wood-basecolor.jpg",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/wood-normal.png",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/public/assets/Dinuvishruth_NV_AI_Engineer.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/public/assets/models/citadel-environment.glb",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/public/assets/models/explorer.glb",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/public/assets/textures/coastal-material-atlas.png",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/public/favicon.svg",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/.gitignore",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/.openai/hosting.json",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/Dinuvishruth_NV_AI_Engineer.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/dist/app.js",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/dist/assets/compass.svg",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/dist/assets/Dinuvishruth_NV_AI_Engineer.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/dist/assets/lost-city.webp",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/dist/index.html",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/dist/styles.css",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/dist/world-gl.js",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/dist/world-scene.js",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/dist/world.css",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/dist/world.js",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/package.json",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/README.md",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/scripts/check.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/scripts/smoke.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/scripts/trail.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "uncharted-portfolio/server.mjs",
+      "unchanged": true
+    }
+  ],
+  "lockfiles": [
+    {
+      "path": "forgotten-citadel-v3/package-lock.json",
+      "unchanged": true
+    }
+  ]
+}

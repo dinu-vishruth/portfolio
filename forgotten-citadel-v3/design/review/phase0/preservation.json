@@ -1,0 +1,340 @@
+{
+  "checkedFiles": 83,
+  "unchanged": true,
+  "changed": [],
+  "scope": "All legacy files, V3 gameplay/UI/source, public assets and Blender sources present in pre-change archive",
+  "files": [
+    {
+      "path": "forgotten-citadel-v3/design/blender/arrival-preview.png",
+      "sha256": "0265b6925ebc30ae40b9cce0afa4134c558dfa41beb3b87858c1e1bc42c111a4"
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/citadel-source.glb",
+      "sha256": "85ff41af01bdd7f2e22589d3ca2b83773bd2944ee7c6526e83667ba037b4f7b3"
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/collision-course.json",
+      "sha256": "b29fc13d9562c86e2479be882b363a956d5d6faca626317e81447029d6072172"
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/forgotten-citadel.blend",
+      "sha256": "83d41a6c462f4a1941448f304b1be7543d8d84a24c08634c1e93b27b07b21693"
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/forgotten-citadel.blend1",
+      "sha256": "22a4b6f90473c38766a81174c8b5f7ce43b34af564e261597387318d5bfe4749"
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/paving-basecolor.jpg",
+      "sha256": "9ba53c749c1227d57f9172c1789fd8563b258ee65d00c0974c4883292a34c5f4"
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/paving-normal.png",
+      "sha256": "ea8ea83e112bd8c85907a34ebe8cf0a0f3d98f6895daa4a96cb6e263b65d0308"
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/roof-basecolor.jpg",
+      "sha256": "7889817fa1a1b56d5bc513ec9d137c8fdf1c54874f700d7b7cd15c7e2e4da7b7"
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/roof-normal.png",
+      "sha256": "07e0442be55c8075090bd475ea45706a2553a18578352351896db26ad03fd14c"
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/stone-basecolor.jpg",
+      "sha256": "2f57ac3e6acd88508702651509749177233b5c20de513cb87234b94e44f92b71"
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/stone-normal.png",
+      "sha256": "28d284b6cc22b1729d335ba7e76018a9f677f9f1184f6ed39dfa81c183a1838a"
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/wood-basecolor.jpg",
+      "sha256": "618a4cbd51fa2fafe180182ff23969fe93d282afb0f91e9cc7cbef23debb7aec"
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/textures/wood-normal.png",
+      "sha256": "3840507aa21e7e56a5259da3f418561cfd03c8493df4d9fc6ddc97fe1ac6ff25"
+    },
+    {
+      "path": "forgotten-citadel-v3/public/assets/Dinuvishruth_NV_AI_Engineer.pdf",
+      "sha256": "cacfde30f79ee5ef8d3ecdb0395706da6ef454e7c22c348aab95d443f23b7175"
+    },
+    {
+      "path": "forgotten-citadel-v3/public/assets/models/citadel-environment.glb",
+      "sha256": "ec733056a7ae4f01eb2f6b2d81a0bcea074fb383519f8b1bfa06f4f136167236"
+    },
+    {
+      "path": "forgotten-citadel-v3/public/assets/models/explorer.glb",
+      "sha256": "9c695f73c256dcf9da4b02b4896e5163a1b14ba3a36e63e217c5448401c1905f"
+    },
+    {
+      "path": "forgotten-citadel-v3/public/assets/textures/coastal-material-atlas.png",
+      "sha256": "4b467d46c3a614f81e39e16fc8686f11770f059228666b9af2a1c09b5c107c41"
+    },
+    {
+      "path": "forgotten-citadel-v3/public/favicon.svg",
+      "sha256": "762a67f23b9eb92fdb2977380bdc9631caa7bbf8d6eaaa9da76f47ae698d9277"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/App.tsx",
+      "sha256": "08f3320c1a35c21a4b054a23fbb0f4593677c384c5c1ee607864c79ba1469a36"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/camera/collision.ts",
+      "sha256": "7ed466b79f490f3e99ab791964633d8e499e0f0102016818e16d7aa1cee1a7bd"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/camera/FollowCamera.tsx",
+      "sha256": "69a4c199915ad8af8320e66459a6c36f17b008a5a28e793d2ac02367e48c46ce"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/checkpoints/checkpoints.ts",
+      "sha256": "343017c2a79837a97b9c6543f88b66fbdebbb5a7ed3c7715cb984e76aa606f33"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/core/config.ts",
+      "sha256": "cfde5aed5c903d868864edec040588222d5b2e70798577007562b704291f44d1"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/game/ExpeditionAudio.tsx",
+      "sha256": "e4fa6e6cb4979f61769318f08d26849505c09b7b83746fa248df9314d702b907"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/game/GameCanvas.tsx",
+      "sha256": "b135c88880d7a82d68d6d8bebda7a53bf87bfdc98a198b6c438e85cb8dda3ff7"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/game/runtime.ts",
+      "sha256": "e60b01498e49590407327934835a9766b369df7dcc19642da4fafdcf0dc9385e"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/game/store.ts",
+      "sha256": "5f5a2d17c1eb8eeddd64cbfcb32a10a864d4f852497189691c620cb6b6a97e4e"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/game/Telemetry.tsx",
+      "sha256": "a7f88af84e0e831d0da20e2269c768839ac6b69d004c575f21745cd293c45440"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/main.tsx",
+      "sha256": "35f6687f0047963874af0e81a5f450fd4c7508e519c9e1d8558c9b88ca5568a0"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/mission/brief.ts",
+      "sha256": "6c00c3f788c5342226f0eaa61a0123d0a2b3c5242c3ee5a03f66a819c7e9dc2c"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/mission/progress.ts",
+      "sha256": "70edda66c1336c2287a920d9fc8b060eb281b7720f6ad382a82ee2d1727e6381"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/physics/characterMotor.ts",
+      "sha256": "455f5c10b83d4054a5c22fcf7f95b530eca974b4450c3dd1cfec6289d430b8a8"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/player/Explorer.tsx",
+      "sha256": "5dcd967147010ab68990b0866d6baf5f8ddcae9ab1bf3c9a38b3a1674e68ab15"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/player/movement.ts",
+      "sha256": "eb9fc7b76f226918e438e530508eb49435583fe8239ee25f2046768d7a257068"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/player/PlaceholderExplorer.tsx",
+      "sha256": "0359989aa1bc47b1e5f4f40150fddec38dc7f4699b0a931f5710d06c9ac954a4"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/player/Player.tsx",
+      "sha256": "54e9f975ab39fcd62af9e15f6cea6c0c048732f161b976e3a12b0d986bee0efd"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/player/traversal.ts",
+      "sha256": "cd9a0e840e9e93839e75cab6ee4b1a22fbfdee1537cd8e48575d3f0f070172f0"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/player/useInput.ts",
+      "sha256": "b9ceb1edfd3ffa20fcb970a2df7c1315fa6523a31de4ac6338fe4c2194aaf248"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/portfolio/content.ts",
+      "sha256": "b779a3941a55843d265fa468caaf84a646961a778575263e7372cbcb2d86e719"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/portfolio/discoveries.ts",
+      "sha256": "ad14291c7f38e98e0bab249e35a59eb9be90d1dc283f1541c081481042b8ef6b"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/portfolio/expedition.ts",
+      "sha256": "fec9e8436fc647a2b586e6ca6f1f58c97bfbf74a758df9a254ddcec2be60ac50"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/styles.css",
+      "sha256": "3f7428b3eae9391a2a02c19f04254530311351a58e1cdbe7b331dfd5c6e59831"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/ui/FieldJournal.tsx",
+      "sha256": "62f1311ef57d38a7ff40410937f10cdf894ba4c77a39a1bcf76956fb256d8698"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/ui/Icons.tsx",
+      "sha256": "dfe2929120f7bd6c08e18e74d355d7b128cf43a430dfb07e9ecc357e9e634ab9"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/ui/Interface.tsx",
+      "sha256": "d1af9c156365b6c0c7abef3b32fdf9fb2dffaebd0e3a962a04b2ac6fb96c3440"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/ui/QuickPortfolio.tsx",
+      "sha256": "ac8d2614f7ee1be1fe724d49f68bfbc3c5caa8ff4f4f188270cba88aba4c2200"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/ui/Settings.tsx",
+      "sha256": "5489072d87718315392db15fc210f10b68a25d0b5f30fd56ffe1e3edf23eec34"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/ui/TouchControls.tsx",
+      "sha256": "10b8379db0dfd88ef1d469783e5d7a5c17905a6126f51dc10c6b16005ccb5804"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/ui/TraversalOverlay.tsx",
+      "sha256": "a62de9e78ca56d19919f3e02f70644ef279b24306550fbd336472aa00c70c900"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/adventureDressing.ts",
+      "sha256": "f3c2bd6063df450d960ad47ea94b92fe4c402ee7a4d377a1c5e8295c8f02d636"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/AdventureTraversal.tsx",
+      "sha256": "ce0266b5f41eb786958ccb7c6daf369e0fcde403bba5b8b9ed72525276f403b5"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/architecture.ts",
+      "sha256": "ccf962c292bad7f812e2fd10d591fe484c9dc2a8c112fe0990e8929b7e9044af"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/assetLoader.ts",
+      "sha256": "1c4389dfcd5411935c1bb03862803d49f13280c5ec9f38cd824137631c58ba4c"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/Atmosphere.tsx",
+      "sha256": "5e47a0c0889bb71132ff6632f6fb58c3453f0b2c592a398f7f3418a3826e6f2a"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/ClockGate.tsx",
+      "sha256": "aa76e0d5bd9d136279a29fa6841a9eeec752cf4b06746a63a368c41246f22365"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/ClockInscription.tsx",
+      "sha256": "e6c3c2e0c4951c436c5eef957a69b6373dc3f755c0750ab10a5c993c81fc187b"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/course.ts",
+      "sha256": "90a14f7b111f24e404e4d79f23eda9740c7da01d1e52042cfc9f4f222812e087"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/harborGeometry.ts",
+      "sha256": "a891f8009208feaac1c687de0cbb58583ea19816d77bb4325d77caddb2bb77f6"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/HarborRepair.tsx",
+      "sha256": "d2529a5a7e3c82321a8442799ebe626944c1d1dd2e8739ebca0d0bd7c0a24ab5"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/materials.ts",
+      "sha256": "d0e021183693c8e0096a95b5bdc4c3133e30cedf9e0697c43621d21839efe66b"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/mission.ts",
+      "sha256": "f6ed7f22e9c8e088411ebb0e158bebc4f8df1caddd956d8e636948c3ee732622"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/MissionWorld.tsx",
+      "sha256": "ddddc6f90da83121a8f0fc62055e664c0d504616b31ce4fd8beba5ef190182f7"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/World.tsx",
+      "sha256": "227b139f2c74cf292f89f8a14c5a8c559eadfbf15a8c310f51dbca8c758ae0a5"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/WorldLabel.tsx",
+      "sha256": "76e4e4c8a1d6dbff0bf85cf71a8e38bc8c9cb652d2d84cd51d19f4aa703df5bf"
+    },
+    {
+      "path": "uncharted-portfolio/.gitignore",
+      "sha256": "2cb41952b1f6245656a58fc5f0abaa03e28f06c513a9ae08a3b7e20fdb9d374d"
+    },
+    {
+      "path": "uncharted-portfolio/.openai/hosting.json",
+      "sha256": "00b0b3dd437d4dfd49164e184518d9120c1fe0794e24f8fe940f176b07807bb2"
+    },
+    {
+      "path": "uncharted-portfolio/Dinuvishruth_NV_AI_Engineer.pdf",
+      "sha256": "cacfde30f79ee5ef8d3ecdb0395706da6ef454e7c22c348aab95d443f23b7175"
+    },
+    {
+      "path": "uncharted-portfolio/dist/app.js",
+      "sha256": "6d954dc145258feadba9c38fbefd113a285feaf1dff5a267f07a63bd7ac83cf1"
+    },
+    {
+      "path": "uncharted-portfolio/dist/assets/compass.svg",
+      "sha256": "bb9c6cb50e4e4751244819d7d56b270f7f4f9042f5a5b0eb4c924beeda1a8a94"
+    },
+    {
+      "path": "uncharted-portfolio/dist/assets/Dinuvishruth_NV_AI_Engineer.pdf",
+      "sha256": "cacfde30f79ee5ef8d3ecdb0395706da6ef454e7c22c348aab95d443f23b7175"
+    },
+    {
+      "path": "uncharted-portfolio/dist/assets/lost-city.webp",
+      "sha256": "9e28d99e81d6245939dd81a08357e2b693bc5b3811edc1d79ffc4f383f84c10e"
+    },
+    {
+      "path": "uncharted-portfolio/dist/index.html",
+      "sha256": "3cf7a8228f0693bbc2ec4d91e813404049e4f0b4db721b82c46abaeb4f3c4a25"
+    },
+    {
+      "path": "uncharted-portfolio/dist/styles.css",
+      "sha256": "5c5d57a97ec676b4762a0615b340499b67c8db4927069041f05ea8d7e246e0ae"
+    },
+    {
+      "path": "uncharted-portfolio/dist/world-gl.js",
+      "sha256": "d48cef690b6e6e08539e4b0208da43560fcae83dc0a7cb4a0c4bd78e6c5979c6"
+    },
+    {
+      "path": "uncharted-portfolio/dist/world-scene.js",
+      "sha256": "d1838f449988404b274e808367857a45c0d833ec8a63d56a08e49042e2985f81"
+    },
+    {
+      "path": "uncharted-portfolio/dist/world.css",
+      "sha256": "c668d409090161d7e65ae4a1314fe9706b207391e52e9780af11e4ec4ac4473c"
+    },
+    {
+      "path": "uncharted-portfolio/dist/world.js",
+      "sha256": "c8b5e80ef0a7b06df6ef9caa52a8dea92790c4245393826235c7308c0fb3fa15"
+    },
+    {
+      "path": "uncharted-portfolio/package.json",
+      "sha256": "99067f0c159e4498aeafb390cf9fdefd97b59dc05712979dd90c3cefd3a1a36c"
+    },
+    {
+      "path": "uncharted-portfolio/README.md",
+      "sha256": "a43d45f1c1d61196aafe82a0720cfbc70c84eb4db351b8aa65fb67a261c00e2c"
+    },
+    {
+      "path": "uncharted-portfolio/scripts/check.mjs",
+      "sha256": "a356e6f380f694887b6ac3f768bf49e578d664ce998be62dfc3bfde4f81c3f88"
+    },
+    {
+      "path": "uncharted-portfolio/scripts/smoke.mjs",
+      "sha256": "b228922a3ad76b2f380e28acc49973e151555dceb2165fd6748e947d71c72dfd"
+    },
+    {
+      "path": "uncharted-portfolio/scripts/trail.mjs",
+      "sha256": "290e632d3dd5beeb53f88b4fd2be17be4e1a2bcf0d40948e0b8225930ce095e9"
+    },
+    {
+      "path": "uncharted-portfolio/server.mjs",
+      "sha256": "6c4a32a7f47731baf092c09ca9974eacddfeca6eeb30921b4dfdfd14562e3060"
+    }
+  ]
+}

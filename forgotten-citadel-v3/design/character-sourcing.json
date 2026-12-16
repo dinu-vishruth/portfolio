@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-03",
+  "status": "approved-free-only-overhaul",
+  "requested": "Original realistic adventurer, free licensed source assets only",
+  "currentCharacter": "public/assets/models/adventurer.glb; MakeHuman CC0 game_engine rig; see character-source manifest for current export and remaining art limitations",
+  "provenance": "character-source/FREE-ASSET-PROVENANCE.txt",
+  "audit": "THIRD_PERSON_OVERHAUL.md",
+  "supersededSourcing": {
+    "date": "2026-11-27",
+    "requested": "Publicly available Nathan Drake rigged character",
+    "status": "closed-by-user",
+    "currentCharacter": "No visible character. First-person runtime does not request explorer.glb.",
+    "sources": [
+      {
+        "url": "https://sketchfab.com/3d-models/uncharted-drakes-fortune-nathan-drake-acfd83beb4ad493fa47141b713223396",
+        "creator": "Nightwolf014432",
+        "findings": "Listing describes game-extracted geometry with NO armature and CC Attribution-NonCommercial. Not downloaded or integrated."
+      },
+      {
+        "url": "https://www.cgtrader.com/3d-models/character/fantasy-character/nathan-drake-pbr-rigged-a5546cfc-ee34-4a6f-a3cc-cad04daef7ea",
+        "creator": "GaboKar",
+        "findings": "Paid rigged FBX/Blend listing, T-pose with textures. No asset purchased, downloaded, inspected or integrated."
+      }
+    ],
+    "blocker": null,
+    "resolution": "User explicitly cancelled model acquisition in favor of first-person gameplay."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "changed": [
+    {
+      "path": "README.md",
+      "sha256": "efc3969f6b7d22887355f3e165ffa78f59eaff4a8e95d15336858a88880212cd"
+    },
+    {
+      "path": "forgotten-citadel-v3/ARCHITECTURE.md",
+      "sha256": "d6db5e53a73917f467b5e388c74d6772ea1eb9cac388e442f98195fb96467a64"
+    },
+    {
+      "path": "forgotten-citadel-v3/GAME_DESIGN.md",
+      "sha256": "706a9a7a9d2318cb703b28a0daa7bf448d4db9dd47f4a6290b5140089fe469d2"
+    },
+    {
+      "path": "forgotten-citadel-v3/README.md",
+      "sha256": "7e4960771962ef7a635ca5c45350d0815c42822abba4cdf421d4e62f54208576"
+    },
+    {
+      "path": "forgotten-citadel-v3/ROADMAP.md",
+      "sha256": "0c73b41917094d9eb80177012b6eb9f6ec0a1795f2cf0f6ef00f5474a8cb290d"
+    },
+    {
+      "path": "forgotten-citadel-v3/package.json",
+      "sha256": "9dc27b2e2fcb73f226263a2190477de4f26d8aced72c70c7a41f872074ae6091"
+    },
+    {
+      "path": "forgotten-citadel-v3/scripts/browser-check.mjs",
+      "sha256": "0c0a6844882997e0f6f405d255579fdaeee9f9a96cca56c1bf915a4ccd95a1c1"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/game/GameCanvas.tsx",
+      "sha256": "dd5aa15c31ea03fee301b6b48e915c02cb6e0d4969970b7158f39ff42880b766"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/game/GuidanceSampler.tsx",
+      "sha256": "90cf4b8c45b7dedd560a97dfb11f9ac40ef777f2c2a48a4aff374cfc49517a6a"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/game/InteractionSampler.tsx",
+      "sha256": "1b79786cf2ea37acdaa25fecf466d3ad73160dd33b9e60e3267c3d3c20f27af2"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/game/runtime.ts",
+      "sha256": "1b292f8e4084eee0b1b05d8db3182d0df9c9dbc7a1b8054df9445cf2b402cc69"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/game/store.ts",
+      "sha256": "05352e92c6ac49fa7dec0fc2e7ba45f806b50bcd1b03134059fbb40f289df3b8"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/mission/guidance.ts",
+      "sha256": "b7e490dfe09043208bf245a097af6029a0b5170542a85c30c6b3974f0aaa06b5"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/mission/interactions.ts",
+      "sha256": "96191e052126996109b100f0eb046ef0edef109aea4d2c6d0e9776fe8be8be76"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/physics/visibility.ts",
+      "sha256": "34b461ec92ace0cd9288c39e17cfb8e9a3b8e057dca4b485b4c8a3de046741d5"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/styles.css",
+      "sha256": "50908a992877661f2203bf296c60fdf277776d3c8f1fa60791e145b6664e1213"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/ui/Interface.tsx",
+      "sha256": "164b63d9b5f429cbb55250cda74996eb72adca769513eed00d97cc4002a6a880"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/ui/MissionGuidance.tsx",
+      "sha256": "8627ae04848134308506b25a0fd9b13be1a9f915a6124b63be829ab38c61d009"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/ui/TraversalOverlay.tsx",
+      "sha256": "3225eb62dbad6beb0bd676d2278c3df39454a3c73f4fc773bbf9cb6bf0b1bd43"
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/MissionWorld.tsx",
+      "sha256": "a34adddbf2ab12de42f63025151effed18fe86f6862c198f784d21723948ac4d"
+    },
+    {
+      "path": "forgotten-citadel-v3/tests/guidance.test.mjs",
+      "sha256": "34ca8afc0486b42858b39fc6818cbac01fb9af24e96fe318a21a311fdbc258e1"
+    },
+    {
+      "path": "forgotten-citadel-v3/tests/interactions.test.mjs",
+      "sha256": "d2751c8ea7ad375aadbbc51c6af5a208bce8d8da8966c7fa0adbea2b368879ec"
+    },
+    {
+      "path": "forgotten-citadel-v3/tests/physics.test.mjs",
+      "sha256": "c6a9741de68f84dfb635d51c80339b9aac6f1f5028131a1a0666bc40ebc8f4ac"
+    }
+  ],
+  "documentationLinks": "pass",
+  "whitespace": "pass"
+}

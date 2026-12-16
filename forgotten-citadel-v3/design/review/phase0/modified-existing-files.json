@@ -1,0 +1,54 @@
+[
+  {
+    "path": "forgotten-citadel-v3/ARCHITECTURE.md",
+    "status": "modified"
+  },
+  {
+    "path": "forgotten-citadel-v3/ASSETS.md",
+    "status": "modified"
+  },
+  {
+    "path": "forgotten-citadel-v3/design/ASSET_INVENTORY.md",
+    "status": "modified"
+  },
+  {
+    "path": "forgotten-citadel-v3/design/ENGINEERS_LEGACY_LEVEL_DESIGN.md",
+    "status": "modified"
+  },
+  {
+    "path": "forgotten-citadel-v3/design/IMPLEMENTATION_ROADMAP.md",
+    "status": "modified"
+  },
+  {
+    "path": "forgotten-citadel-v3/design/MISSION_STATE_MACHINE.md",
+    "status": "modified"
+  },
+  {
+    "path": "forgotten-citadel-v3/design/REPOSITORY_AUDIT.md",
+    "status": "modified"
+  },
+  {
+    "path": "forgotten-citadel-v3/GAME_DESIGN.md",
+    "status": "modified"
+  },
+  {
+    "path": "forgotten-citadel-v3/package.json",
+    "status": "modified"
+  },
+  {
+    "path": "forgotten-citadel-v3/README.md",
+    "status": "modified"
+  },
+  {
+    "path": "forgotten-citadel-v3/ROADMAP.md",
+    "status": "modified"
+  },
+  {
+    "path": "forgotten-citadel-v3/scripts/browser-check.mjs",
+    "status": "modified"
+  },
+  {
+    "path": "package.json",
+    "status": "modified"
+  }
+]

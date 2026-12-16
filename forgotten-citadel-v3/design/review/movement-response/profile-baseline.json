@@ -1,0 +1,644 @@
+{
+  "samples": [
+    {
+      "name": "medium-third-idle",
+      "frames": 211,
+      "elapsedMs": 6012.5,
+      "meanMs": 28.50805687203792,
+      "p50Ms": 24.299999999999272,
+      "p95Ms": 66.79999999999927,
+      "over33Ms": 41,
+      "diagnostics": {
+        "Look yaw": "0.000",
+        "Look pitch": "0.180",
+        "Camera view": "THIRD_PERSON",
+        "Camera position": "-5.480, 1.975, 14.647",
+        "Camera distance": "3.315",
+        "Character ready": "YES",
+        "Character pose": "locomotion",
+        "Gate angle": "0.000",
+        "Mechanism time": "0.000",
+        "App state": "EXPLORING",
+        "Render FPS": "60",
+        "Position": "-5.80, 0.90, 11.40",
+        "Grounded": "YES",
+        "Movement": "IDLE",
+        "Speed": "0.00 m/s",
+        "Eye offset": "3.32 m",
+        "Eye elevation": "1.975",
+        "Draws / triangles": "99 / 325,536",
+        "Recoveries": "0"
+      },
+      "cpu": [
+        {
+          "fn": "(idle)",
+          "url": "",
+          "selfMs": 4648.360000000004
+        },
+        {
+          "fn": "(program)",
+          "url": "",
+          "selfMs": 553.491
+        },
+        {
+          "fn": "(anonymous)",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 64.654
+        },
+        {
+          "fn": "Ri",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 47.307999999999986
+        },
+        {
+          "fn": "multiplyMatrices",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 41.98199999999999
+        },
+        {
+          "fn": "upload",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 40.943000000000005
+        },
+        {
+          "fn": "oe",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 39.43699999999999
+        },
+        {
+          "fn": "translation",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 35.79999999999999
+        },
+        {
+          "fn": "Lp.renderBufferDirect",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 33.861
+        },
+        {
+          "fn": "hm",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 32.236000000000004
+        },
+        {
+          "fn": "updateMatrixWorld",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 32.143
+        },
+        {
+          "fn": "setValue",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 31.978
+        },
+        {
+          "fn": "rotation",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 31.188999999999997
+        },
+        {
+          "fn": "forEach",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 28.999000000000006
+        },
+        {
+          "fn": "wS",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 28.095
+        },
+        {
+          "fn": "vo",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 28.005
+        },
+        {
+          "fn": "IC",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 25.59
+        },
+        {
+          "fn": "bindVertexArray",
+          "url": "",
+          "selfMs": 24.246000000000006
+        },
+        {
+          "fn": "U",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 24.175999999999995
+        },
+        {
+          "fn": "y",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 23.274
+        },
+        {
+          "fn": "AN",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 22.670999999999996
+        },
+        {
+          "fn": "i",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 21.572
+        },
+        {
+          "fn": "fi",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 18.858
+        },
+        {
+          "fn": "h",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 17.253
+        },
+        {
+          "fn": "updateWorldMatrix",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 15.461000000000002
+        }
+      ]
+    },
+    {
+      "name": "medium-third-walk",
+      "frames": 79,
+      "elapsedMs": 1839.7999999999993,
+      "meanMs": 23.35569620253163,
+      "p50Ms": 18.299999999999272,
+      "p95Ms": 54.599999999998545,
+      "over33Ms": 12,
+      "diagnostics": {
+        "Look yaw": "0.000",
+        "Look pitch": "0.180",
+        "Camera view": "THIRD_PERSON",
+        "Camera position": "-5.690, 1.978, 8.766",
+        "Camera distance": "3.315",
+        "Character ready": "YES",
+        "Character pose": "locomotion",
+        "Gate angle": "0.000",
+        "Mechanism time": "0.000",
+        "App state": "EXPLORING",
+        "Render FPS": "22",
+        "Position": "-6.01, 0.90, 5.47",
+        "Grounded": "YES",
+        "Movement": "WALKING",
+        "Speed": "3.60 m/s",
+        "Eye offset": "3.32 m",
+        "Eye elevation": "1.978",
+        "Draws / triangles": "99 / 325,536",
+        "Recoveries": "0"
+      },
+      "cpu": [
+        {
+          "fn": "(idle)",
+          "url": "",
+          "selfMs": 1400.3089999999997
+        },
+        {
+          "fn": "(program)",
+          "url": "",
+          "selfMs": 155.72500000000005
+        },
+        {
+          "fn": "Lp.renderBufferDirect",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 18.228
+        },
+        {
+          "fn": "updateMatrixWorld",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 15.133000000000001
+        },
+        {
+          "fn": "(anonymous)",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 13.652000000000001
+        },
+        {
+          "fn": "Ri",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 11.349
+        },
+        {
+          "fn": "U",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 10.965
+        },
+        {
+          "fn": "oe",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 10.965
+        },
+        {
+          "fn": "y",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 10.943
+        },
+        {
+          "fn": "upload",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 10.822999999999999
+        },
+        {
+          "fn": "setValue",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 10.116
+        },
+        {
+          "fn": "forEach",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 10.001000000000001
+        },
+        {
+          "fn": "fi",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 9.869
+        },
+        {
+          "fn": "hm",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 9.703
+        },
+        {
+          "fn": "multiplyMatrices",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 9.399000000000001
+        },
+        {
+          "fn": "setFromRotationMatrix",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 8.188
+        },
+        {
+          "fn": "IC",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 7.233
+        },
+        {
+          "fn": "wS",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 7.183
+        },
+        {
+          "fn": "translation",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 7.1259999999999994
+        },
+        {
+          "fn": "gC",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 6.2829999999999995
+        },
+        {
+          "fn": "bindTexture",
+          "url": "",
+          "selfMs": 6.117999999999999
+        },
+        {
+          "fn": "drawElements",
+          "url": "",
+          "selfMs": 5.9159999999999995
+        },
+        {
+          "fn": "rotation",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 5.732
+        },
+        {
+          "fn": "vo",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 5.615
+        },
+        {
+          "fn": "r",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 5.5169999999999995
+        }
+      ]
+    },
+    {
+      "name": "low-third-idle",
+      "frames": 191,
+      "elapsedMs": 6029.400000002981,
+      "meanMs": 31.589005235602095,
+      "p50Ms": 30.299999999999272,
+      "p95Ms": 60,
+      "over33Ms": 51,
+      "diagnostics": {
+        "Look yaw": "0.000",
+        "Look pitch": "0.180",
+        "Camera view": "THIRD_PERSON",
+        "Camera position": "-5.480, 1.975, 14.647",
+        "Camera distance": "3.315",
+        "Character ready": "YES",
+        "Character pose": "locomotion",
+        "Gate angle": "0.000",
+        "Mechanism time": "0.000",
+        "App state": "EXPLORING",
+        "Render FPS": "21",
+        "Position": "-5.80, 0.90, 11.40",
+        "Grounded": "YES",
+        "Movement": "IDLE",
+        "Speed": "0.00 m/s",
+        "Eye offset": "3.32 m",
+        "Eye elevation": "1.975",
+        "Draws / triangles": "99 / 325,536",
+        "Recoveries": "0"
+      },
+      "cpu": [
+        {
+          "fn": "(idle)",
+          "url": "",
+          "selfMs": 5067.4119999999975
+        },
+        {
+          "fn": "(program)",
+          "url": "",
+          "selfMs": 225.525
+        },
+        {
+          "fn": "forEach",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 41.94400000000001
+        },
+        {
+          "fn": "(anonymous)",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 41.17400000000001
+        },
+        {
+          "fn": "oe",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 35.62499999999999
+        },
+        {
+          "fn": "Lp.renderBufferDirect",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 34.91199999999999
+        },
+        {
+          "fn": "multiplyMatrices",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 31.796999999999993
+        },
+        {
+          "fn": "updateMatrixWorld",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 29.769999999999996
+        },
+        {
+          "fn": "Ri",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 27.757000000000005
+        },
+        {
+          "fn": "upload",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 26.478000000000005
+        },
+        {
+          "fn": "setValue",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 24.773999999999997
+        },
+        {
+          "fn": "bindVertexArray",
+          "url": "",
+          "selfMs": 18.982000000000003
+        },
+        {
+          "fn": "r",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 17.499000000000002
+        },
+        {
+          "fn": "updateWorldMatrix",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 15.785
+        },
+        {
+          "fn": "wS",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 15.744000000000002
+        },
+        {
+          "fn": "setFromRotationMatrix",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 14.973999999999997
+        },
+        {
+          "fn": "uniformMatrix4fv",
+          "url": "",
+          "selfMs": 11.543000000000001
+        },
+        {
+          "fn": "h",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 11.537999999999998
+        },
+        {
+          "fn": "i",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 11.278
+        },
+        {
+          "fn": "texSubImage2D",
+          "url": "",
+          "selfMs": 10.839999999999996
+        },
+        {
+          "fn": "hm",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 10.835999999999999
+        },
+        {
+          "fn": "IC",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 10.803
+        },
+        {
+          "fn": "useProgram",
+          "url": "",
+          "selfMs": 10.503
+        },
+        {
+          "fn": "o",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 9.472
+        },
+        {
+          "fn": "wasm-function[37]",
+          "url": "wasm://wasm/005fc9d6",
+          "selfMs": 9.106000000000002
+        }
+      ]
+    },
+    {
+      "name": "low-first-idle",
+      "frames": 311,
+      "elapsedMs": 6011.800000000003,
+      "meanMs": 19.341800643086827,
+      "p50Ms": 18.200000000004366,
+      "p95Ms": 30.400000000001455,
+      "over33Ms": 6,
+      "diagnostics": {
+        "Look yaw": "0.000",
+        "Look pitch": "0.000",
+        "Camera view": "FIRST_PERSON",
+        "Camera position": "-5.800, 1.649, 11.400",
+        "Camera distance": "0.745",
+        "Character ready": "YES",
+        "Character pose": "locomotion",
+        "Gate angle": "0.000",
+        "Mechanism time": "0.000",
+        "App state": "EXPLORING",
+        "Render FPS": "43",
+        "Position": "-5.80, 0.90, 11.40",
+        "Grounded": "YES",
+        "Movement": "IDLE",
+        "Speed": "0.00 m/s",
+        "Eye offset": "0.74 m",
+        "Eye elevation": "1.649",
+        "Draws / triangles": "90 / 278,862",
+        "Recoveries": "0"
+      },
+      "cpu": [
+        {
+          "fn": "(idle)",
+          "url": "",
+          "selfMs": 4877.035000000007
+        },
+        {
+          "fn": "(program)",
+          "url": "",
+          "selfMs": 244.16899999999998
+        },
+        {
+          "fn": "(anonymous)",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 49.54700000000001
+        },
+        {
+          "fn": "updateMatrixWorld",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 46.68299999999999
+        },
+        {
+          "fn": "oe",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 43.914
+        },
+        {
+          "fn": "Ri",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 41.118
+        },
+        {
+          "fn": "forEach",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 40.838
+        },
+        {
+          "fn": "Lp.renderBufferDirect",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 30.341
+        },
+        {
+          "fn": "setValue",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 29.467999999999996
+        },
+        {
+          "fn": "translation",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 28.844
+        },
+        {
+          "fn": "hm",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 24.201999999999998
+        },
+        {
+          "fn": "upload",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 23.880999999999997
+        },
+        {
+          "fn": "bindVertexArray",
+          "url": "",
+          "selfMs": 22.044999999999998
+        },
+        {
+          "fn": "multiplyMatrices",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 21.432999999999996
+        },
+        {
+          "fn": "__wrap",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 21.178
+        },
+        {
+          "fn": "o",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 18.961
+        },
+        {
+          "fn": "uniform3f",
+          "url": "",
+          "selfMs": 18.691
+        },
+        {
+          "fn": "i",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 18.691
+        },
+        {
+          "fn": "convert",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 17.681999999999995
+        },
+        {
+          "fn": "IC",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 14.668
+        },
+        {
+          "fn": "wS",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 13.922999999999998
+        },
+        {
+          "fn": "(garbage collector)",
+          "url": "",
+          "selfMs": 13.635
+        },
+        {
+          "fn": "y",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 13.500000000000002
+        },
+        {
+          "fn": "AN",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 12.556
+        },
+        {
+          "fn": "Hs",
+          "url": "http://127.0.0.1:5174/assets/GameCanvas-C3Z_VYcS.js",
+          "selfMs": 12.318999999999999
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "conditions": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "headless": true,
+    "concurrentGameRuns": false,
+    "cpuProfilerIntervalUs": 500,
+    "note": "Same fixed harbor start and camera; built game; frame timings include CPU profiler overhead."
+  }
+}

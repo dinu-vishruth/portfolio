@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "fullRoute": true,
+  "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\browser",
+  "movement": {
+    "before": "-0.00, 0.90, 8.00",
+    "after": "-0.00, 0.90, 3.41"
+  },
+  "errors": [],
+  "checks": [
+    "Locked tabs do not reveal portfolio details",
+    "Story and skills unlock at physical notebooks",
+    "Wrong clock cipher rejected; correct cipher unlocks projects",
+    "Case studies, demo links and summit resume response",
+    "Full keyboard route with native dialog focus restoration",
+    "Narrow journal layout",
+    "Saved chapters survive reload",
+    "Reset expedition clears discovered pages"
+  ]
+}

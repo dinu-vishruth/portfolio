@@ -1,0 +1,75 @@
+{
+  "environment": {
+    "path": "forgotten-citadel-v3\\public\\assets\\models\\citadel-environment.glb",
+    "bytes": 8964996,
+    "sha256": "ec733056a7ae4f01eb2f6b2d81a0bcea074fb383519f8b1bfa06f4f136167236",
+    "triangles": 138998,
+    "meshes": 32,
+    "materials": 16,
+    "images": 8,
+    "animationClips": 0,
+    "extensionsRequired": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp"
+    ]
+  },
+  "installedVersions": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.181.2",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/rapier": "2.2.0",
+    "@dimforge/rapier3d-compat": "0.19.2",
+    "zustand": "5.1.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  },
+  "productionFiles": [
+    {
+      "path": "dist\\assets\\Dinuvishruth_NV_AI_Engineer.pdf",
+      "bytes": 72392,
+      "sha256": "cacfde30f79ee5ef8d3ecdb0395706da6ef454e7c22c348aab95d443f23b7175"
+    },
+    {
+      "path": "dist\\assets\\GameCanvas-DGeavhFr.js",
+      "bytes": 3266760,
+      "sha256": "9e6b8ca384bdb26eebf36472cbc8a52058f4922dbfd5d8637f6e19902c20e961"
+    },
+    {
+      "path": "dist\\assets\\index-BmsTyjGp.js",
+      "bytes": 271157,
+      "sha256": "8a05dc0a00b0e4ed4bc0b5ffdfc0875e8f4c310ea71fa15fcaed971385e54340"
+    },
+    {
+      "path": "dist\\assets\\index-ZnFN4OPN.css",
+      "bytes": 24718,
+      "sha256": "a726dba55aaf5e6999e5870770f6ac4bb254d05e3e354e375df9aca3bd0cb19f"
+    },
+    {
+      "path": "dist\\assets\\models\\citadel-environment.glb",
+      "bytes": 8964996,
+      "sha256": "ec733056a7ae4f01eb2f6b2d81a0bcea074fb383519f8b1bfa06f4f136167236"
+    },
+    {
+      "path": "dist\\assets\\models\\explorer.glb",
+      "bytes": 485556,
+      "sha256": "9c695f73c256dcf9da4b02b4896e5163a1b14ba3a36e63e217c5448401c1905f"
+    },
+    {
+      "path": "dist\\assets\\textures\\coastal-material-atlas.png",
+      "bytes": 3719576,
+      "sha256": "4b467d46c3a614f81e39e16fc8686f11770f059228666b9af2a1c09b5c107c41"
+    },
+    {
+      "path": "dist\\favicon.svg",
+      "bytes": 324,
+      "sha256": "762a67f23b9eb92fdb2977380bdc9631caa7bbf8d6eaaa9da76f47ae698d9277"
+    },
+    {
+      "path": "dist\\index.html",
+      "bytes": 999,
+      "sha256": "75148d0b255ef01d122c932cc0d51a4b7afc79111c64736a48fd0dd306c6833b"
+    }
+  ],
+  "note": "On-disk artifact sizes/counts, not measured transfer, rendered triangles or GPU memory."
+}

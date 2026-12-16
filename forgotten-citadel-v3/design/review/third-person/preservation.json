@@ -1,0 +1,83 @@
+{
+  "legacyFilesUnchanged": 19,
+  "protected": [
+    {
+      "path": "forgotten-citadel-v3/package-lock.json",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/scripts/build-blender-assets.py",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/src/mission/mechanism.ts",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/src/mission/progress.ts",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/src/physics/characterMotor.ts",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/src/player/traversal.ts",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/src/portfolio/content.ts",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/src/world/mission.ts",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/public/assets/models/citadel-environment.glb",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/public/assets/models/explorer.glb",
+      "unchanged": true
+    },
+    {
+      "path": "forgotten-citadel-v3/design/blender/forgotten-citadel.blend",
+      "unchanged": true
+    }
+  ],
+  "replacedGeneratedChunks": [
+    "forgotten-citadel-v3/dist/assets/GameCanvas-BjYwl0Jf.js",
+    "forgotten-citadel-v3/dist/assets/index-BeBlubMB.js"
+  ],
+  "modifiedBaselineFiles": [
+    "forgotten-citadel-v3/ARCHITECTURE.md",
+    "forgotten-citadel-v3/ASSETS.md",
+    "forgotten-citadel-v3/GAME_DESIGN.md",
+    "forgotten-citadel-v3/package.json",
+    "forgotten-citadel-v3/README.md",
+    "forgotten-citadel-v3/ROADMAP.md",
+    "forgotten-citadel-v3/tsconfig.tsbuildinfo",
+    "forgotten-citadel-v3/design/asset-manifest.json",
+    "forgotten-citadel-v3/design/character-sourcing.json",
+    "forgotten-citadel-v3/dist/index.html",
+    "forgotten-citadel-v3/scripts/browser-check.mjs",
+    "forgotten-citadel-v3/tests/physics.test.mjs",
+    "forgotten-citadel-v3/src/camera/FollowCamera.tsx",
+    "forgotten-citadel-v3/src/core/config.ts",
+    "forgotten-citadel-v3/src/game/InteractionSampler.tsx",
+    "forgotten-citadel-v3/src/game/runtime.ts",
+    "forgotten-citadel-v3/src/game/store.ts",
+    "forgotten-citadel-v3/src/mission/interactions.ts",
+    "forgotten-citadel-v3/src/player/Explorer.tsx",
+    "forgotten-citadel-v3/src/player/movement.ts",
+    "forgotten-citadel-v3/src/player/Player.tsx",
+    "forgotten-citadel-v3/src/player/useInput.ts",
+    "forgotten-citadel-v3/src/ui/Interface.tsx",
+    "forgotten-citadel-v3/src/ui/Settings.tsx",
+    "forgotten-citadel-v3/src/world/AdventureTraversal.tsx",
+    "forgotten-citadel-v3/src/world/HarborRepair.tsx",
+    "README.md",
+    ".gitignore"
+  ]
+}

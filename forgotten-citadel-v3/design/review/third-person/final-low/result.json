@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "thirdPerson": true,
+  "firstPerson": false,
+  "quickPortfolio": true,
+  "avatarRequested": true,
+  "characterRequired": true,
+  "mouseControl": "pointer-lock",
+  "audioStarted": true,
+  "fullRoute": true,
+  "adventureRoute": true,
+  "plankPauseAndQuick": false,
+  "gatePauseAndQuick": true,
+  "summitContactRecovery": true,
+  "reducedMotion": true,
+  "quality": "LOW",
+  "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\third-person\\final-low",
+  "movement": {
+    "before": "-5.80, 0.90, 11.40",
+    "after": "-5.80, 0.90, 8.49"
+  },
+  "errors": []
+}

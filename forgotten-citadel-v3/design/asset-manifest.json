@@ -1,0 +1,234 @@
+{
+  "date": "2026-11-27",
+  "reference": {
+    "file": "concepts/portfolio-exploration-v2.png",
+    "role": "User-approved visual reference; not a runtime background"
+  },
+  "materialAtlas": {
+    "file": "../public/assets/textures/coastal-material-atlas.png",
+    "source": "Built-in image generation",
+    "prompt": "Generate a production material texture atlas for an original realistic Mediterranean coastal 3D portfolio environment. This is a technical texture asset, not a scene, not a concept board. Square canvas divided into EXACTLY FOUR EQUAL seamless texture tiles in a 2x2 grid with NO gutters, NO borders, NO text, NO labels, NO perspective. All four patches are flat orthographic material base-color photographs under diffuse even overcast illumination, NO cast shadows, NO baked strong directional lighting, NO specular glare. Top LEFT: aged warm pale sandstone ashlar masonry, irregular roughly rectangular medium limestone blocks and fine sandy mortar, restrained chips and pits, natural tan-gray variation, fine realistic grain. Top RIGHT: deep warm terracotta barrel roof tiles seen perfectly from directly above, dense aligned rows of aged fired clay with muted burnt sienna color, subtle mineral wear. Bottom LEFT: old dark honey-brown timber planks, narrow joints, realistic lengthwise wood grain and occasional knots, straight parallel boards. Bottom RIGHT: weathered pale limestone paving flagstones, roughly rectangular slabs with hairline mortar, muted gray-beige and sandy warm color, natural outdoor surface texture. Each individual quadrant must itself tile seamlessly edge to edge, and fill its exact quarter. Fine convincing realistic high resolution physical material detail suited to close-up web 3D rendering. No objects, no plants, no letters, no arrows, no design mockup, no ambient occlusion gradients at outside edges. Aim for 2048x2048 or larger square, equal quadrants.",
+    "processing": "Blender material tiles, approximate normals derived from luminance; these are not measured photogrammetry or scanned PBR maps"
+  },
+  "geometry": {
+    "source": "Original project code and Blender Python",
+    "creator": "Authored for this project",
+    "environmentTrianglesBeforeExport": 134958,
+    "character": "Separate free anatomical adventurer; old primitive explorer retained but inactive",
+    "thirdPartyVisualAssets": true,
+    "materialBatchesBeforeExport": 14,
+    "latestRefinement": "Broken bridge geometry/colliders, trellises supporting foliage, faded tower standards, animated clock gate",
+    "characterValidation": "node scripts/check-adventurer.mjs"
+  },
+  "compression": {
+    "geometry": "EXT_meshopt_compression",
+    "textures": "Embedded WebP",
+    "decoder": "Locally bundled Three.js Meshopt decoder"
+  },
+  "resume": {
+    "file": "../public/assets/Dinuvishruth_NV_AI_Engineer.pdf",
+    "source": "Unmodified copy of the user's existing resume"
+  },
+  "audio": {
+    "source": "Original Web Audio synthesis in src/game/ExpeditionAudio.tsx",
+    "content": "Coastal wind/surf, material-filtered footsteps, landing and mechanism feedback",
+    "thirdPartyRecordings": false,
+    "enabledByDefault": false
+  },
+  "runtimeHarborRepair": {
+    "date": "2026-11-28",
+    "source": [
+      "src/world/HarborRepair.tsx",
+      "src/world/harborGeometry.ts",
+      "src/world/mission.ts"
+    ],
+    "creator": "Original project runtime geometry",
+    "materials": "Clones of existing original GLB wood/stone/iron PBR materials; no additional downloads",
+    "originalExportUnchanged": true,
+    "verification": "review/engineers-legacy-increment-2/result.json",
+    "status": "implemented-awaiting-browser-and-art-acceptance"
+  },
+  "adventureTraversal": {
+    "date": "2026-11-28",
+    "source": "Original runtime TypeScript geometry authored for this project",
+    "files": [
+      "src/player/traversal.ts",
+      "src/world/adventureDressing.ts",
+      "src/world/AdventureTraversal.tsx"
+    ],
+    "staticBatches": 3,
+    "staticTriangles": 123076,
+    "materials": "Existing cloned stone/wood maps; original vertex-colored foliage; no new texture download",
+    "thirdPartyAssets": false,
+    "exportAndBlenderModified": false,
+    "verification": "review/adventure-traversal/result.json"
+  },
+  "harborReference": {
+    "date": "2026-11-30",
+    "creator": "Original project TypeScript geometry and Canvas journal sketches",
+    "files": [
+      "src/world/harborDesign.ts",
+      "src/world/harborArt.ts",
+      "src/world/HarborReference.tsx",
+      "src/world/HarborRepair.tsx",
+      "src/world/harborGeometry.ts",
+      "src/world/SceneLighting.tsx",
+      "src/world/lighting.ts"
+    ],
+    "materials": "Existing embedded original stone/wood/iron maps plus original solid-color bronze, clay, leaves and warm glass; no third-party asset",
+    "pageTexture": {
+      "source": "journalTexture in HarborReference.tsx; original fictional clock sketches and line work",
+      "dimensions": [
+        512,
+        384
+      ],
+      "baseRGBABytes": 786432,
+      "downloadBytes": 0
+    },
+    "staticBatches": 8,
+    "movingTimberBatches": 2,
+    "newBatchTriangles": 9204,
+    "geometryAttributeBytes": 1214928,
+    "newFixedProxies": 19,
+    "oldLanternTrianglesRemovedFromPrivateCopies": 92,
+    "exportAndBlenderModified": false,
+    "thirdPartyAssets": false,
+    "verification": "review/harbor-reference/result.json",
+    "status": "implemented-local-review"
+  },
+  "clockWorkshopAndArrival": {
+    "date": "2026-11-30",
+    "creator": "Original project TypeScript geometry and Canvas symbols/nameplates",
+    "files": [
+      "src/world/ArrivalArchitecture.tsx",
+      "src/world/ClockMechanism.tsx",
+      "src/world/WorkshopArchitecture.tsx",
+      "src/world/workshopLayout.ts",
+      "src/mission/mechanism.ts"
+    ],
+    "materials": "Shared existing embedded stone/wood/iron maps, cloned materials and original solid-color shutter, cloth, brass, paper and glass surfaces",
+    "clockAtlas": {
+      "dimensions": [
+        1024,
+        256
+      ],
+      "source": "Original Canvas sun, moon, compass and crank lettering",
+      "downloadBytes": 0
+    },
+    "projectLabels": {
+      "count": 3,
+      "dimensionsEach": [
+        768,
+        192
+      ],
+      "source": "Existing portfolio names with original Canvas layout",
+      "downloadBytes": 0
+    },
+    "audio": "Original synthesized bell partials in the opt-in Web Audio engine; no recording",
+    "privatePavingTrianglesRemoved": 264,
+    "exportAndBlenderModified": false,
+    "thirdPartyAssets": false,
+    "status": "implemented-local-review",
+    "verification": "review/clock-workshop/REPORT.md"
+  },
+  "requiredRopeAndTimberSearch": {
+    "date": "2026-12-01",
+    "creator": "Original project runtime geometry and revised interaction/state code",
+    "files": [
+      "src/world/WesternRooftop.tsx",
+      "src/world/harborGeometry.ts",
+      "src/world/harborDesign.ts",
+      "src/world/harborArt.ts",
+      "src/world/HarborRepair.tsx",
+      "src/world/adventureDressing.ts",
+      "src/player/traversal.ts"
+    ],
+    "changes": "Narrower western roof and seven-metre gap replace the walkway; ruin/rope retuned; repair timber and rack moved to harbor supplies with pickup/carry/place behavior",
+    "materials": "Existing cloned stone/wood/iron maps and original shutter tint; no new texture or dependency",
+    "exportAndBlenderModified": false,
+    "thirdPartyAssets": false,
+    "verification": "review/required-rope/REPORT.md",
+    "status": "implemented-local-review"
+  },
+  "updated": "2026-12-03",
+  "character": {
+    "file": "../public/assets/models/adventurer.glb",
+    "license": "CC0-1.0",
+    "sources": [
+      "MakeHuman Community core graphical assets",
+      "Quaternius Universal Animation Library Standard"
+    ],
+    "provenance": "character-source/FREE-ASSET-PROVENANCE.txt",
+    "sourceBlend": "character-source/free-adventurer-animated.blend",
+    "bytes": 5087756,
+    "sha256": "b082058411c5baf26076fb005d083a3f2ae094b03829e206fe583fc1644bf087",
+    "triangles": 46674,
+    "vertices": 27118,
+    "bones": 53,
+    "animations": [
+      {
+        "name": "Idle",
+        "duration": 2.5,
+        "channels": 159,
+        "movingChannels": 18
+      },
+      {
+        "name": "Inspect",
+        "duration": 2,
+        "channels": 159,
+        "movingChannels": 20
+      },
+      {
+        "name": "Jog",
+        "duration": 0.9333333373069763,
+        "channels": 159,
+        "movingChannels": 20
+      },
+      {
+        "name": "Jump",
+        "duration": 2.5,
+        "channels": 159,
+        "movingChannels": 17
+      },
+      {
+        "name": "JumpStart",
+        "duration": 1.3333333730697632,
+        "channels": 159,
+        "movingChannels": 48
+      },
+      {
+        "name": "Land",
+        "duration": 1.2666666507720947,
+        "channels": 159,
+        "movingChannels": 50
+      },
+      {
+        "name": "Mechanical",
+        "duration": 2.6666667461395264,
+        "channels": 159,
+        "movingChannels": 19
+      },
+      {
+        "name": "PickUp",
+        "duration": 0.8333333134651184,
+        "channels": 159,
+        "movingChannels": 30
+      },
+      {
+        "name": "Sprint",
+        "duration": 0.6666666865348816,
+        "channels": 159,
+        "movingChannels": 20
+      },
+      {
+        "name": "Walk",
+        "duration": 1.3333333730697632,
+        "channels": 159,
+        "movingChannels": 22
+      }
+    ],
+    "textureRgbaBytes": 46137344,
+    "textureMipmapEstimateBytes": 61516459,
+    "limits": "Closest free collared shirt/trousers; bespoke Henley/cargo/stubble, full traversal mocap and final AAA art acceptance remain open"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "legacyFilesUnchanged": 19,
+  "protected": [
+    {
+      "path": "package-lock.json",
+      "sha256": "08d4dc2919e02bb7fbd56f233f80ae8e73ed88814fdefdd57de11629114e1635",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/build-blender-assets.py",
+      "sha256": "3cff8f4ccf50395860fd24c16d767e4a1c7fd201b09bb63c839afd1aae1dac6e",
+      "unchanged": true
+    },
+    {
+      "path": "src/mission/mechanism.ts",
+      "sha256": "e28596faaffe74dd91616bb7bbf3d89ae71494c8d73598fc54bcb42d93d0feb1",
+      "unchanged": true
+    },
+    {
+      "path": "src/mission/progress.ts",
+      "sha256": "73eadff7357517557b7fb9353aab3aef50c0f95c36725de337ce84a8f906fe48",
+      "unchanged": true
+    },
+    {
+      "path": "src/physics/characterMotor.ts",
+      "sha256": "455f5c10b83d4054a5c22fcf7f95b530eca974b4450c3dd1cfec6289d430b8a8",
+      "unchanged": true
+    },
+    {
+      "path": "src/portfolio/content.ts",
+      "sha256": "b779a3941a55843d265fa468caaf84a646961a778575263e7372cbcb2d86e719",
+      "unchanged": true
+    },
+    {
+      "path": "src/world/mission.ts",
+      "sha256": "de5322103a7f69f9caa5cdeb6c4a1bebe40540d55c961a62bf0c2ce0c25b07a2",
+      "unchanged": true
+    },
+    {
+      "path": "src/world/adventureDressing.ts",
+      "sha256": "0112b2cbefe65d0f9642cd4d0de8980a14f680bba0d7b5c59910cf2e5f8a6c0e",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/models/citadel-environment.glb",
+      "sha256": "ec733056a7ae4f01eb2f6b2d81a0bcea074fb383519f8b1bfa06f4f136167236",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/models/explorer.glb",
+      "sha256": "9c695f73c256dcf9da4b02b4896e5163a1b14ba3a36e63e217c5448401c1905f",
+      "unchanged": true
+    },
+    {
+      "path": "design/blender/forgotten-citadel.blend",
+      "sha256": "83d41a6c462f4a1941448f304b1be7543d8d84a24c08634c1e93b27b07b21693",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/models/adventurer.glb",
+      "sha256": "b082058411c5baf26076fb005d083a3f2ae094b03829e206fe583fc1644bf087",
+      "unchanged": true
+    }
+  ],
+  "preChangeBackup": "C:\\Users\\Dinu\\Documents\\portfolio\\backups\\weight-and-climb\\before-20261203T094527Z.zip",
+  "backupSha256": "e5be94f4e2549cb28a6f2069abb94be1b4c0b5bb9e47268d97d76956b05ad18b",
+  "backupCRCVerified": true
+}

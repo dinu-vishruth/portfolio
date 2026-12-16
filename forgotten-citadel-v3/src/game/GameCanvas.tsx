@@ -1,0 +1,47 @@
+import { Suspense, useEffect } from 'react';
+import { Canvas, useThree } from '@react-three/fiber';
+import { Physics } from '@react-three/rapier';
+import { ACESFilmicToneMapping } from 'three';
+import { FIRST_PERSON, FIXED_STEP, QUALITY } from '../core/config';
+import { Player } from '../player/Player';
+import { FollowCamera } from '../camera/FollowCamera';
+import { World } from '../world/World';
+import { Telemetry } from './Telemetry';
+import { useGame } from './store';
+import { Atmosphere } from '../world/Atmosphere';
+import { ExpeditionAudio } from './ExpeditionAudio';
+import { InteractionSampler } from './InteractionSampler';
+import { GuidanceSampler } from './GuidanceSampler';
+import { SceneLighting } from '../world/SceneLighting';
+
+function ContextGuard({ onFailure }: { onFailure: (message: string) => void }) {
+  const canvas = useThree(s => s.gl.domElement);
+  useEffect(() => {
+    const lost = (event: Event) => { event.preventDefault(); onFailure('The graphics context was lost. Reload the page and try the Low graphics preset.'); };
+    canvas.addEventListener('webglcontextlost', lost);
+    return () => canvas.removeEventListener('webglcontextlost', lost);
+  }, [canvas, onFailure]);
+  return null;
+}
+
+function GraphicsFallback() {
+  return <div className="failure"><h2>My work is still here.</h2><p>The scenery needs WebGL. My introduction, projects and contact details are available in the quick portfolio.</p><button onClick={() => useGame.getState().openQuick()}>Quick portfolio</button></div>;
+}
+
+export default function GameCanvas({ onFailure }: { onFailure: (message: string) => void }) {
+  const paused = useGame(s => s.state === 'MENU' || s.state === 'PAUSED' || s.state === 'COMPLETED' || Boolean(s.journalSection) || s.quickOpen);
+  const quality = useGame(s => s.quality);
+  const preset = QUALITY[quality];
+  return <Canvas shadows={preset.shadows} dpr={[0.75, preset.dpr]} camera={{ fov: FIRST_PERSON.fov, near: 0.06, far: 500, position: [3, 3, 15] }}
+    gl={{ antialias: true, powerPreference: 'high-performance', toneMapping: ACESFilmicToneMapping, toneMappingExposure: .95 }}
+    fallback={<GraphicsFallback />}>
+    <ContextGuard onFailure={onFailure} />
+    <Suspense fallback={null}>
+      <Physics timeStep={FIXED_STEP} gravity={[0, -24, 0]} paused={paused} interpolate colliders={false}>
+        <SceneLighting /><Atmosphere /><World /><Player /><FollowCamera /><InteractionSampler /><GuidanceSampler />
+      </Physics>
+    </Suspense>
+    <Telemetry />
+    <ExpeditionAudio />
+  </Canvas>;
+}

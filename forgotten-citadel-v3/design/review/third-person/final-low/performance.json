@@ -1,0 +1,645 @@
+{
+  "capturedAt": "2026-12-03T06:24:28.054Z",
+  "conditions": {
+    "headless": true,
+    "browserCacheDisabled": true,
+    "networkThrottling": "none (localhost)",
+    "cpuThrottling": "none",
+    "desktopViewport": {
+      "width": 1440,
+      "height": 900,
+      "deviceScaleFactor": 1
+    },
+    "portraitViewport": {
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 1
+    },
+    "requestedQuality": "LOW",
+    "reducedMotion": true,
+    "initialLoadingQuality": "MEDIUM (Low is selected after initial load)",
+    "url": "http://127.0.0.1:5174/",
+    "softwareWebglRequested": false,
+    "concurrentFunctionalQa": false,
+    "host": {
+      "platform": "win32",
+      "release": "10.0.26300",
+      "cpu": "AMD Ryzen 5 6600H with Radeon Graphics         ",
+      "logicalProcessors": 12,
+      "memoryBytes": 16438312960,
+      "node": "v24.14.0"
+    },
+    "sampling": "Rounded existing 4 Hz diagnostics immediately before screenshots; point samples, not a sustained FPS benchmark. Capture/automation overhead is included.",
+    "browser": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/158.0.8127.91",
+      "revision": "@c5a71dfdfc36ad35a0903e86a428da00c64661d8",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "jsVersion": "15.8.62.31"
+    },
+    "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "loading": {
+    "sceneReadyObservedMs": 8979.5,
+    "sceneReadyDefinition": "First poll observing canvas present and loading overlay absent; 300 ms polling resolution. Not time to first input or a user playtime measurement.",
+    "navigation": {
+      "domContentLoadedMs": 116.29999999888241,
+      "loadEventEndMs": 116.5,
+      "transferBytes": 1308
+    },
+    "localResources": [
+      {
+        "url": "http://127.0.0.1:5174/assets/index-BK5KJStq.js",
+        "startMs": 27.5,
+        "durationMs": 48,
+        "transferBytes": 90551,
+        "encodedBodyBytes": 90251,
+        "decodedBodyBytes": 288298
+      },
+      {
+        "url": "http://127.0.0.1:5174/assets/index-egybQ3VW.css",
+        "startMs": 28.199999999254942,
+        "durationMs": 21.800000000745058,
+        "transferBytes": 7170,
+        "encodedBodyBytes": 6870,
+        "decodedBodyBytes": 27609
+      },
+      {
+        "url": "http://127.0.0.1:5174/assets/GameCanvas-C2GxIABm.js",
+        "startMs": 132.2999999988824,
+        "durationMs": 163.90000000037253,
+        "transferBytes": 1133471,
+        "encodedBodyBytes": 1133171,
+        "decodedBodyBytes": 3313482
+      },
+      {
+        "url": "http://127.0.0.1:5174/favicon.svg",
+        "startMs": 189.90000000037253,
+        "durationMs": 4.5,
+        "transferBytes": 624,
+        "encodedBodyBytes": 324,
+        "decodedBodyBytes": 324
+      },
+      {
+        "url": "http://127.0.0.1:5174/assets/models/citadel-environment.glb",
+        "startMs": 2088.0999999996275,
+        "durationMs": 56.30000000074506,
+        "transferBytes": 8965296,
+        "encodedBodyBytes": 8964996,
+        "decodedBodyBytes": 8964996
+      },
+      {
+        "url": "http://127.0.0.1:5174/assets/models/adventurer.glb",
+        "startMs": 2741,
+        "durationMs": 88,
+        "transferBytes": 5088056,
+        "encodedBodyBytes": 5087756,
+        "decodedBodyBytes": 5087756
+      }
+    ],
+    "completedResourceTransferBytes": 15285168,
+    "note": "Initial navigation only; new profile by default, HTTP cache disabled, local server, no network throttling. Excludes unfinished requests and later optional requests."
+  },
+  "samples": [
+    {
+      "checkpoint": "character-back",
+      "elapsedMs": 22072.900000000373,
+      "fps": 96,
+      "drawCalls": 99,
+      "triangles": 325536,
+      "position": "-5.80, 0.90, 11.40",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "character-front",
+      "elapsedMs": 23733.900000000373,
+      "fps": 134,
+      "drawCalls": 30,
+      "triangles": 287670,
+      "position": "-5.80, 0.90, 11.40",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "walking",
+      "elapsedMs": 26010.400000000373,
+      "fps": 102,
+      "drawCalls": 99,
+      "triangles": 325536,
+      "position": "-5.80, 0.90, 11.37",
+      "state": "EXPLORING",
+      "movement": "WALKING",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "exploration",
+      "elapsedMs": 27048.699999999255,
+      "fps": 99,
+      "drawCalls": 99,
+      "triangles": 325536,
+      "position": "-5.80, 0.90, 8.49",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "precision-walk",
+      "elapsedMs": 28720.400000000373,
+      "fps": 98,
+      "drawCalls": 99,
+      "triangles": 325536,
+      "position": "-5.93, 0.90, 7.76",
+      "state": "PAUSED",
+      "movement": "WALKING",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "sprint",
+      "elapsedMs": 31345.5,
+      "fps": 100,
+      "drawCalls": 99,
+      "triangles": 325536,
+      "position": "-6.00, 0.91, 6.31",
+      "state": "PAUSED",
+      "movement": "SPRINTING",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "jump-rising",
+      "elapsedMs": 34402.199999999255,
+      "fps": 103,
+      "drawCalls": 99,
+      "triangles": 325536,
+      "position": "-6.00, 1.40, 9.33",
+      "state": "PAUSED",
+      "movement": "JUMPING",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "jump-falling",
+      "elapsedMs": 35660.199999999255,
+      "fps": 92,
+      "drawCalls": 99,
+      "triangles": 325536,
+      "position": "-6.00, 1.86, 9.33",
+      "state": "PAUSED",
+      "movement": "FALLING",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "mission-guidance",
+      "elapsedMs": 39323.199999999255,
+      "fps": 125,
+      "drawCalls": 101,
+      "triangles": 325560,
+      "position": "-6.00, 0.90, 9.33",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "harbor-notebook-detail",
+      "elapsedMs": 44175.199999999255,
+      "fps": 117,
+      "drawCalls": 42,
+      "triangles": 300792,
+      "position": "-4.33, 0.90, 8.72",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "notebook-target-portrait",
+      "elapsedMs": 45172.90000000037,
+      "fps": 114,
+      "drawCalls": 42,
+      "triangles": 300792,
+      "position": "-4.33, 0.90, 8.72",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "drawingBuffer": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "checkpoint": "harbor-entrance-detail",
+      "elapsedMs": 46330.5,
+      "fps": 124,
+      "drawCalls": 99,
+      "triangles": 325536,
+      "position": "-4.33, 0.90, 8.72",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "damaged-stair-search",
+      "elapsedMs": 55344.29999999888,
+      "fps": 153,
+      "drawCalls": 33,
+      "triangles": 275706,
+      "position": "-7.16, 2.45, -4.57",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "harbor-timber-detail",
+      "elapsedMs": 69652.29999999888,
+      "fps": 145,
+      "drawCalls": 33,
+      "triangles": 287870,
+      "position": "0.25, 0.91, 10.20",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "carrying-timber",
+      "elapsedMs": 70363.90000000037,
+      "fps": 132,
+      "drawCalls": 33,
+      "triangles": 287870,
+      "position": "0.25, 0.91, 10.20",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "damaged-stair",
+      "elapsedMs": 94818.69999999925,
+      "fps": 112,
+      "drawCalls": 42,
+      "triangles": 290454,
+      "position": "-6.82, 2.36, -4.30",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "placed-plank",
+      "elapsedMs": 95688.69999999925,
+      "fps": 126,
+      "drawCalls": 42,
+      "triangles": 290454,
+      "position": "-6.82, 2.36, -4.30",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "rope-required-gap",
+      "elapsedMs": 110000.59999999963,
+      "fps": 135,
+      "drawCalls": 51,
+      "triangles": 281456,
+      "position": "-8.15, 4.90, -20.85",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "climbing-ruin",
+      "elapsedMs": 118449.09999999963,
+      "fps": 111,
+      "drawCalls": 30,
+      "triangles": 270690,
+      "position": "-8.33, 4.90, -22.85",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "climbing-wall",
+      "elapsedMs": 119307.29999999888,
+      "fps": 90,
+      "drawCalls": 78,
+      "triangles": 293272,
+      "position": "-8.33, 4.96, -22.72",
+      "state": "EXPLORING",
+      "movement": "CLIMBING",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "climbing-mobile",
+      "elapsedMs": 120294,
+      "fps": 141,
+      "drawCalls": 45,
+      "triangles": 287042,
+      "position": "-8.33, 5.14, -22.72",
+      "state": "EXPLORING",
+      "movement": "CLIMBING",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "drawingBuffer": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "checkpoint": "ruin-rooftop",
+      "elapsedMs": 123481.90000000037,
+      "fps": 162,
+      "drawCalls": 73,
+      "triangles": 290632,
+      "position": "-8.33, 6.91, -24.25",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "rope-swing",
+      "elapsedMs": 131521.5,
+      "fps": 116,
+      "drawCalls": 51,
+      "triangles": 281456,
+      "position": "-6.25, 6.91, -24.37",
+      "state": "EXPLORING",
+      "movement": "SWINGING",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "rope-landing",
+      "elapsedMs": 134173.59999999963,
+      "fps": 143,
+      "drawCalls": 29,
+      "triangles": 273018,
+      "position": "3.42, 4.91, -24.40",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "repaired-crossing",
+      "elapsedMs": 137581.59999999963,
+      "fps": 132,
+      "drawCalls": 30,
+      "triangles": 273030,
+      "position": "3.35, 4.90, -24.93",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "physical-clock",
+      "elapsedMs": 148656.29999999888,
+      "fps": 92,
+      "drawCalls": 80,
+      "triangles": 336086,
+      "position": "5.95, 4.91, -32.88",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "gate-paused",
+      "elapsedMs": 155921.29999999888,
+      "fps": 75,
+      "drawCalls": 63,
+      "triangles": 332142,
+      "position": "5.95, 4.91, -32.88",
+      "state": "PAUSED",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "gate-open",
+      "elapsedMs": 156844.19999999925,
+      "fps": 85,
+      "drawCalls": 63,
+      "triangles": 332142,
+      "position": "5.95, 4.91, -32.88",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "hidden-workshop",
+      "elapsedMs": 162010.59999999963,
+      "fps": 129,
+      "drawCalls": 61,
+      "triangles": 285314,
+      "position": "3.57, 4.90, -39.86",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "checkpoint": "first-person-fallback",
+      "elapsedMs": 7022.200000001118,
+      "fps": 90,
+      "drawCalls": 90,
+      "triangles": 278862,
+      "position": "-5.80, 0.90, 11.40",
+      "state": "EXPLORING",
+      "movement": "IDLE",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "drawingBuffer": {
+        "width": 1440,
+        "height": 900
+      }
+    }
+  ]
+}

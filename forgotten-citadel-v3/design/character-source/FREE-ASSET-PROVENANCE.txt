@@ -1,0 +1,125 @@
+THE FORGOTTEN CITADEL: FREE CHARACTER ASSET PROVENANCE
+Acquired and built 2026-12-03. No paid assets, game extractions, account bypasses,
+or assets copied from Uncharted were used.
+
+CHARACTER GEOMETRY, RIG, MORPH TARGETS AND TEXTURES
+MakeHuman Community / MPFB, official sources:
+https://github.com/makehumancommunity/mpfb2
+https://static.makehumancommunity.org/about/license.html
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip
+
+MPFB authoring program: GPLv3. It is an offline authoring tool, not a runtime
+dependency. Bundled graphical assets and resulting character: CC0-1.0.
+The upstream LICENSE.md explicitly states that exported meshes, renders, saved
+model files, and scripted graphical output do not contain program logic.
+The official asset license text is included as MAKEHUMAN-CC0-LICENSE.md.
+Actual MPFB source commit from the ZIP comment:
+d9648f3257a0b9712281d466245f30d656250154
+https://github.com/makehumancommunity/mpfb2/tree/d9648f3257a0b9712281d466245f30d656250154
+System pack material headers identify the 2020 CC0 release and Data Collection AB,
+Joel Palmius, and Jonas Hauquier. Attribution is retained voluntarily.
+
+Verified actual downloaded archives (ZIP CRC checks passed):
+makehuman_system_assets_cc0.zip: 280737770 bytes
+SHA256 B542127A8E25547C7C29C19F2D1D2ADB9A664C80396ECD694095DBC8028A0107
+mpfb2-master-complete.zip: 45845269 bytes
+SHA256 216AB62936102F8F046CFBB408CA751AD942064EC274F0802B4133DD64C171DC
+The earlier mpfb2-master.zip is an incomplete failed download and was not used.
+
+ACTUAL LICENSED INPUTS
+MPFB base human mesh, macro targets, game_engine rig and skin weights.
+System pack: middleage_caucasian_male skin; low-poly eyes; eyebrow001;
+eyelashes01; teeth_base; short01 hair; male_casualsuit01; shoes04.
+No primitive-based replacement body, face, hands, boots, or clothing was built.
+The original authored UVs, fabric seams, garment folds, belt and boot detail remain.
+
+LOCAL DERIVATION
+Blender 5.3.0, MPFB source version 2.0.18 FROM_SOURCE.
+Original adult male proportions: gender1, age.4, muscle.57, weight.48,
+height.5, proportions.5; ancestry blend .65 Caucasian/.20 Asian/.15 African.
+The complete rig/mesh is uniformly normalized to 1.8m and floor0.
+Front: -Z; up: +Y in exported glTF. Rig: game_engine, 53 bones.
+Clothing diffuse colors derive from the CC0 original texture luminance with
+weathered stone shirt and dark olive trouser tints. Original normal maps retained.
+Body/eyes/clothing/boots/teeth are OPAQUE; alpha hair/brows/lashes use MASK .4.
+2K skin, 1K garment/normal textures, 512px secondary details. WebP required,
+consistent with the existing application assets. PNG fallbacks removed by repack.
+No application dependency or environment asset was changed by the asset scripts.
+
+SOURCE AND BUILD
+free-adventurer.blend: packed editable source with original named skinning bones.
+free-adventurer-manifest.json: scale, skeleton, clip/calibration and source metadata.
+From workspace root:
+D:/blender.exe --background --factory-startup --python forgotten-citadel-v3/scripts/build-free-adventurer.py
+D:/blender.exe --background --factory-startup --python forgotten-citadel-v3/scripts/finish-free-adventurer.py -- --no-render
+Tools and cached downloads live in workspace .art-tools; no authoring tools were
+installed to the user profile. The original explorer.glb is preserved.
+
+ART LIMITATIONS
+This is a realistic, licensed authored human suitable as a grounded starting
+character. It is not equivalent to a handcrafted AAA scan, facial rig or skin shader.
+The closest core CC0 garment is a collared long-sleeve shirt and regular trousers;
+it is not a Henley, rolled sleeves, or sculpted cargo trousers. Existing texture
+wear does not substitute for new bespoke clothing. Dedicated stubble, accessory
+sculpts and facial performance are not claimed. Those can be authored later or
+acquired from a separately verified free source without changing the controller.
+Animations and any additional licenses are recorded below when actually acquired.
+
+ACTUALLY ACQUIRED ANIMATION CONTENT
+Quaternius Universal Animation Library Standard, CC0-1.0.
+Official pack page: https://quaternius.com/packs/universalanimationlibrary.html
+Official listing: https://quaternius.itch.io/universal-animation-library
+Actual free archive acquired from the creator's OpenGameArt upload:
+https://opengameart.org/content/universal-animation-library
+https://opengameart.org/sites/default/files/universal_animation_librarystandard.zip
+The saved uploader page identifies quaternius and CC0; no login was bypassed.
+The free Standard subset is used. Pro/Source paid editions were not purchased,
+downloaded, bypassed or claimed. The Standard source contains 46 named animations;
+this character exports 10 of them, retargeted to the existing runtime rig contract.
+The included author-provided License.txt is copied to QUATERNIUS-CC0-LICENSE.txt.
+
+The archive transfer was interrupted during the unused Unreal FBX. The complete
+Godot GLB and License.txt were recovered from ZIP local entries and each checked
+against its stored uncompressed byte count and CRC32; an incomplete archive was
+not falsely treated as a valid complete ZIP. The Unity/Unreal files are not used.
+Actual recovered AnimationLibrary_Godot_Standard.glb: 6671104 bytes.
+SHA256 1B7BF67866360665426BB99E4C71BD619F19B408453C24E30F0C3071601EEE5C
+
+EXPORT CLIP MAPPING / ACTUAL DURATION (seconds)
+Idle <- Idle_Loop: 2.5
+Walk <- Walk_Loop: 1.3333333
+Jog <- Jog_Fwd_Loop: .9333333
+Sprint <- Sprint_Loop: .6666667
+Inspect <- Interact: 2.0
+PickUp <- PickUp_Table: .8333333
+JumpStart <- Jump_Start: 1.3333333
+Jump <- Jump_Loop: 2.5
+Land <- Jump_Land: 1.2666667
+Mechanical <- Push_Loop: 2.6666667
+
+RETARGET / CALIBRATION
+Run scripts/retarget-free-adventurer.py with Blender after the model build steps.
+It uses source A_TPose and the MPFB game_engine T-pose to align world rotations,
+bakes full skeletal/finger rotations at 30fps, and strips horizontal translation.
+Source authored motion is retained: no sinusoidal or fabricated motion cycles.
+Walk/Jog/Sprint phases start with the left foot forward near ground contact.
+Loops explicitly repeat their initial sample at the final frame.
+Idle is softened with stance/spine damping and reduced finger flex while keeping
+the source shoulder drop. The white sock shaft that intersected the fitted
+trouser calf is trimmed beneath its cuff; original shoe/UV/skinning remain.
+
+IMPORTANT SPEED LIMITATION
+The actually supplied Standard Godot file has stationary roots for locomotion.
+There is no measurable forward root speed to preserve from those clips.
+Reference speeds in free-adventurer-manifest.json and free-animation-calibration.json
+are explicitly estimates from twice mean fore-aft ankle excursion / cycle time,
+scaled by target/source pelvis height. They are calibration starting points;
+they do not establish perfect ground contact or zero foot slide. Sprint flight
+and stance fractions can require runtime cadence bounds and contact corrections.
+Actual complete mission/browser validation belongs to the existing game's QA.
+
+FINAL SOURCE
+free-adventurer.blend: packed mesh/material authoring intermediate.
+free-adventurer-animated.blend: packed final rig, mesh, material and authored clips.
+adventurer.glb: separate new runtime asset, preserves the previous explorer.glb.

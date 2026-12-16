@@ -1,0 +1,282 @@
+[
+  {
+    "clip": "Idle",
+    "duration": 2.5,
+    "pelvisY": {
+      "min": 0.8954693958813303,
+      "max": 0.9042415848212245
+    },
+    "feet": [
+      {
+        "name": "foot_l",
+        "minY": 0.048757246456523406,
+        "maxY": 0.0554551364050212,
+        "foreAftExcursion": 0.004756665601805626,
+        "stanceBackwardMedian": 0.0052716061146051985,
+        "lowBackwardFraction": 0.5625,
+        "loopSeamDistance": 0
+      },
+      {
+        "name": "foot_r",
+        "minY": 0.03263680661663648,
+        "maxY": 0.0378420697754428,
+        "foreAftExcursion": 0.008234784292660807,
+        "stanceBackwardMedian": 0.01730783369685529,
+        "lowBackwardFraction": 0.425,
+        "loopSeamDistance": 0
+      }
+    ]
+  },
+  {
+    "clip": "Inspect",
+    "duration": 2,
+    "pelvisY": {
+      "min": 0.8954560964752801,
+      "max": 0.904559849572864
+    },
+    "feet": [
+      {
+        "name": "foot_l",
+        "minY": 0.0790028045900304,
+        "maxY": 0.08284468108903231,
+        "foreAftExcursion": 0.0013547289983923128,
+        "stanceBackwardMedian": 0.002472573898976149,
+        "lowBackwardFraction": 0.55,
+        "loopSeamDistance": 0
+      },
+      {
+        "name": "foot_r",
+        "minY": 0.05718433929492106,
+        "maxY": 0.060398112674035886,
+        "foreAftExcursion": 0.0018646500336189642,
+        "stanceBackwardMedian": 0.0033418731703260818,
+        "lowBackwardFraction": 0.55,
+        "loopSeamDistance": 0
+      }
+    ]
+  },
+  {
+    "clip": "Jog",
+    "duration": 0.9333333373069763,
+    "pelvisY": {
+      "min": 0.7233303064644508,
+      "max": 0.9745710721459685
+    },
+    "feet": [
+      {
+        "name": "foot_l",
+        "minY": 0.13350410907887308,
+        "maxY": 0.4747973106920141,
+        "foreAftExcursion": 1.2402807337835284,
+        "stanceBackwardMedian": 5.436286406947676,
+        "lowBackwardFraction": 0.18333333333333332,
+        "loopSeamDistance": 0
+      },
+      {
+        "name": "foot_r",
+        "minY": 0.1318982093281485,
+        "maxY": 0.47464448929306713,
+        "foreAftExcursion": 1.238132171774338,
+        "stanceBackwardMedian": 5.474405947604348,
+        "lowBackwardFraction": 0.18333333333333332,
+        "loopSeamDistance": 0
+      }
+    ]
+  },
+  {
+    "clip": "Jump",
+    "duration": 2.5,
+    "pelvisY": {
+      "min": 0.8944720648964561,
+      "max": 0.8952708584895055
+    },
+    "feet": [
+      {
+        "name": "foot_l",
+        "minY": 0.34770403563010494,
+        "maxY": 0.4286384621870723,
+        "foreAftExcursion": 0.006511172744673277,
+        "stanceBackwardMedian": 0.008044826316082165,
+        "lowBackwardFraction": 0.2875,
+        "loopSeamDistance": 0
+      },
+      {
+        "name": "foot_r",
+        "minY": 0.047878101062298895,
+        "maxY": 0.10518078796103503,
+        "foreAftExcursion": 0.006035076123343669,
+        "stanceBackwardMedian": 0.005957481557981481,
+        "lowBackwardFraction": 0.4083333333333333,
+        "loopSeamDistance": 0
+      }
+    ]
+  },
+  {
+    "clip": "JumpStart",
+    "duration": 1.3333333730697632,
+    "pelvisY": {
+      "min": 0.538747646705079,
+      "max": 0.9039204267326448
+    },
+    "feet": [
+      {
+        "name": "foot_l",
+        "minY": 0.048761846883640436,
+        "maxY": 0.6450339751946829,
+        "foreAftExcursion": 0.3383806220801499,
+        "stanceBackwardMedian": 0.754497006638983,
+        "lowBackwardFraction": 0.0375,
+        "loopSeamDistance": 0.4272698455320618
+      },
+      {
+        "name": "foot_r",
+        "minY": 0.014553571609647209,
+        "maxY": 0.5292909530290906,
+        "foreAftExcursion": 0.36060594775123406,
+        "stanceBackwardMedian": 1.6406236291298686,
+        "lowBackwardFraction": 0.025,
+        "loopSeamDistance": 0.16137173008573
+      }
+    ]
+  },
+  {
+    "clip": "Land",
+    "duration": 1.2666666507720947,
+    "pelvisY": {
+      "min": 0.4440407606104829,
+      "max": 0.9552020202304645
+    },
+    "feet": [
+      {
+        "name": "foot_l",
+        "minY": 0.07921520819197314,
+        "maxY": 0.14727302586085195,
+        "foreAftExcursion": 0.06968899492942676,
+        "stanceBackwardMedian": 0.09120381336908252,
+        "lowBackwardFraction": 0.5125,
+        "loopSeamDistance": 0.10039101947702712
+      },
+      {
+        "name": "foot_r",
+        "minY": 0.05725704283256272,
+        "maxY": 0.12369302829903916,
+        "foreAftExcursion": 0.08299102567509281,
+        "stanceBackwardMedian": 0.11404428247781236,
+        "lowBackwardFraction": 0.55,
+        "loopSeamDistance": 0.08141439993803298
+      }
+    ]
+  },
+  {
+    "clip": "Mechanical",
+    "duration": 2.6666667461395264,
+    "pelvisY": {
+      "min": 0.6967584076980665,
+      "max": 0.7461287686812508
+    },
+    "feet": [
+      {
+        "name": "foot_l",
+        "minY": 0.12596895099946426,
+        "maxY": 0.22523259591897055,
+        "foreAftExcursion": 0.6615676791455625,
+        "stanceBackwardMedian": 0.2789714341393802,
+        "lowBackwardFraction": 0.7083333333333334,
+        "loopSeamDistance": 0
+      },
+      {
+        "name": "foot_r",
+        "minY": 0.13653582326956598,
+        "maxY": 0.2353441471289732,
+        "foreAftExcursion": 0.6573825170424168,
+        "stanceBackwardMedian": 0.2644754740671513,
+        "lowBackwardFraction": 0.6958333333333333,
+        "loopSeamDistance": 0
+      }
+    ]
+  },
+  {
+    "clip": "PickUp",
+    "duration": 0.8333333134651184,
+    "pelvisY": {
+      "min": 0.9040072097866007,
+      "max": 0.914335909518193
+    },
+    "feet": [
+      {
+        "name": "foot_l",
+        "minY": 0.0737877513738765,
+        "maxY": 0.09305104076341847,
+        "foreAftExcursion": 0.016368144940891394,
+        "stanceBackwardMedian": 0.049641852791818174,
+        "lowBackwardFraction": 0.45,
+        "loopSeamDistance": 0
+      },
+      {
+        "name": "foot_r",
+        "minY": 0.05758875117096057,
+        "maxY": 0.07905429794676005,
+        "foreAftExcursion": 0.032394417608679615,
+        "stanceBackwardMedian": 0.0670292395349485,
+        "lowBackwardFraction": 0.6,
+        "loopSeamDistance": 0
+      }
+    ]
+  },
+  {
+    "clip": "Sprint",
+    "duration": 0.6666666865348816,
+    "pelvisY": {
+      "min": 0.8195687600991005,
+      "max": 0.9620207108931838
+    },
+    "feet": [
+      {
+        "name": "foot_l",
+        "minY": 0.11830065072037244,
+        "maxY": 0.5342253060523191,
+        "foreAftExcursion": 1.153896301787763,
+        "stanceBackwardMedian": 8.19846963510958,
+        "lowBackwardFraction": 0.1625,
+        "loopSeamDistance": 0
+      },
+      {
+        "name": "foot_r",
+        "minY": 0.13327278847763718,
+        "maxY": 0.4113809964972914,
+        "foreAftExcursion": 1.1530281149063284,
+        "stanceBackwardMedian": 1.258481715151437,
+        "lowBackwardFraction": 0.09583333333333334,
+        "loopSeamDistance": 0
+      }
+    ]
+  },
+  {
+    "clip": "Walk",
+    "duration": 1.3333333730697632,
+    "pelvisY": {
+      "min": 0.8918358348704134,
+      "max": 0.9460983983671513
+    },
+    "feet": [
+      {
+        "name": "foot_l",
+        "minY": 0.07576929965087631,
+        "maxY": 0.33441082345356077,
+        "foreAftExcursion": 0.702509740328891,
+        "stanceBackwardMedian": 1.0752464421958867,
+        "lowBackwardFraction": 0.35,
+        "loopSeamDistance": 0
+      },
+      {
+        "name": "foot_r",
+        "minY": 0.0744249545469105,
+        "maxY": 0.3280667565984024,
+        "foreAftExcursion": 0.7309256895102287,
+        "stanceBackwardMedian": 1.1570502473276416,
+        "lowBackwardFraction": 0.3541666666666667,
+        "loopSeamDistance": 0
+      }
+    ]
+  }
+]

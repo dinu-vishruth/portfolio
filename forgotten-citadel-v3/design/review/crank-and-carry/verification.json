@@ -1,0 +1,215 @@
+{
+  "verifiedAtUtc": "2026-12-09T08:31:14.851082+00:00",
+  "tests": {
+    "corePassed": 82,
+    "realRapierPassed": 37,
+    "totalPassed": 119,
+    "failed": 0
+  },
+  "build": {
+    "command": "npm.cmd run build",
+    "exitCode": 0,
+    "typeScript": "passed",
+    "vite": "passed",
+    "advisory": "Existing chunk-size advisory."
+  },
+  "browser": {
+    "coverage": "Native input from harbor through unassisted crank solve and gate opening; interrupted, then continued from the same isolated profile earned chamber save to the summit.",
+    "uninterruptedFullRoute": false,
+    "carryAndCrankCaptures": "carry-and-crank",
+    "continuation": {
+      "passed": true,
+      "resumedEarnedSave": true,
+      "fullRoute": false,
+      "workshopArtifacts": 3,
+      "summitContact": true,
+      "savedProgressRecovery": true,
+      "initialMission": {
+        "version": 2,
+        "journalRead": true,
+        "plankPlaced": true,
+        "plankAssisted": false,
+        "skillsRead": true,
+        "clockSolved": true,
+        "checkpoint": "chamber",
+        "clockAssisted": false,
+        "workshopEntered": false,
+        "timberCollected": true,
+        "ropeCrossed": true
+      },
+      "errors": []
+    },
+    "injectedMissionFacts": false,
+    "teleportedPlayerForTesting": false
+  },
+  "preChangeBackup": "C:\\Users\\Dinu\\Documents\\portfolio\\backups\\crank-and-carry\\before-20261204T062935Z.zip",
+  "backupSha256": "a98c2c3bb094f9ea9e0d460d1ef0954fd29279a53762630c75362bab24729438",
+  "backupCrcVerified": true,
+  "protectedFiles": [
+    {
+      "path": "package-lock.json",
+      "sha256": "08d4dc2919e02bb7fbd56f233f80ae8e73ed88814fdefdd57de11629114e1635",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/build-blender-assets.py",
+      "sha256": "3cff8f4ccf50395860fd24c16d767e4a1c7fd201b09bb63c839afd1aae1dac6e",
+      "unchanged": true
+    },
+    {
+      "path": "src/mission/mechanism.ts",
+      "sha256": "e28596faaffe74dd91616bb7bbf3d89ae71494c8d73598fc54bcb42d93d0feb1",
+      "unchanged": true
+    },
+    {
+      "path": "src/mission/progress.ts",
+      "sha256": "73eadff7357517557b7fb9353aab3aef50c0f95c36725de337ce84a8f906fe48",
+      "unchanged": true
+    },
+    {
+      "path": "src/physics/characterMotor.ts",
+      "sha256": "455f5c10b83d4054a5c22fcf7f95b530eca974b4450c3dd1cfec6289d430b8a8",
+      "unchanged": true
+    },
+    {
+      "path": "src/portfolio/content.ts",
+      "sha256": "b779a3941a55843d265fa468caaf84a646961a778575263e7372cbcb2d86e719",
+      "unchanged": true
+    },
+    {
+      "path": "src/world/mission.ts",
+      "sha256": "de5322103a7f69f9caa5cdeb6c4a1bebe40540d55c961a62bf0c2ce0c25b07a2",
+      "unchanged": true
+    },
+    {
+      "path": "src/world/adventureDressing.ts",
+      "sha256": "0112b2cbefe65d0f9642cd4d0de8980a14f680bba0d7b5c59910cf2e5f8a6c0e",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/models/citadel-environment.glb",
+      "sha256": "ec733056a7ae4f01eb2f6b2d81a0bcea074fb383519f8b1bfa06f4f136167236",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/models/explorer.glb",
+      "sha256": "9c695f73c256dcf9da4b02b4896e5163a1b14ba3a36e63e217c5448401c1905f",
+      "unchanged": true
+    },
+    {
+      "path": "design/blender/forgotten-citadel.blend",
+      "sha256": "83d41a6c462f4a1941448f304b1be7543d8d84a24c08634c1e93b27b07b21693",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/models/adventurer.glb",
+      "sha256": "b082058411c5baf26076fb005d083a3f2ae094b03829e206fe583fc1644bf087",
+      "unchanged": true
+    }
+  ],
+  "legacyFilesUnchanged": 19,
+  "modifiedExistingFiles": [
+    "src\\styles.css",
+    "src\\game\\runtime.ts",
+    "src\\game\\store.ts",
+    "src\\game\\Telemetry.tsx",
+    "src\\player\\movement.ts",
+    "src\\player\\Player.tsx",
+    "src\\ui\\ClockControls.tsx",
+    "src\\ui\\FieldJournal.tsx",
+    "src\\ui\\Interface.tsx",
+    "src\\ui\\TouchControls.tsx",
+    "src\\world\\ClockInscription.tsx",
+    "src\\world\\ClockMechanism.tsx",
+    "src\\world\\harborDesign.ts",
+    "src\\world\\HarborRepair.tsx",
+    "tests\\effort.test.mjs",
+    "tests\\mechanism.test.mjs",
+    "tests\\physics.test.mjs",
+    "tests\\visuals.test.mjs",
+    "scripts\\browser-check.mjs",
+    "README.md",
+    "ARCHITECTURE.md"
+  ],
+  "newSourceFiles": [
+    "src\\mission\\clock.ts",
+    "src\\physics\\carryCollision.ts"
+  ],
+  "runtimeSourceHashes": [
+    {
+      "path": "src\\styles.css",
+      "sha256": "220781e17c0d8a1d0c5c96def59b9159b6e99cdfdc89eb97b933964af54ebbaf"
+    },
+    {
+      "path": "src\\game\\runtime.ts",
+      "sha256": "1c3767d5e2ee2e6657ed4a9c2024fc392336a4666f40accfbcc9615815d5ca17"
+    },
+    {
+      "path": "src\\game\\store.ts",
+      "sha256": "c795ef952f25a32e1422cf1186b3da44631716a2309f5ad8338997f1317fd059"
+    },
+    {
+      "path": "src\\game\\Telemetry.tsx",
+      "sha256": "b69019d9ffb050c9c8daf6eb4e88f98fea05e1fbc11286ef817091a6c73533b0"
+    },
+    {
+      "path": "src\\player\\movement.ts",
+      "sha256": "61fd49edf45853810c4a48aeced3148f7765bca91930737b8a27955bc94c6838"
+    },
+    {
+      "path": "src\\player\\Player.tsx",
+      "sha256": "73cd1594d7f64ee726e078fb3e34f4350b3d21db853ac5ffe20ebe44857d0cf0"
+    },
+    {
+      "path": "src\\ui\\ClockControls.tsx",
+      "sha256": "0c630f18cfef24ccd7f94f3ef64125b3588cf7a86157e0ee27df099f002b59e1"
+    },
+    {
+      "path": "src\\ui\\FieldJournal.tsx",
+      "sha256": "72c41d5cec1858453e0c171c53b40b89e207df3e29775202afea93174ab3e9c3"
+    },
+    {
+      "path": "src\\ui\\Interface.tsx",
+      "sha256": "06dd4c43c9d10b238b92a45ff7f662c3b4f9d60f3029428129d1ec1509eccdf0"
+    },
+    {
+      "path": "src\\ui\\TouchControls.tsx",
+      "sha256": "18fc2f440e72331a4dd9ba7ce795143150d9503244eb05b47b90359664f3aa70"
+    },
+    {
+      "path": "src\\world\\ClockInscription.tsx",
+      "sha256": "4ae7aef15e3d26e5750bdc9de86f93973bbe87429a9c4a2e758fc467d7046b05"
+    },
+    {
+      "path": "src\\world\\ClockMechanism.tsx",
+      "sha256": "931e3c4c405410703816d0e61157b0d77a109408843b46299d6303e289671d70"
+    },
+    {
+      "path": "src\\world\\harborDesign.ts",
+      "sha256": "c1f83bcd6a548efecb76b8682b58ec084ac7b4340d3ae5c022ca88b65615493d"
+    },
+    {
+      "path": "src\\world\\HarborRepair.tsx",
+      "sha256": "ff7110630621a0c43a87960c28780cfab9801e7351694f03021c1216017de7fb"
+    },
+    {
+      "path": "src\\mission\\clock.ts",
+      "sha256": "14eb75265769e1ded141898f8ccc93f796a115d969b9a675f04b98eb7cc8b077"
+    },
+    {
+      "path": "src\\physics\\carryCollision.ts",
+      "sha256": "8448227e3b7beb8d0dc63eba773841440dec2a70f6522d4e04c8e66b275a929c"
+    }
+  ],
+  "buildChunks": [
+    {
+      "path": "dist\\assets\\GameCanvas-A0e9rbor.js",
+      "sha256": "209c23099d08dcc7c73fa21b7bd27fab9cc0f53696c883cba8f789b3984e1429"
+    },
+    {
+      "path": "dist\\assets\\index-CU4QtnMt.js",
+      "sha256": "ff44521e07b3bc4a27180ef14f519f1b816eb4f9280e84dfa3296f8648cc757f"
+    }
+  ],
+  "physicsScope": "Controlled kinematic carry volume; five clay-body proxies; no dynamic prop simulation, new assets or environment replacement."
+}

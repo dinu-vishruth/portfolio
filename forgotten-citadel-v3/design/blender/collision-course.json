@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "harbor-street",
+    "position": [
+      -4,
+      -0.5,
+      0
+    ],
+    "size": [
+      16,
+      1,
+      28
+    ],
+    "color": "#9d9986"
+  },
+  {
+    "id": "arrival-house",
+    "position": [
+      -10,
+      2.75,
+      8
+    ],
+    "size": [
+      3,
+      5.5,
+      12
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "arrival-awning",
+    "position": [
+      -8.05,
+      3.2,
+      7.7
+    ],
+    "size": [
+      1.25,
+      0.16,
+      3.5
+    ],
+    "color": "#bcaa8b",
+    "rotation": [
+      0,
+      0,
+      -0.15
+    ],
+    "hidden": true
+  },
+  {
+    "id": "arrival-journal-bench",
+    "position": [
+      -4.2,
+      0.29,
+      8
+    ],
+    "size": [
+      1.8,
+      0.58,
+      0.75
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "rooftop-workshop-desk",
+    "position": [
+      -9.1,
+      4.45,
+      -16
+    ],
+    "size": [
+      1.65,
+      0.9,
+      0.85
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "chamber-project-desk",
+    "position": [
+      5.7,
+      4.45,
+      -35
+    ],
+    "size": [
+      1.65,
+      0.9,
+      0.85
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "west-house",
+    "position": [
+      -7,
+      2,
+      -19
+    ],
+    "size": [
+      8,
+      4,
+      14
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "east-house",
+    "position": [
+      4.5,
+      2,
+      -19
+    ],
+    "size": [
+      7,
+      4,
+      14
+    ],
+    "color": "#bfb598"
+  },
+  {
+    "id": "harbor-stairs-0",
+    "position": [
+      -7,
+      0.1,
+      -0.3
+    ],
+    "size": [
+      2.8,
+      0.2,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-1",
+    "position": [
+      -7,
+      0.2,
+      -0.8999999999999999
+    ],
+    "size": [
+      2.8,
+      0.4,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-2",
+    "position": [
+      -7,
+      0.30000000000000004,
+      -1.5
+    ],
+    "size": [
+      2.8,
+      0.6000000000000001,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-3",
+    "position": [
+      -7,
+      0.4,
+      -2.1
+    ],
+    "size": [
+      2.8,
+      0.8,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-4",
+    "position": [
+      -7,
+      0.5,
+      -2.6999999999999997
+    ],
+    "size": [
+      2.8,
+      1,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-5",
+    "position": [
+      -7,
+      0.6000000000000001,
+      -3.3
+    ],
+    "size": [
+      2.8,
+      1.2000000000000002,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-6",
+    "position": [
+      -7,
+      0.7000000000000001,
+      -3.9
+    ],
+    "size": [
+      2.8,
+      1.4000000000000001,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-7",
+    "position": [
+      -7,
+      0.8,
+      -4.5
+    ],
+    "size": [
+      2.8,
+      1.6,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-8",
+    "position": [
+      -7,
+      0.9,
+      -5.1
+    ],
+    "size": [
+      2.8,
+      1.8,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-9",
+    "position": [
+      -7,
+      1,
+      -5.7
+    ],
+    "size": [
+      2.8,
+      2,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-10",
+    "position": [
+      -7,
+      1.1,
+      -6.3
+    ],
+    "size": [
+      2.8,
+      2.2,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-11",
+    "position": [
+      -7,
+      1.2000000000000002,
+      -6.8999999999999995
+    ],
+    "size": [
+      2.8,
+      2.4000000000000004,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-12",
+    "position": [
+      -7,
+      1.3,
+      -7.5
+    ],
+    "size": [
+      2.8,
+      2.6,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-13",
+    "position": [
+      -7,
+      1.4000000000000001,
+      -8.1
+    ],
+    "size": [
+      2.8,
+      2.8000000000000003,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-14",
+    "position": [
+      -7,
+      1.5,
+      -8.7
+    ],
+    "size": [
+      2.8,
+      3,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-15",
+    "position": [
+      -7,
+      1.6,
+      -9.299999999999999
+    ],
+    "size": [
+      2.8,
+      3.2,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-16",
+    "position": [
+      -7,
+      1.7000000000000002,
+      -9.9
+    ],
+    "size": [
+      2.8,
+      3.4000000000000004,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-17",
+    "position": [
+      -7,
+      1.8,
+      -10.5
+    ],
+    "size": [
+      2.8,
+      3.6,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-18",
+    "position": [
+      -7,
+      1.9000000000000001,
+      -11.1
+    ],
+    "size": [
+      2.8,
+      3.8000000000000003,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "harbor-stairs-19",
+    "position": [
+      -7,
+      2,
+      -11.7
+    ],
+    "size": [
+      2.8,
+      4,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "harbor-stair-ramp",
+    "position": [
+      -7,
+      1.8102633403898971,
+      -6
+    ],
+    "size": [
+      2.8,
+      0.4,
+      13.914021704740868
+    ],
+    "color": "#bcaa8b",
+    "rotation": [
+      0.3217505543966422,
+      0,
+      0
+    ],
+    "hidden": true
+  },
+  {
+    "id": "roof-walkway",
+    "position": [
+      -1,
+      3.82,
+      -21
+    ],
+    "size": [
+      4.4,
+      0.36,
+      2.8
+    ],
+    "color": "#77634b"
+  },
+  {
+    "id": "crossing-bridge-near",
+    "position": [
+      3,
+      3.82,
+      -26.7
+    ],
+    "size": [
+      2.6,
+      0.36,
+      3.4
+    ],
+    "color": "#77634b"
+  },
+  {
+    "id": "crossing-bridge-far",
+    "position": [
+      3,
+      3.82,
+      -31.3
+    ],
+    "size": [
+      2.6,
+      0.36,
+      3.4
+    ],
+    "color": "#77634b"
+  },
+  {
+    "id": "crossing-west-rail",
+    "position": [
+      1.77,
+      4.45,
+      -29
+    ],
+    "size": [
+      0.12,
+      0.9,
+      8
+    ],
+    "color": "#77634b"
+  },
+  {
+    "id": "crossing-east-rail",
+    "position": [
+      4.23,
+      4.45,
+      -29
+    ],
+    "size": [
+      0.12,
+      0.9,
+      8
+    ],
+    "color": "#77634b"
+  },
+  {
+    "id": "tower-chamber",
+    "position": [
+      3,
+      3.5,
+      -35
+    ],
+    "size": [
+      10,
+      1,
+      6
+    ],
+    "color": "#b7ad96"
+  },
+  {
+    "id": "tower-stairs-0",
+    "position": [
+      3,
+      4.1,
+      -38.3
+    ],
+    "size": [
+      2.8,
+      0.2,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-1",
+    "position": [
+      3,
+      4.2,
+      -38.9
+    ],
+    "size": [
+      2.8,
+      0.4,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-2",
+    "position": [
+      3,
+      4.3,
+      -39.5
+    ],
+    "size": [
+      2.8,
+      0.6000000000000001,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-3",
+    "position": [
+      3,
+      4.4,
+      -40.1
+    ],
+    "size": [
+      2.8,
+      0.8,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-4",
+    "position": [
+      3,
+      4.5,
+      -40.7
+    ],
+    "size": [
+      2.8,
+      1,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-5",
+    "position": [
+      3,
+      4.6,
+      -41.3
+    ],
+    "size": [
+      2.8,
+      1.2000000000000002,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-6",
+    "position": [
+      3,
+      4.7,
+      -41.9
+    ],
+    "size": [
+      2.8,
+      1.4000000000000001,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-7",
+    "position": [
+      3,
+      4.8,
+      -42.5
+    ],
+    "size": [
+      2.8,
+      1.6,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-8",
+    "position": [
+      3,
+      4.9,
+      -43.1
+    ],
+    "size": [
+      2.8,
+      1.8,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-9",
+    "position": [
+      3,
+      5,
+      -43.7
+    ],
+    "size": [
+      2.8,
+      2,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-10",
+    "position": [
+      3,
+      5.1,
+      -44.3
+    ],
+    "size": [
+      2.8,
+      2.2,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-11",
+    "position": [
+      3,
+      5.2,
+      -44.9
+    ],
+    "size": [
+      2.8,
+      2.4000000000000004,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-12",
+    "position": [
+      3,
+      5.3,
+      -45.5
+    ],
+    "size": [
+      2.8,
+      2.6,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-13",
+    "position": [
+      3,
+      5.4,
+      -46.1
+    ],
+    "size": [
+      2.8,
+      2.8000000000000003,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-14",
+    "position": [
+      3,
+      5.5,
+      -46.7
+    ],
+    "size": [
+      2.8,
+      3,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-15",
+    "position": [
+      3,
+      5.6,
+      -47.3
+    ],
+    "size": [
+      2.8,
+      3.2,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-16",
+    "position": [
+      3,
+      5.7,
+      -47.9
+    ],
+    "size": [
+      2.8,
+      3.4000000000000004,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-17",
+    "position": [
+      3,
+      5.8,
+      -48.5
+    ],
+    "size": [
+      2.8,
+      3.6,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-18",
+    "position": [
+      3,
+      5.9,
+      -49.1
+    ],
+    "size": [
+      2.8,
+      3.8000000000000003,
+      0.6
+    ],
+    "color": "#c9b797",
+    "collision": false
+  },
+  {
+    "id": "tower-stairs-19",
+    "position": [
+      3,
+      6,
+      -49.7
+    ],
+    "size": [
+      2.8,
+      4,
+      0.6
+    ],
+    "color": "#b6a180",
+    "collision": false
+  },
+  {
+    "id": "tower-stair-ramp",
+    "position": [
+      3,
+      5.810263340389898,
+      -44
+    ],
+    "size": [
+      2.8,
+      0.4,
+      13.914021704740868
+    ],
+    "color": "#bcaa8b",
+    "rotation": [
+      0.3217505543966422,
+      0,
+      0
+    ],
+    "hidden": true
+  },
+  {
+    "id": "summit",
+    "position": [
+      3,
+      7.5,
+      -53
+    ],
+    "size": [
+      10,
+      1,
+      6
+    ],
+    "color": "#bcaf94"
+  },
+  {
+    "id": "clock-tower",
+    "position": [
+      3,
+      9,
+      -58
+    ],
+    "size": [
+      10,
+      18,
+      4
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "summit-back",
+    "position": [
+      3,
+      8.4,
+      -56
+    ],
+    "size": [
+      10,
+      0.8,
+      0.4
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "summit-west",
+    "position": [
+      -2,
+      8.4,
+      -53
+    ],
+    "size": [
+      0.4,
+      0.8,
+      6
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "summit-east",
+    "position": [
+      8,
+      8.4,
+      -53
+    ],
+    "size": [
+      0.4,
+      0.8,
+      6
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "street-east-wall",
+    "position": [
+      3.8,
+      0.4,
+      0
+    ],
+    "size": [
+      0.4,
+      0.8,
+      28
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "street-west-wall",
+    "position": [
+      -11.8,
+      0.5,
+      0
+    ],
+    "size": [
+      0.4,
+      1,
+      28
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "west-parapet",
+    "position": [
+      -10.85,
+      4.3,
+      -19
+    ],
+    "size": [
+      0.3,
+      0.6,
+      14
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "east-parapet",
+    "position": [
+      7.85,
+      4.3,
+      -19
+    ],
+    "size": [
+      0.3,
+      0.6,
+      14
+    ],
+    "color": "#bcaa8b"
+  },
+  {
+    "id": "tower-pillar-0-0",
+    "position": [
+      -2,
+      5,
+      -33
+    ],
+    "size": [
+      0.7,
+      10,
+      0.7
+    ],
+    "color": "#b0a185"
+  },
+  {
+    "id": "tower-pillar-0-1",
+    "position": [
+      -2,
+      5,
+      -38
+    ],
+    "size": [
+      0.7,
+      10,
+      0.7
+    ],
+    "color": "#b0a185"
+  },
+  {
+    "id": "tower-pillar-0-2",
+    "position": [
+      -2,
+      5,
+      -50
+    ],
+    "size": [
+      0.7,
+      10,
+      0.7
+    ],
+    "color": "#b0a185"
+  },
+  {
+    "id": "tower-pillar-0-3",
+    "position": [
+      -2,
+      5,
+      -55
+    ],
+    "size": [
+      0.7,
+      10,
+      0.7
+    ],
+    "color": "#b0a185"
+  },
+  {
+    "id": "tower-pillar-1-0",
+    "position": [
+      8,
+      5,
+      -33
+    ],
+    "size": [
+      0.7,
+      10,
+      0.7
+    ],
+    "color": "#b0a185"
+  },
+  {
+    "id": "tower-pillar-1-1",
+    "position": [
+      8,
+      5,
+      -38
+    ],
+    "size": [
+      0.7,
+      10,
+      0.7
+    ],
+    "color": "#b0a185"
+  },
+  {
+    "id": "tower-pillar-1-2",
+    "position": [
+      8,
+      5,
+      -50
+    ],
+    "size": [
+      0.7,
+      10,
+      0.7
+    ],
+    "color": "#b0a185"
+  },
+  {
+    "id": "tower-pillar-1-3",
+    "position": [
+      8,
+      5,
+      -55
+    ],
+    "size": [
+      0.7,
+      10,
+      0.7
+    ],
+    "color": "#b0a185"
+  }
+]

@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-28T09:12:03.884348+00:00",
+  "increment": 2,
+  "status": "gameplay-verified-awaiting-art-device-performance-acceptance",
+  "resolvedFinding": {
+    "severity": "P2",
+    "title": "Completed summit saves lost Contact when the legacy page cache was missing",
+    "source": "test-results/independent-increment-2/review-summary.json",
+    "fix": "Recover Contact from the normalized clockSolved flag and summit checkpoint while restoring the other earned pages. No mission facts or session visit history are synthesized."
+  },
+  "regression": {
+    "beforeFix": "The new completed-summit test failed with only About, Skills and Projects restored.",
+    "afterFix": "Both new regression tests pass.",
+    "cases": [
+      "Missing, malformed and partial chapter caches restore all four earned pages from a valid summit save",
+      "A chamber checkpoint restores three pages and does not infer summit completion",
+      "Unsolved, inconsistent and future-version summit saves do not grant Contact",
+      "Restore preserves MENU state, validated mission facts and empty session visit history"
+    ]
+  },
+  "automated": {
+    "command": "npm.cmd test",
+    "passed": true,
+    "total": 46,
+    "coreAndState": 29,
+    "physics": 17
+  },
+  "productionBuild": {
+    "command": "npm.cmd run build",
+    "passed": true,
+    "strictTypeScript": true,
+    "warning": "Existing large engine chunk warning remains"
+  },
+  "browser": {
+    "tool": "Existing standalone headless Chrome harness using an isolated profile",
+    "inAppDiscovery": [],
+    "preview": "http://127.0.0.1:5174/",
+    "normal": {
+      "quality": "MEDIUM",
+      "reducedMotion": false,
+      "result": "test-results/contact-recovery/browser/result.json",
+      "passed": true,
+      "firstPerson": true,
+      "quickPortfolio": true,
+      "avatarRequested": false,
+      "mouseControl": "pointer-lock",
+      "audioStarted": true,
+      "fullRoute": true,
+      "plankPauseAndQuick": true,
+      "summitContactRecovery": true,
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\contact-recovery\\browser",
+      "movement": {
+        "before": "-0.00, 0.90, 8.00",
+        "after": "-0.00, 0.90, 4.91"
+      },
+      "errors": []
+    },
+    "lowReduced": {
+      "result": "test-results/contact-recovery/low-reduced/result.json",
+      "passed": true,
+      "firstPerson": true,
+      "quickPortfolio": true,
+      "avatarRequested": false,
+      "mouseControl": "pointer-lock",
+      "audioStarted": true,
+      "fullRoute": true,
+      "plankPauseAndQuick": false,
+      "summitContactRecovery": true,
+      "reducedMotion": true,
+      "quality": "LOW",
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\contact-recovery\\low-reduced",
+      "movement": {
+        "before": "-0.00, 0.90, 8.00",
+        "after": "0.00, 0.90, 5.15"
+      },
+      "errors": []
+    },
+    "notes": [
+      "The initial new placement assertion ran with the host reduced-motion preference and failed because placement settled immediately. The harness now explicitly selects the motion preference for each run.",
+      "Low/reduced reports plankPauseAndQuick=false because immediate placement has no animation to pause; immediate settlement and the full route passed.",
+      "Narrow viewport checks are emulation, not a real touch-device test.",
+      "Normal run preceded the final harness addition of explicit settings confirmation; the Low/reduced run exercises that shared settings path."
+    ]
+  },
+  "visualReview": {
+    "inspected": [
+      "test-results/contact-recovery/browser/damaged-stair.png",
+      "test-results/contact-recovery/browser/placed-plank.png",
+      "test-results/contact-recovery/browser/summit-contact-recovered.png"
+    ],
+    "status": "Representative runtime captures inspected; final harbor composition and seam/art acceptance remain pending"
+  },
+  "artifacts": [
+    {
+      "path": "src/game/store.ts",
+      "bytes": 8549,
+      "sha256": "5e451273389d6cb4c74e07aa0d9d7cfb8324a6ada207c9b088e0dc1b9370bcac"
+    },
+    {
+      "path": "tests/mission.test.mjs",
+      "bytes": 9812,
+      "sha256": "4b8e9a0681c70969d0d8960475d30df4cfe98dc2795a1eac53986d8c0c2b8457"
+    },
+    {
+      "path": "scripts/browser-check.mjs",
+      "bytes": 31200,
+      "sha256": "086a16103f2167758bc3a8e9f8e9dbc5e0997199365157e5167a19b06db9736e"
+    },
+    {
+      "path": "public/assets/models/citadel-environment.glb",
+      "bytes": 8964996,
+      "sha256": "ec733056a7ae4f01eb2f6b2d81a0bcea074fb383519f8b1bfa06f4f136167236"
+    },
+    {
+      "path": "design/blender/forgotten-citadel.blend",
+      "bytes": 10126179,
+      "sha256": "83d41a6c462f4a1941448f304b1be7543d8d84a24c08634c1e93b27b07b21693"
+    }
+  ],
+  "originalEnvironmentUnchanged": true,
+  "originalBlenderUnchanged": true,
+  "remaining": [
+    "Final harbor composition/material/edge polish and close-up visual/collision seam acceptance",
+    "Real touch interaction and representative device/browser matrix",
+    "Measured frame time, draw cost, GPU and texture-memory budget"
+  ],
+  "next": "Finish the harbor art/device/performance acceptance before Increment 3",
+  "warnings": [
+    "Existing Rapier initialization deprecation warning",
+    "No in-app browser, real-touch or measured GPU acceptance is claimed"
+  ],
+  "published": false
+}

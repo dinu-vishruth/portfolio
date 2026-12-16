@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tsbuildinfo
+test-results/
+*.blend1
+*.blend2
+design/blender/citadel-source.glb
+.env*
+.npm-cache/

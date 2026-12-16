@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-03",
+  "localOnly": true,
+  "build": "passed strict TypeScript and Vite",
+  "automatedChecks": {
+    "core": 69,
+    "realRapier": 32,
+    "total": 101,
+    "passed": true
+  },
+  "character": {
+    "file": "public/assets/models/adventurer.glb",
+    "bytes": 5087756,
+    "sha256": "b082058411c5baf26076fb005d083a3f2ae094b03829e206fe583fc1644bf087",
+    "meshes": 8,
+    "primitives": 9,
+    "vertices": 27118,
+    "skinnedVertices": 27118,
+    "triangles": 46674,
+    "bones": 53,
+    "materials": 9,
+    "images": 11,
+    "animations": [
+      {
+        "name": "Idle",
+        "duration": 2.5,
+        "channels": 159,
+        "movingChannels": 18
+      },
+      {
+        "name": "Inspect",
+        "duration": 2,
+        "channels": 159,
+        "movingChannels": 20
+      },
+      {
+        "name": "Jog",
+        "duration": 0.9333333373069763,
+        "channels": 159,
+        "movingChannels": 20
+      },
+      {
+        "name": "Jump",
+        "duration": 2.5,
+        "channels": 159,
+        "movingChannels": 17
+      },
+      {
+        "name": "JumpStart",
+        "duration": 1.3333333730697632,
+        "channels": 159,
+        "movingChannels": 48
+      },
+      {
+        "name": "Land",
+        "duration": 1.2666666507720947,
+        "channels": 159,
+        "movingChannels": 50
+      },
+      {
+        "name": "Mechanical",
+        "duration": 2.6666667461395264,
+        "channels": 159,
+        "movingChannels": 19
+      },
+      {
+        "name": "PickUp",
+        "duration": 0.8333333134651184,
+        "channels": 159,
+        "movingChannels": 30
+      },
+      {
+        "name": "Sprint",
+        "duration": 0.6666666865348816,
+        "channels": 159,
+        "movingChannels": 20
+      },
+      {
+        "name": "Walk",
+        "duration": 1.3333333730697632,
+        "channels": 159,
+        "movingChannels": 22
+      }
+    ],
+    "imageSizes": [
+      {
+        "name": "middleage_lightskinned_male_diffuse",
+        "width": 2048,
+        "height": 2048,
+        "encodedBytes": 201632
+      },
+      {
+        "name": "eyebrow001",
+        "width": 512,
+        "height": 512,
+        "encodedBytes": 33764
+      },
+      {
+        "name": "eyelashes01",
+        "width": 512,
+        "height": 512,
+        "encodedBytes": 47636
+      },
+      {
+        "name": "brown_eye",
+        "width": 512,
+        "height": 512,
+        "encodedBytes": 10220
+      },
+      {
+        "name": "male_casualsuit01_normal",
+        "width": 1024,
+        "height": 1024,
+        "encodedBytes": 53980
+      },
+      {
+        "name": "Weathered stone shirt",
+        "width": 1024,
+        "height": 1024,
+        "encodedBytes": 61262
+      },
+      {
+        "name": "Dark olive trousers",
+        "width": 1024,
+        "height": 1024,
+        "encodedBytes": 23016
+      },
+      {
+        "name": "shoes04_normal",
+        "width": 1024,
+        "height": 1024,
+        "encodedBytes": 93044
+      },
+      {
+        "name": "shoes04_diffuse",
+        "width": 1024,
+        "height": 1024,
+        "encodedBytes": 86760
+      },
+      {
+        "name": "short01_diffuse",
+        "width": 1024,
+        "height": 1024,
+        "encodedBytes": 306338
+      },
+      {
+        "name": "teeth",
+        "width": 512,
+        "height": 512,
+        "encodedBytes": 45880
+      }
+    ],
+    "textureRgbaBytes": 46137344,
+    "textureMipmapEstimateBytes": 61516459
+  },
+  "browser": {
+    "final-medium": {
+      "passed": true,
+      "thirdPerson": true,
+      "firstPerson": false,
+      "quickPortfolio": true,
+      "avatarRequested": true,
+      "characterRequired": true,
+      "mouseControl": "pointer-lock",
+      "audioStarted": true,
+      "fullRoute": true,
+      "adventureRoute": true,
+      "plankPauseAndQuick": true,
+      "gatePauseAndQuick": true,
+      "summitContactRecovery": true,
+      "reducedMotion": false,
+      "quality": "MEDIUM",
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\third-person\\final-medium",
+      "movement": {
+        "before": "-5.80, 0.90, 11.40",
+        "after": "-6.01, 0.90, 7.09"
+      },
+      "errors": []
+    },
+    "final-low": {
+      "passed": true,
+      "thirdPerson": true,
+      "firstPerson": false,
+      "quickPortfolio": true,
+      "avatarRequested": true,
+      "characterRequired": true,
+      "mouseControl": "pointer-lock",
+      "audioStarted": true,
+      "fullRoute": true,
+      "adventureRoute": true,
+      "plankPauseAndQuick": false,
+      "gatePauseAndQuick": true,
+      "summitContactRecovery": true,
+      "reducedMotion": true,
+      "quality": "LOW",
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001681) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "screenshots": "C:\\Users\\Dinu\\Documents\\portfolio\\forgotten-citadel-v3\\test-results\\third-person\\final-low",
+      "movement": {
+        "before": "-5.80, 0.90, 11.40",
+        "after": "-5.80, 0.90, 8.49"
+      },
+      "errors": []
+    }
+  },
+  "preservation": "preservation.json",
+  "limits": "See REPORT.md for exact wardrobe, stubble, traversal animation, ground contact and real-device/performance acceptance"
+}
