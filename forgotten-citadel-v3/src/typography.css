@@ -1,0 +1,91 @@
+/* Latin WOFF2 subsets from Fontsource. Each family ships with its OFL license. */
+@font-face {
+  font-family: 'Archivo Black';
+  src: url('/assets/fonts/archivo-black/archivo-black-latin-400-normal.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Water Brush';
+  src: url('/assets/fonts/water-brush/water-brush-latin-400-normal.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  src: url('/assets/fonts/source-sans-3/source-sans-3-latin-wght-normal.woff2') format('woff2');
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+:root {
+  --display: 'Archivo Black', 'Arial Black', sans-serif;
+  --script: 'Water Brush', 'Segoe Script', cursive;
+  --body: 'Source Sans 3', 'Segoe UI', sans-serif;
+  font-family: var(--body);
+}
+
+.arrival, .summit-contact, .field-journal, .quick-portfolio { container-type: inline-size; }
+.arrival h1, .summit-contact h2, .quick-heading h2, .brand {
+  font: 400 9.55cqi/1.04 var(--display);
+  text-transform: uppercase;
+  letter-spacing: -.045em;
+  color: #fff6e5;
+  text-shadow: 0 2px 4px #10120f80;
+}
+.arrival h1, .summit-contact h2 {
+  mask-image: url('./title-grain.svg');
+  max-width: none;
+}
+.initials { color: #f06b50; }
+.brand { font-size: .9rem; letter-spacing: .025em; line-height: 1.18; }
+.brand small { font-family: var(--body); font-weight: 600; }
+.quick-heading h2 { font-size: clamp(1.05rem, 4.65vw, 2rem); }
+
+.arrival .profession, .summit-contact .profession, .quick-heading .profession {
+  color: #f4d69e;
+  font: 400 clamp(2rem, 8cqi, 3rem)/1.22 var(--script);
+  letter-spacing: .015em;
+  text-shadow: 0 2px 5px #15160ecc;
+}
+.quick-heading .profession { font-size: 1.8rem; }
+.arrival-intro, .summit-contact > p:not(.eyebrow):not(.profession), .journal-content .journal-lead,
+.engineer-note, .cipher-riddle, .inscription, .respawning {
+  font-family: var(--body);
+  font-style: normal;
+}
+.arrival-intro { font-size: clamp(1.05rem, 1.35vw, 1.2rem); line-height: 1.5; }
+.eyebrow { font-weight: 700; }
+.arrival-actions > .primary, .quick-nav button, .journal-nav button, .pause-panel > button {
+  font-family: var(--body);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: .065em;
+}
+.arrival-actions > .primary { font-size: 1rem; }
+.journal-heading h2, .locked-chapter h2, .pause-panel h2, .failure h2, .traversal-overlay h2 {
+  font-family: var(--display);
+  letter-spacing: -.035em;
+  line-height: 1.13;
+  overflow-wrap: anywhere;
+}
+.journal-heading h2 { font-size: clamp(1.85rem, 3.25vw, 2.7rem); }
+.journal-heading em { font: 400 1.17em/1.2 var(--script); letter-spacing: 0; }
+h3, .case-study h4 { font-family: var(--body); font-weight: 650; }
+
+@media (max-width: 700px) {
+  .brand { font-size: .75rem; }
+  .quick-heading .profession { font-size: 1.45rem; }
+  .quick-nav button, .journal-nav button { font-size: .8rem; letter-spacing: .02em; }
+  .arrival-intro { font-size: 1rem; line-height: 1.45; }
+}
+@container (max-width: 440px) {
+  .journal-nav button { flex-direction: column; font-size: .8rem; padding-inline: .15rem; letter-spacing: .02em; }
+  .locked-chapter h2 { font-size: 1.85rem; }
+}
+@container (max-width: 335px) {
+  .quick-nav, .journal-nav { display: grid; grid-template-columns: 1fr 1fr; }
+  .journal-nav button { flex-direction: row; }
+  .quick-nav button, .journal-nav button { min-height: 2.5rem; padding: .3rem; }
+}
+@media (forced-colors: active) {
+  .arrival h1, .summit-contact h2 { mask-image: none; }
+}

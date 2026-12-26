@@ -1,31 +1,17 @@
 import { useEffect, useMemo, useRef } from 'react';
-import { useFrame, useThree } from '@react-three/fiber';
-import { Color, DataTexture, EquirectangularReflectionMapping, LinearFilter, Mesh, MeshStandardMaterial, PointLight, DirectionalLight, Fog, HemisphereLight, Object3D, Vector3 } from 'three';
+import { useFrame, useLoader, useThree } from '@react-three/fiber';
+import { Color, CubeUVReflectionMapping, LinearFilter, TextureLoader, Mesh, MeshStandardMaterial, PointLight, DirectionalLight, Fog, HemisphereLight, Object3D, Vector3 } from 'three';
 import { QUALITY } from '../core/config';
 import { runtime } from '../game/runtime';
 import { useGame } from '../game/store';
 import { advanceDusk, LIGHT_PALETTE, sunDirection } from './lighting';
 
-// A small sky capture for rough reflections on wet rock, bronze and leather.
-// The renderer filters it once for the different material roughness levels.
-function coastalLight(){
-  const width=128,height=64,pixels=new Uint8Array(width*height*4);
-  const horizon=new Color('#d9e4e8'),sky=new Color('#76aede'),land=new Color('#6e5742'),c=new Color();
-  for(let y=0;y<height;y++){
-    const h=Math.sin(Math.PI*((y+.5)/height-.5));
-    c.copy(horizon).lerp(h>0?sky:land,1-Math.exp(-Math.abs(h)*3));
-    for(let x=0;x<width;x++){
-      const shade=h<0?.65+.17*Math.cos(x*.34):1;
-      const i=4*(y*width+x);
-      pixels[i]=255*c.r*shade;pixels[i+1]=255*c.g*shade;pixels[i+2]=255*c.b*shade;pixels[i+3]=255;
-    }
-  }
-  const map=new DataTexture(pixels,width,height);
-  map.mapping=EquirectangularReflectionMapping;map.magFilter=map.minFilter=LinearFilter;map.needsUpdate=true;
-  return map;
-}
+// scripts/bake-light.html exports Three's filtered reflection levels in GPU row order.
+const lightUrl = new URL('./coastal-light.png', import.meta.url).href;
+useLoader.preload(TextureLoader, lightUrl);
 
 export function SceneLighting() {
+  const lightMap = useLoader(TextureLoader, lightUrl);
   const light = useRef<DirectionalLight>(null), fill = useRef<HemisphereLight>(null);
   const practical = useRef<PointLight>(null), workshop = useRef<PointLight>(null);
   const shadowAge = useRef(1);
@@ -35,7 +21,13 @@ export function SceneLighting() {
   const data = useMemo(() => ({ target: new Object3D(), right:new Vector3(), up:new Vector3(), sun: new Vector3(), fog: new Fog(LIGHT_PALETTE.day.fog, 15, 138), background: new Color(LIGHT_PALETTE.day.fog), day: Object.fromEntries(Object.entries(LIGHT_PALETTE.day).map(([k, v]) => [k, new Color(v)])), dusk: Object.fromEntries(Object.entries(LIGHT_PALETTE.dusk).map(([k, v]) => [k, new Color(v)])) }), []);
   useEffect(() => {
     const oldEnvironment=scene.environment,oldIntensity=scene.environmentIntensity;
-    const capture=quality==='LOW'?null:coastalLight();
+    const capture=quality==='LOW'?null:lightMap.clone();
+    if (capture) {
+      capture.mapping = CubeUVReflectionMapping;
+      capture.flipY = false;
+      capture.generateMipmaps = false;
+      capture.minFilter = LinearFilter;
+    }
     // Full image-based lighting on High. On Medium only reflective surfaces
     // sample the filtered sky; rough limestone uses the matched hemisphere.
     const reflective = new Set<MeshStandardMaterial>();
@@ -57,12 +49,13 @@ export function SceneLighting() {
       scene.fog=oldFog;scene.background=oldBackground;scene.environment=oldEnvironment;
       scene.environmentIntensity=oldIntensity;capture?.dispose();
     };
-  }, [scene, data,quality,mission]);
+  }, [scene, data, quality, mission, lightMap]);
   // Update before atmosphere shaders: sky, water, key, fill and fog share the
   // same direction, palette and single dusk transition on every frame.
   useFrame((_, dt) => {
     const game = useGame.getState();
-    const t = advanceDusk(runtime.environmentDusk, game.checkpoint === 'summit', game.reducedMotion, dt);
+    const atSummit = game.checkpoint === 'summit' && game.state !== 'MENU' && game.state !== 'LOADING';
+    const t = advanceDusk(runtime.environmentDusk, atSummit, game.reducedMotion, dt);
     runtime.environmentDusk = t;
     sunDirection(t, data.sun);
     data.fog.color.copy(data.day.fog).lerp(data.dusk.fog, t);

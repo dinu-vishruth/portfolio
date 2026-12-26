@@ -13,6 +13,6 @@ Current goal: one third-person mission with time to discover solutions and a fre
 | Free character/camera restoration | Implemented for local review: anatomical CC0 human, ten retargeted clips, locomotion blending, contact corrections, shoulder camera/orbit/zoom/collision and first-person fallback. See [report and explicit remaining wardrobe/animation acceptance](design/review/third-person/REPORT.md). |
 | Release | Future: explicitly select and validate V3 hosting. No deployment in Phase 0. |
 
-The existing opening/Quick Portfolio, saved Contact recovery and clock/workshop are preserved. Climb/mantle/rope is required. The suite contains 101 checks, including 32 real-Rapier cases. Exact Henley/cargo/stubble authoring, traversal animation refinement, real-device performance and user art acceptance remain open.
+The existing opening/Quick Portfolio, saved Contact recovery and clock/workshop are preserved. Climb/mantle/rope is required. The suite contains 131 checks, including 39 real-Rapier cases. Exact Henley/cargo/stubble authoring, traversal animation refinement, real-device performance and user art acceptance remain open.
 
 Historical increment results remain in `design/review/`. The [older implementation plan](design/IMPLEMENTATION_ROADMAP.md), [asset plan](design/ASSET_INVENTORY.md) and [state specification](design/MISSION_STATE_MACHINE.md) include additional proposals; current implementation is documented in [architecture](ARCHITECTURE.md). Their old 3-5 minute schedule remains superseded by the current target.

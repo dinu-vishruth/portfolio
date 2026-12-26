@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { Suspense, useEffect, useRef } from 'react';
 import { Group } from 'three';
 import { useFrame } from '@react-three/fiber';
 import { CapsuleCollider, RigidBody, useBeforePhysicsStep, useRapier, type RapierRigidBody } from '@react-three/rapier';
@@ -13,7 +13,7 @@ import { advanceTraversal, ROPE } from './traversal';
 import { Explorer } from './Explorer';
 import { CarryCollision } from '../physics/carryCollision';
 
-export function Player() {
+export function Player({ prepared }: { prepared: boolean }) {
   const body = useRef<RapierRigidBody>(null);
   const visual = useRef<Group>(null);
   const motion = useRef(freshMotion());
@@ -57,12 +57,15 @@ export function Player() {
     };
   }, [world]);
 
-  // This subtree commits only once the harbor and explorer have both loaded.
-  // Wait for Three to finish drawing it before uncovering the live scene.
+  // The menu camera only needs the coast. Movement still requires a mounted rig.
   useFrame(({ gl }) => {
-    if (!motor.current || useGame.getState().sceneReady) return;
+    const game = useGame.getState();
+    if (!prepared || !motor.current || (game.sceneReady && game.state !== 'LOADING')) return;
     if (firstFrame.current === null) firstFrame.current = gl.info.render.frame;
-    else if (gl.info.render.frame > firstFrame.current) useGame.getState().ready();
+    else if (gl.info.render.frame > firstFrame.current) {
+      if (runtime.character.ready) game.ready();
+      else if (!game.sceneReady) useGame.setState({ sceneReady: true });
+    }
   });
 
   const teleport = () => {
@@ -76,7 +79,7 @@ export function Player() {
     Object.assign(runtime.player, { position: { ...cp.spawn }, yaw: 0, speed: 0, grounded: false, movement: 'FALLING', teleportSerial: runtime.player.teleportSerial + 1 });
     Object.assign(runtime.look, { yaw: CAMERA.initialYaw, pitch: useGame.getState().viewMode==='THIRD_PERSON'?.18:0 });
     respawnTime.current = 0;
-    useGame.setState(s => ({ state: s.sceneReady ? 'EXPLORING' : 'LOADING' }));
+    useGame.setState(s => ({ state: s.sceneReady && runtime.character.ready ? 'EXPLORING' : 'LOADING' }));
   };
 
   useBeforePhysicsStep(() => {
@@ -178,6 +181,6 @@ export function Player() {
 
   return <RigidBody ref={body} type="kinematicPosition" colliders={false} position={[spawn.x, spawn.y, spawn.z]} enabledRotations={[false, false, false]}>
     <CapsuleCollider args={[PLAYER.halfHeight, PLAYER.radius]} />
-    <group ref={visual}><Explorer /></group>
+    <group ref={visual}><Suspense fallback={null}><Explorer /></Suspense></group>
   </RigidBody>;
 }

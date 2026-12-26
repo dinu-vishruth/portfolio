@@ -1,6 +1,20 @@
 import { STAIR_BREAK } from './harborDesign.ts';
 import type { BufferGeometry } from 'three';
 
+// Apply the same cuts to the production export and the dev server's source GLB.
+export function prepareCoastGeometry(name: string, source: BufferGeometry) {
+  let geometry = source;
+  if (name === 'ENV_paving') {
+    const damaged = damagedStairGeometry(source);
+    geometry = withoutOldTowerStair(damaged);
+    damaged.dispose();
+  }
+  if (name === 'ENV_iron' || name === 'ENV_glow') geometry = withoutHarborLantern(source);
+  const result = withoutWestBypass(geometry);
+  if (geometry !== source) geometry.dispose();
+  return result;
+}
+
 // Both the old authored export and a future regenerated export are supported:
 // only complete faces belonging to the missing treads are removed.
 export function damagedStairGeometry(source: BufferGeometry) {

@@ -1,5 +1,17 @@
 ﻿# The Forgotten Citadel: active asset inventory
 
+## Portfolio typography
+
+The site serves Latin WOFF2 files from [public/assets/fonts](public/assets/fonts). Each folder includes its SIL Open Font License 1.1. The title texture comes from the original procedural mask in `src/title-grain.svg`.
+
+| Family | Use | Fontsource package |
+| --- | --- | --- |
+| [Archivo Black](https://fontsource.org/fonts/archivo-black) | Titles and headings | `@fontsource/archivo-black@5.3.1` |
+| [Water Brush](https://fontsource.org/fonts/water-brush) | Signature and journal accents | `@fontsource/water-brush@5.3.1` |
+| [Source Sans 3](https://fontsource.org/fonts/source-sans-3) | Menus, controls and body copy | `@fontsource-variable/source-sans-3@5.3.2` |
+
+## Environment and characters
+
 Actual base GLB: **8,964,996 bytes, 32 meshes, 16 materials, 138,998 triangles, eight embedded WebP images, zero animation clips**. The older 14 batches / 134,958 triangles describe pre-export source geometry. Runtime adventure dressing adds 123,076 source triangles. These artifact figures are not rendered-frame or GPU-memory measurements. See [Phase 0](design/PHASE0_BASELINE.md) for fresh measurements and limitations.
 
 See [ASSET_INVENTORY](design/ASSET_INVENTORY.md) for existing assets, reuse/replacement decisions, required hero assets, source candidates, licensing/provenance requirements and proposed browser budgets.

@@ -18,12 +18,17 @@ class GameBoundary extends Component<{ children: ReactNode }, { error: string | 
 
 export default function App() {
   const level = useGame(s => s.level);
+  const sceneReady = useGame(s => s.sceneReady);
   const [failure, setFailure] = useState<string | null>(null);
   const onFailure = useCallback((message: string) => setFailure(message), []);
   return <div className="game">
     <div className="scene-layer">{failure ? <Failure message={failure} /> : <GameBoundary>
       <Suspense fallback={null}><GameCanvas key={level} onFailure={onFailure} /></Suspense>
     </GameBoundary>}</div>
+    {!sceneReady && !failure && level === 'MISSION' && <picture className="coast-preview" aria-hidden="true">
+      <source media="(width < 700px)" srcSet={new URL('./harbor-portrait.webp', import.meta.url).href} />
+      <img alt="" src={new URL('./harbor-desktop.webp', import.meta.url).href} />
+    </picture>}
     <Interface />
   </div>;
 }

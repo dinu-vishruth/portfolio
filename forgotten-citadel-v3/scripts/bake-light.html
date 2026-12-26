@@ -1,0 +1,44 @@
+<!doctype html>
+<title>Coastal reflection map</title>
+<p>Run through the Vite dev server. Save the exported texture in src/world.</p>
+<script type="module">
+import {
+  Color, DataTexture, DataUtils, EquirectangularReflectionMapping, LinearFilter,
+  PMREMGenerator, WebGLRenderer,
+} from 'three';
+
+// Preserve the original directional sky and ground values in linear space.
+const width=128,height=64,pixels=new Uint8Array(width*height*4);
+const horizon=new Color('#d9e4e8'),sky=new Color('#76aede'),land=new Color('#6e5742'),c=new Color();
+for(let y=0;y<height;y++){
+  const h=Math.sin(Math.PI*((y+.5)/height-.5));
+  c.copy(horizon).lerp(h>0?sky:land,1-Math.exp(-Math.abs(h)*3));
+  for(let x=0;x<width;x++){
+    const shade=h<0?.65+.17*Math.cos(x*.34):1;
+    const i=4*(y*width+x);
+    pixels[i]=255*c.r*shade;pixels[i+1]=255*c.g*shade;pixels[i+2]=255*c.b*shade;pixels[i+3]=255;
+  }
+}
+const map=new DataTexture(pixels,width,height);
+map.mapping=EquirectangularReflectionMapping;map.magFilter=map.minFilter=LinearFilter;map.needsUpdate=true;
+const renderer = new WebGLRenderer();
+const generator = new PMREMGenerator(renderer);
+const target = generator.fromEquirectangular(map);
+const canvas = document.createElement('canvas');
+canvas.width = target.width;
+canvas.height = target.height;
+const ctx = canvas.getContext('2d');
+const data = ctx.createImageData(target.width, target.height);
+const rgba = new Uint16Array(data.data.length);
+renderer.readRenderTargetPixels(target, 0, 0, target.width, target.height, rgba);
+for (let i = 0; i < rgba.length; i++) {
+  data.data[i] = i % 4 === 3 ? 255 : 255 * DataUtils.fromHalfFloat(rgba[i]);
+}
+ctx.putImageData(data, 0, 0);
+const link = document.createElement('a');
+link.download = 'coastal-light.png';
+link.href = canvas.toDataURL();
+link.textContent = 'Save coastal-light.png';
+document.body.append(link, canvas);
+target.dispose(); generator.dispose(); map.dispose(); renderer.dispose();
+</script>

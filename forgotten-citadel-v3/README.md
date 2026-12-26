@@ -14,6 +14,16 @@ npm.cmd run preview
 
 Open **http://127.0.0.1:5174/**. Keep the terminal running and press Ctrl+C to stop it. If preview is already running, rebuilding and refreshing the page loads the new version.
 
+The production build optimizes the two mission models in `dist/` after Vite finishes. It leaves the original GLBs in `public/` available for development. Use the production preview for startup measurements. The [startup performance and typography pass](design/review/startup-performance/REPORT.md) records the loading changes, measurements and limits.
+
+With preview running, set `PREVIEW_URL=http://127.0.0.1:5174/` and run `node scripts/browser-check.mjs` with one of these environment variables. Use a fresh `BROWSER_PROFILE` for each cold run.
+
+- `STARTUP_ONLY=1` checks for duplicate model downloads, verifies the live canvas and records startup timing. The initial still image does not count as a ready scene.
+- `DELAY_CHARACTER=1` holds the character download until the harbor appears and checks that an early Start mission click succeeds when the download resumes.
+- `PROFILE_STARTUP=1` saves a CPU profile alongside the timing report.
+
+After changing the menu camera or harbor artwork, use `CAPTURE_COAST=1` to export the two WebP previews into `BROWSER_OUTPUT` and copy them to `src/`. If the reflection palette or Three.js cube layout changes, open `/scripts/bake-light.html` on the Vite development server and save its output to `src/world/coastal-light.png`.
+
 For development, `npm.cmd run dev` serves **http://127.0.0.1:5173/**. Build/preview is the reliable route in this restricted Windows session, where esbuild’s development dependency scan can encounter filesystem denials. A clean dependency installation uses `npm.cmd ci`.
 
 Workspace-root `dev`, `build`, `test`, `preview` and `start` now target V3. Explicit root commands are `npm.cmd run dev:v3`, `build:v3`, `test:v3` and `preview:v3`. `start` previews the last build; it does not rebuild. The older application is preserved under the root `dev:legacy`, `start:legacy`, `build:legacy` and `test:legacy` commands. Its hosting manifest is unchanged; V3 is not published by these local commands.
