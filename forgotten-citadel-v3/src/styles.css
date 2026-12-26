@@ -112,3 +112,11 @@ a.action.primary{background:linear-gradient(110deg,#eed4a0,#cba464);color:#26271
     color:#f9f0e0; border:0; border-bottom:1px solid #ead6aa80; background:transparent; }
   .mission-guidance .hint-request:hover { color:#f8d98f; background:#1223238c; }
 }
+.coast-preview, .coast-preview img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}

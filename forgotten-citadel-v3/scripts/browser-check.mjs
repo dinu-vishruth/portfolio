@@ -19,6 +19,7 @@ const child = spawn(chrome, ['--headless=new', '--no-sandbox', '--disable-dev-sh
 let serial = 0, buffer = '', browserLog = '', session;
 const pending = new Map(), errors = [];
 const requests = [];
+let heldCharacterRequest;
 const audioStates = [];
 let mouseControl = 'not-checked';
 const performanceBaseline = {
@@ -49,6 +50,7 @@ child.stdio[4].on('data', chunk => {
     if (message.id && pending.has(message.id)) { const p = pending.get(message.id); pending.delete(message.id); message.error ? p.reject(new Error(JSON.stringify(message.error))) : p.resolve(message.result); }
     if (message.method === 'Runtime.exceptionThrown') errors.push(message.params.exceptionDetails.exception?.description ?? message.params.exceptionDetails.text);
     if (message.method === 'Network.requestWillBeSent') requests.push(message.params.request.url);
+    if (message.method === 'Fetch.requestPaused') heldCharacterRequest = message.params.requestId;
     if (message.method === 'WebAudio.contextCreated' || message.method === 'WebAudio.contextChanged') audioStates.push(message.params.context.contextState);
     if (message.method === 'Log.entryAdded' && message.params.entry.level === 'error') errors.push(message.params.entry.text);
     if (message.method === 'Runtime.consoleAPICalled' && message.params.type === 'error') errors.push(message.params.args.map(arg => arg.value ?? arg.description ?? '').join(' '));
@@ -178,6 +180,11 @@ async function captureCanvas(name) {
     document.head.append(style);
   })()`);
   try {
+    if (process.env.CAPTURE_COAST === '1' && name.startsWith('harbor-')) {
+      // Capture the game's own menu camera for the lightweight first paint.
+      const { data } = await send('Page.captureScreenshot', { format: 'webp', quality: 65 });
+      await writeFile(resolve(output, `${name}.webp`), Buffer.from(data, 'base64'));
+    }
     return await screenshot(name);
   } finally {
     await evaluate("document.getElementById('qa-isolate-canvas').remove()");
@@ -298,6 +305,32 @@ async function walkTo(x, z, contactAtEnd = false,precision,stopAtPrompt) {
   await keys([]); await screenshot('route-failure');
   throw new Error(`Could not reach ${x}, ${z}; actual=${await playerPosition()}`);
 }
+async function checkSummitReturn() {
+  for (const [name, viewport] of [['desktop', desktop], ['mobile', portrait]]) {
+    await resizeArrival(viewport);
+    await screenshot('saved-menu-' + name);
+    assert(await evaluate(`!!document.querySelector('.arrival .primary') &&
+      !document.querySelector('.summit-contact, .at-summit')`), 'Saved summit leaked onto the start menu');
+  }
+  await evaluate(`document.querySelector('[aria-label="Open field journal"]').click()`);
+  await click('Contact');
+  assert(await evaluate(`!!document.querySelector('.field-journal a[download]')`), 'Earned contact page missing');
+  await evaluate(`document.querySelector('[aria-label="Close field journal"]').click()`);
+  await waitFor(`!!document.querySelector('.arrival') && !document.querySelector('.summit-contact')`, 'return to menu');
+  await click('Start mission');
+  await waitFor(`!!document.querySelector('.summit-contact a[download]') && !document.querySelector('.scene-loading')`, 'resume summit', 100);
+  assert(await evaluate(`!document.querySelector('.arrival, .at-arrival') &&
+    JSON.parse(localStorage.getItem('engineers-legacy-v2')).checkpoint === 'summit'`), 'Resume failed to keep the summit');
+  await screenshot('resumed-summit-mobile');
+  await resizeArrival(desktop);
+  await screenshot('resumed-summit-desktop');
+  await send('Page.reload');
+  await waitFor(`!!document.querySelector('.arrival') && !document.querySelector('.scene-loading')`, 'return after reload', 200);
+  assert.equal(await evaluate(`!!document.querySelector('.summit-contact, .at-summit')`), false);
+  assert.equal(errors.length, 0, errors.join('\n'));
+  console.log('Saved summit passed on desktop, mobile, journal close, resume and reload.');
+}
+
 async function run(){
 try {
   const { targetId } = await send('Target.createTarget', { url: 'about:blank' }, false);
@@ -309,12 +342,45 @@ try {
   // Keep each run independent of the host's accessibility setting.
   await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: reducedMotion ? 'reduce' : 'no-preference' }] });
   const resetSave = await send('Page.addScriptToEvaluateOnNewDocument', { source: process.env.RESUME_WORKSHOP==='1'?'':"localStorage.removeItem('forgotten-citadel-discoveries-v1'); localStorage.removeItem('engineers-legacy-v2')" });
+  if (process.env.SAVED_SUMMIT === '1') {
+    // Load an earned checkpoint in the disposable browser, then use normal persistence on reload.
+    await send('Page.removeScriptToEvaluateOnNewDocument', resetSave);
+    const fixture = await send('Page.addScriptToEvaluateOnNewDocument', { source: `
+      localStorage.setItem('engineers-legacy-v2', JSON.stringify({
+        version: 2, checkpoint: 'summit', journalRead: true, timberCollected: true, plankPlaced: true,
+        skillsRead: true, ropeCrossed: true, clockSolved: true, workshopEntered: true
+      }));
+    ` });
+    await send('Emulation.setDeviceMetricsOverride', desktop);
+    await send('Page.navigate', { url: performanceBaseline.conditions.url });
+    await waitFor(`!!document.querySelector('.arrival') && !document.querySelector('.scene-loading')`, 'saved menu', 200);
+    await send('Page.removeScriptToEvaluateOnNewDocument', fixture);
+    return await checkSummitReturn();
+  }
   await send('Emulation.setDeviceMetricsOverride', desktop);
+  if (process.env.BAKE_LIGHT === '1') {
+    await send('Page.navigate', { url: 'http://127.0.0.1:5173/scripts/bake-light.html' });
+    await waitFor(`!!document.querySelector('a[download="coastal-light.png"]')`, 'filtered reflection map', 120);
+    const png = await evaluate(`document.querySelector('a[download="coastal-light.png"]').href.split(',')[1]`);
+    await writeFile(resolve(output, 'coastal-light.png'), Buffer.from(png, 'base64'));
+    return;
+  }
+  if (process.env.PROFILE_STARTUP === '1') {
+    await send('Profiler.enable');
+    await send('Profiler.start');
+  }
+  if (process.env.DELAY_CHARACTER === '1') {
+    await send('Fetch.enable', { patterns: [{ urlPattern: '*/assets/models/adventurer.glb' }] });
+  }
   await send('Page.navigate', { url: process.env.PREVIEW_URL ?? 'http://127.0.0.1:5173/' });
   let ready = false;
   for (let i = 0; i < 100; i++) { if (await evaluate(`!!document.querySelector('canvas')&&!document.querySelector('.scene-loading')`)) { ready = true; break; } await delay(300); }
   if (!ready) { await screenshot('loading-failure'); await writeFile(resolve(output, 'loading-failure.txt'), await evaluate('document.body.innerText')); }
   assert(ready, `Scene did not finish loading: ${errors.join('; ')}`);
+  if (process.env.PROFILE_STARTUP === '1') {
+    const { profile } = await send('Profiler.stop');
+    await writeFile(resolve(output, 'startup.cpuprofile'), JSON.stringify(profile));
+  }
   if(process.env.RESUME_WORKSHOP==='1'){
     // Continue the same isolated QA profile's earned save after an interrupted
     // run. No mission facts, player position or puzzle solution are injected.
@@ -352,6 +418,7 @@ try {
     const resources = performance.getEntriesByType('resource').filter(r => r.name.startsWith(location.origin));
     return {
       sceneReadyObservedMs: performance.now(),
+      firstContentfulPaintMs: performance.getEntriesByName('first-contentful-paint')[0]?.startTime,
       sceneReadyDefinition: 'First poll observing canvas present and loading overlay absent; 300 ms polling resolution. Not time to first input or a user playtime measurement.',
       navigation: navigation ? { domContentLoadedMs: navigation.domContentLoadedEventEnd, loadEventEndMs: navigation.loadEventEnd, transferBytes: navigation.transferSize } : null,
       localResources: resources.map(r => ({ url: r.name, startMs: r.startTime, durationMs: r.duration, transferBytes: r.transferSize, encodedBodyBytes: r.encodedBodySize, decodedBodyBytes: r.decodedBodySize })),
@@ -360,12 +427,42 @@ try {
     };
   })()`);
   const arrival = await screenshot('arrival');
+  const loadedFonts = await evaluate(`document.fonts.ready.then(fonts => Array.from(fonts)
+    .filter(font => font.status === 'loaded').map(font => font.family.replace(/["']/g, '')))`);
+  for (const family of ['Archivo Black', 'Water Brush', 'Source Sans 3']) {
+    assert(loadedFonts.includes(family), 'Missing portfolio typeface: ' + family);
+  }
   const liveDesktop = await captureCanvas('harbor-desktop');
   await verifyHarborFrame(arrival, 'First arrival frame', true);
   await verifyHarborFrame(liveDesktop, 'Desktop WebGL canvas');
+  if (process.env.DELAY_CHARACTER === '1') {
+    assert(heldCharacterRequest, 'Expected a pending character download while the harbor is visible');
+    await click('Start mission');
+    assert(await evaluate(`!!document.querySelector('.scene-loading')`), 'Movement started without the character');
+    await send('Fetch.continueRequest', { requestId: heldCharacterRequest });
+    await waitFor(`!document.querySelector('.scene-loading')`, 'mission after delayed character', 160);
+    await send('Input.dispatchKeyEvent', {type:'keyDown',key:'F3',code:'F3'});
+    await send('Input.dispatchKeyEvent', {type:'keyUp',key:'F3',code:'F3'});
+    await waitFor(`document.querySelector('[data-testid="character-ready"]')?.textContent==='YES'`, 'delayed character mounted');
+    assert.equal(errors.length, 0, errors.join('\n'));
+    console.log('The coast appeared before the character. Starting during the download succeeded.');
+    return;
+  }
+  if (process.env.STARTUP_ONLY === '1') {
+    for (const model of ['citadel-environment.glb', 'adventurer.glb']) {
+      assert.equal(requests.filter(url => url.endsWith('/' + model)).length, 1, model + ' request count');
+    }
+    console.log(JSON.stringify(performanceBaseline.loading));
+    assert.equal(errors.length, 0, errors.join('\n'));
+    return;
+  }
   try {
     await resizeArrival(portrait);
     await screenshot('arrival-mobile');
+    assert(await evaluate(`(() => {
+      const title = document.querySelector('.arrival h1');
+      return title.scrollWidth <= title.clientWidth + 1 && title.clientHeight < parseFloat(getComputedStyle(title).lineHeight) * 1.5;
+    })()`), 'The mobile title wraps or overflows');
     assert(await evaluate(`(()=>{const b=document.querySelector('.arrival .primary');const r=b.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight&&!!document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button.primary');})()`),'Start mission is outside the visible portrait viewport');
     const livePortrait = await captureCanvas('harbor-portrait');
     await verifyHarborFrame(livePortrait, 'Portrait WebGL canvas');
@@ -388,6 +485,11 @@ try {
   assert.equal(await evaluate(`(async()=>{const r=await fetch(${JSON.stringify(quickResume)});return r.status})()`), 200);
   await resizeArrival(portrait); await screenshot('quick-mobile');
   assert(await evaluate(`document.querySelector('.quick-portfolio').getBoundingClientRect().right<=innerWidth`));
+  await resizeArrival({ ...portrait, width: 320, height: 640 });
+  assert(await evaluate(`(() => {
+    const nav = document.querySelector('.quick-nav');
+    return nav.scrollWidth <= nav.clientWidth && [...nav.children].every(button => button.scrollWidth <= button.clientWidth);
+  })()`), 'Quick portfolio navigation clipped on a narrow phone');
   await resizeArrival(desktop);
   await send('Input.dispatchKeyEvent',{type:'keyDown',key:'q',code:'KeyQ'}); await send('Input.dispatchKeyEvent',{type:'keyUp',key:'q',code:'KeyQ'});
   assert.equal(await evaluate(`!!document.querySelector('.quick-portfolio[open]')`), false);
@@ -751,6 +853,7 @@ try {
     await evaluate(`localStorage.removeItem('forgotten-citadel-discoveries-v1')`);
     await send('Page.reload');
     await waitFor(`!!document.querySelector('.arrival')&&!document.querySelector('.scene-loading')`, 'reload summit without legacy pages', 200);
+    assert.equal(await evaluate(`!!document.querySelector('.summit-contact, .at-summit')`), false, 'Finish panel appeared on the start menu');
     await evaluate(`document.querySelector('[aria-label="Open field journal"]').click()`); await click('Contact');
     assert.equal(await evaluate(`!!document.querySelector('[data-testid="locked-chapter"]')`), false, 'Contact locked after restoring completed mission without page cache');
     assert.equal(await evaluate(`document.querySelectorAll('.journal-nav [data-unlocked="true"]').length`), 4);

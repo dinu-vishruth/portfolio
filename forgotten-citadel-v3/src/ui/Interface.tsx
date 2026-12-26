@@ -8,6 +8,7 @@ import { Icon } from './Icons';
 import { TouchControls } from './TouchControls';
 import { clearInput, runtime,interactionView } from '../game/runtime';
 import { QuickPortfolio } from './QuickPortfolio';
+import { PortfolioName } from './PortfolioName';
 import { missionBrief } from '../mission/brief';
 import { interactionTarget } from '../mission/interactions';
 import { TraversalOverlay } from './TraversalOverlay';
@@ -19,7 +20,7 @@ import { nearPlank } from '../mission/progress';
 function Arrival() {
   return <main className="arrival">
     <p className="eyebrow">AI ENGINEERING · AN EXPLORABLE PORTFOLIO</p>
-    <h1>{portfolio.name}</h1>
+    <h1><PortfolioName /></h1>
     <p className="profession">{portfolio.title}</p><div className="gold-rule" />
     <p className="arrival-intro">{portfolio.introduction}</p>
     <p className="arrival-expedition">{missionBrief.game} · {missionBrief.title}<br />Follow the harbor, wake the clock, discover the workshop.</p>
@@ -109,7 +110,9 @@ export function Interface() {
   const plankNearby = target === 'plank';
   const discovery = discoveries.find(d => d.id === target);
   const arrival = state === 'MENU';
-  const summit = cp === 'summit' && unlocked.includes('contact') && !section;
+  // A restored checkpoint is a resume destination while the menu is open.
+  const summit = (state === 'EXPLORING' || state === 'COMPLETED')
+    && cp === 'summit' && unlocked.includes('contact') && !section && !quickOpen;
   useEffect(() => {
     const key = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.repeat || !['KeyQ', 'KeyJ', 'KeyE', 'KeyF'].includes(event.code) || (event.target instanceof HTMLElement && event.target.closest('input, textarea, select, [contenteditable="true"]'))) return;
@@ -142,13 +145,13 @@ export function Interface() {
       <div className="header-actions"><button className="quick-access" aria-label="Open quick portfolio" onClick={() => useGame.getState().openQuick()}><Icon name="code" size={16} /><span>Quick portfolio</span><kbd>Q</kbd></button><button className="sound-toggle" aria-pressed={sound} onClick={() => useGame.setState({ soundEnabled: !sound })}>Sound {sound ? 'on' : 'off'}</button><button aria-label="Open field journal" onClick={() => useGame.getState().openJournal('about')}><Icon name="book" size={18} /><span>Field journal</span><kbd>J</kbd></button>{!arrival && <button className="icon-button" aria-label="Settings and pause" onClick={() => useGame.getState().togglePause()}><Icon name="settings" size={20} /></button>}</div>
     </header>
     {arrival && !section && <Arrival />}
-    {summit && <section className="summit-contact"><p className="eyebrow">THE SUMMIT · A NEW PERSPECTIVE</p><h2>{portfolio.name}</h2><p className="profession">AI Engineer</p><div className="gold-rule" /><h3>Let’s build something together.</h3><p>Every discovery begins with curiosity.</p><ContactLinks compact /></section>}
+    {summit && <section className="summit-contact"><p className="eyebrow">THE SUMMIT · A NEW PERSPECTIVE</p><h2><PortfolioName /></h2><p className="profession">AI Engineer</p><div className="gold-rule" /><h3>Let’s build something together.</h3><p>Every discovery begins with curiosity.</p><ContactLinks compact /></section>}
     <MissionGuidance />
     {!arrival && !section && state === 'EXPLORING' && plankNearby && !placing && <button className="discovery-prompt" onClick={() => useGame.getState().interact('plank')}><kbd>E</kbd><span>Set the timber across<small>The damaged stair</small></span><Icon name="compass" size={22} /></button>}
     {!arrival&&!section&&state==='EXPLORING'&&target==='timber'&&<button className="discovery-prompt" onClick={()=>useGame.getState().interact('timber')} disabled={!journalRead}><kbd>E</kbd><span>{journalRead?'Take the timber':'Read the harbor journal first'}<small>{timberMessage||'Harbor supplies'}</small></span><Icon name="compass" size={22}/></button>}
     {carryingTimber&&!arrival&&!section&&state==='EXPLORING'&&!placing&&<div className="carry-status" role="status">{carryBlocked?'Timber blocked · Back up and turn. Hold C to sidestep.':'Carrying timber · Hold C to sidestep'}</div>}
     {placing && !section && state === 'EXPLORING' && <div className="landmark-notice" role="status">Settling the timber into its supports…</div>}
-    {!arrival && !section && state === 'EXPLORING' && <div className={`aim-reticle ${discovery||specialLabel||target==='timber'||plankNearby ? 'can-inspect' : ''}`} aria-hidden="true" />}
+    {!summit && !section && state === 'EXPLORING' && <div className={`aim-reticle ${discovery||specialLabel||target==='timber'||plankNearby ? 'can-inspect' : ''}`} aria-hidden="true" />}
     {specialLabel&&!section&&state==='EXPLORING'&&!traversing&&<button className="discovery-prompt" onClick={()=>useGame.getState().interact(target)}><kbd>E</kbd><span>{specialLabel}<small>{artifact?'The hidden workshop':target==='clock-crank'?'Test your alignment':'Read the inscription for a clue'}</small></span><Icon name="settings" size={22}/></button>}
     {crankAvailable&&state==='EXPLORING'&&!section&&!traversing&&!quickOpen&&(target?.startsWith('clock-drum-')||target==='projects')&&
       <button className="crank-action" onClick={()=>useGame.getState().turnNearbyCrank()}><kbd>F</kbd> Turn the crank</button>}
@@ -158,10 +161,10 @@ export function Interface() {
     {!arrival && !section && discovery && !summit && !traversing && <button className="discovery-prompt" onClick={() => useGame.getState().interact(discovery.id)}><kbd>E</kbd><span>{discovery.label}<small>{discovery.place}</small></span><Icon name={unlocked.includes(discovery.id) ? 'book' : 'compass'} size={22} /></button>}
     {!arrival && !section && state === 'EXPLORING' && <TraversalOverlay />}
     {!section && <footer className="experience-footer"><div className="desktop-controls"><span><kbd>W A S D</kbd> Move</span><span><Icon name="compass" size={16} />Click to look · Esc to release</span><span><kbd>Space</kbd> Jump</span><span><kbd>J</kbd> Field journal</span></div><span className="inspiration-credit">Inspired by Uncharted</span></footer>}
-    {!arrival && !section && <LandmarkNotice checkpoint={cp} />}
+    {!arrival && !section && cp !== 'summit' && <LandmarkNotice checkpoint={cp} />}
     {debugVisible && !section && <Diagnostics />}
     {!arrival && !section && state === 'EXPLORING' && <TouchControls />}
-    {(state === 'LOADING' || (arrival && !sceneReady)) && <div className="scene-loading" role="status"><span className="loading-orbit" /><span>Preparing the coast…</span></div>}
+    {(state === 'LOADING' || (arrival && !sceneReady)) && <div className="scene-loading" role="status"><span className="loading-orbit" /><span>{sceneReady ? 'Starting mission…' : 'Preparing the coast…'}</span></div>}
     {state === 'RESPAWNING' && <div className="respawning" role="status">Back to familiar ground…</div>}
     {state === 'PAUSED' && <PauseMenu />}
     <FieldJournal />

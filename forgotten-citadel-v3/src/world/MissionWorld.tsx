@@ -6,7 +6,7 @@ import { CitadelAssetLoader } from './assetLoader';
 import { missionCourse } from './mission';
 import { ClockInscription } from './ClockInscription';
 import { HarborReference } from './HarborReference';
-import { damagedStairGeometry, withoutHarborLantern, withoutOldTowerStair, withoutWestBypass } from './harborGeometry';
+import { prepareCoastGeometry } from './harborGeometry';
 import { AdventureTraversal } from './AdventureTraversal';
 import { ArrivalArchitecture } from './ArrivalArchitecture';
 import { ClockMechanism } from './ClockMechanism';
@@ -25,15 +25,10 @@ function Architecture() {
       const tint = /stone|paving|plaster/.test(object.name) ? '#ddd8cb' : /roof/.test(object.name) ? '#e3c3ad' : /rock/.test(object.name) ? '#aeb7ac' : '#ffffff';
       const clone = (source: MeshStandardMaterial) => { const m = source.clone(); m.color.multiply(new Color(tint)); return m; };
       object.material = Array.isArray(object.material) ? object.material.map(clone) : clone(object.material);
-      // The approved export is preserved. Remove only the missing stair
-      // treads from a private geometry clone, using world-space mesh coordinates.
-      if (object.name === 'ENV_paving') {
-        const damaged=damagedStairGeometry(object.geometry);object.geometry=withoutOldTowerStair(damaged);damaged.dispose();
+      if (!root.userData.coastPrepared) {
+        object.geometry = prepareCoastGeometry(object.name, object.geometry);
+        if (object.name === 'ENV_leaves' || object.name === 'ENV_flowers') object.visible = false;
       }
-      if (object.name === 'ENV_iron' || object.name === 'ENV_glow') object.geometry = withoutHarborLantern(object.geometry);
-      const before=object.geometry;object.geometry=withoutWestBypass(before);
-      if(['ENV_paving','ENV_iron','ENV_glow'].includes(object.name))before.dispose();
-      if(object.name==='ENV_leaves'||object.name==='ENV_flowers')object.visible=false;
       if(object.material instanceof MeshStandardMaterial&&object.material.map){
         object.material.map.anisotropy=4;
         if(object.material.normalMap)object.material.normalMap.anisotropy=4;
