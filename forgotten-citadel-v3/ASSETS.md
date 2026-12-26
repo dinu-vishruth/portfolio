@@ -6,9 +6,11 @@ The site serves Latin WOFF2 files from [public/assets/fonts](public/assets/fonts
 
 | Family | Use | Fontsource package |
 | --- | --- | --- |
-| [Archivo Black](https://fontsource.org/fonts/archivo-black) | Titles and headings | `@fontsource/archivo-black@5.3.1` |
-| [Water Brush](https://fontsource.org/fonts/water-brush) | Signature and journal accents | `@fontsource/water-brush@5.3.1` |
+| [Cinzel](https://fontsource.org/fonts/cinzel) | Titles and headings | `@fontsource-variable/cinzel@6.0.0` |
+| [Caveat](https://fontsource.org/fonts/caveat) | Signature and journal accents | `@fontsource-variable/caveat@6.0.0` |
 | [Source Sans 3](https://fontsource.org/fonts/source-sans-3) | Menus, controls and body copy | `@fontsource-variable/source-sans-3@5.3.2` |
+
+Uncharted's own wordmark is bespoke lettering owned by its publisher. It is not licensable, and the closest public lookalike is personal-use only, so neither can ship here. Cinzel is an open inscriptional Roman serif carrying the same excavated-capitals feel, weathered by the existing grain mask.
 
 ## Environment and characters
 

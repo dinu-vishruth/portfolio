@@ -40,7 +40,7 @@ export function PauseMenu() {
     element?.close(); requestAnimationFrame(() => { if (useGame.getState().state === 'EXPLORING' && !useGame.getState().journalSection) document.querySelector('canvas')?.focus({ preventScroll: true }); });
   }; }, []);
   return <dialog ref={dialog} className="pause-panel" aria-labelledby="pause-title" onCancel={e => { e.preventDefault(); useGame.getState().togglePause(); }}>
-    <p className="eyebrow">AT YOUR OWN PACE</p><h2 id="pause-title">Take a moment.</h2><p>The coast will still be here.</p>
+    <h2 id="pause-title">Paused</h2>
     <button autoFocus className="primary" onClick={() => useGame.getState().togglePause()}>Continue exploring</button>
     <button onClick={() => { useGame.getState().togglePause(); useGame.getState().openJournal('about'); }}>Open field journal</button>
     <button onClick={() => useGame.getState().openQuick()}>Quick portfolio</button>
@@ -145,7 +145,7 @@ export function Interface() {
       <div className="header-actions"><button className="quick-access" aria-label="Open quick portfolio" onClick={() => useGame.getState().openQuick()}><Icon name="code" size={16} /><span>Quick portfolio</span><kbd>Q</kbd></button><button className="sound-toggle" aria-pressed={sound} onClick={() => useGame.setState({ soundEnabled: !sound })}>Sound {sound ? 'on' : 'off'}</button><button aria-label="Open field journal" onClick={() => useGame.getState().openJournal('about')}><Icon name="book" size={18} /><span>Field journal</span><kbd>J</kbd></button>{!arrival && <button className="icon-button" aria-label="Settings and pause" onClick={() => useGame.getState().togglePause()}><Icon name="settings" size={20} /></button>}</div>
     </header>
     {arrival && !section && <Arrival />}
-    {summit && <section className="summit-contact"><p className="eyebrow">THE SUMMIT · A NEW PERSPECTIVE</p><h2><PortfolioName /></h2><p className="profession">AI Engineer</p><div className="gold-rule" /><h3>Let’s build something together.</h3><p>Every discovery begins with curiosity.</p><ContactLinks compact /></section>}
+    {summit && <section className="summit-contact"><p className="eyebrow">THE SUMMIT · CONTACT</p><h2><PortfolioName /></h2><p className="profession">{portfolio.title}</p><div className="gold-rule" /><h3>Get in touch.</h3><ContactLinks compact /></section>}
     <MissionGuidance />
     {!arrival && !section && state === 'EXPLORING' && plankNearby && !placing && <button className="discovery-prompt" onClick={() => useGame.getState().interact('plank')}><kbd>E</kbd><span>Set the timber across<small>The damaged stair</small></span><Icon name="compass" size={22} /></button>}
     {!arrival&&!section&&state==='EXPLORING'&&target==='timber'&&<button className="discovery-prompt" onClick={()=>useGame.getState().interact('timber')} disabled={!journalRead}><kbd>E</kbd><span>{journalRead?'Take the timber':'Read the harbor journal first'}<small>{timberMessage||'Harbor supplies'}</small></span><Icon name="compass" size={22}/></button>}

@@ -5,9 +5,9 @@ export type Discovery = { id: JournalSection; label: string; place: string; posi
 
 export const discoveries: Discovery[] = [
   { id: 'about', label: 'Read my story', place: 'The harbor journal', position: { x: -4.2, y: 0, z: 8 }, radius: 3 },
-  { id: 'skills', label: 'Tools of my craft', place: 'The rooftop workshop', position: { x: -8, y: 4, z: -16 }, radius: 3.1 },
+  { id: 'skills', label: 'Read my skills', place: 'The rooftop workshop', position: { x: -8, y: 4, z: -16 }, radius: 3.1 },
   { id: 'projects', label: 'Explore my projects', place: 'The clockmaker’s desk', position: { x: 4.7, y: 4, z: -35 }, radius: 3.2 },
-  { id: 'contact', label: 'Start a conversation', place: 'The citadel summit', position: { x: 3, y: 8, z: -53 }, radius: 3.5 },
+  { id: 'contact', label: 'Get in touch', place: 'The citadel summit', position: { x: 3, y: 8, z: -53 }, radius: 3.5 },
 ];
 
 export function nearbyDiscovery(position: Vec3): Discovery | undefined {

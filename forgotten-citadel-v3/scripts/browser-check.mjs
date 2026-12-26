@@ -429,7 +429,7 @@ try {
   const arrival = await screenshot('arrival');
   const loadedFonts = await evaluate(`document.fonts.ready.then(fonts => Array.from(fonts)
     .filter(font => font.status === 'loaded').map(font => font.family.replace(/["']/g, '')))`);
-  for (const family of ['Archivo Black', 'Water Brush', 'Source Sans 3']) {
+  for (const family of ['Cinzel', 'Caveat', 'Source Sans 3']) {
     assert(loadedFonts.includes(family), 'Missing portfolio typeface: ' + family);
   }
   const liveDesktop = await captureCanvas('harbor-desktop');
@@ -599,7 +599,7 @@ try {
     console.log('Notebook key', await evaluate(`window.__qaLastKey`));
     console.log('Interaction', await evaluate(`document.querySelector('[data-testid="interaction"]')?.textContent`));
     await waitFor(`!!document.querySelector('.field-journal[open]')`, 'E opens the harbor notebook');
-    assert(await evaluate(`document.querySelector('.journal-content').textContent.includes('Curiosity,')`));
+    assert(await evaluate(`document.querySelector('.journal-content').textContent.includes('What I build.')`));
     await closeInWorldJournal();
     await facePoint(-7, 2.3, .4);
     await captureCanvas('harbor-entrance-detail');
@@ -688,7 +688,7 @@ try {
     await facePoint(-9.1, 5.05, -16);
     await waitFor(`!!document.querySelector('.discovery-prompt')`, 'facing rooftop notebook');
     await evaluate(`document.querySelector('.discovery-prompt').click()`); await waitFor(`!!document.querySelector('.field-journal[open]')`, 'rooftop skills journal'); await delay(1200); await screenshot('rooftop-skills');
-    assert(await evaluate(`document.querySelector('.journal-content').textContent.includes('Tools of')`));
+    assert(await evaluate(`document.querySelector('.journal-content').textContent.includes('Sentence-Transformers')`));
     await closeInWorldJournal();
     await faceNorth();
     if (adventureRoute) {

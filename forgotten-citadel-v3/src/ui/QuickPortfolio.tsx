@@ -39,6 +39,6 @@ export function QuickPortfolio() {
     <header className="quick-heading"><div><p className="eyebrow">QUICK PORTFOLIO</p><h2><PortfolioName /></h2><p className="profession">{portfolio.title}</p></div><button ref={close} className="icon-button" aria-label="Close quick portfolio" onClick={() => useGame.getState().closeQuick()}><Icon name="close" /></button></header>
     <nav aria-label="Quick portfolio sections" className="quick-nav">{sections.map(item => <button key={item.id} aria-current={item.id === section ? 'page' : undefined} onClick={() => setSection(item.id)}>{item.label}</button>)}</nav>
     <div className="journal-content quick-content" ref={content}><PortfolioContent section={section} navigate={setSection} /></div>
-    <footer className="quick-bottom"><span>Read at your own pace.</span><button onClick={() => useGame.getState().closeQuick()}><kbd>Q</kbd> Return to expedition</button></footer>
+    <footer className="quick-bottom"><span /><button onClick={() => useGame.getState().closeQuick()}><kbd>Q</kbd> Return to expedition</button></footer>
   </dialog>;
 }

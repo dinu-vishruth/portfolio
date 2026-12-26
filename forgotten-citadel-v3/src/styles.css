@@ -120,3 +120,10 @@ a.action.primary{background:linear-gradient(110deg,#eed4a0,#cba464);color:#26271
   object-fit: cover;
   pointer-events: none;
 }
+.credentials { margin: 1.5rem 0; border-block: 1px solid var(--line); padding: 1.3rem 0; }
+.credentials h3 { font-size: 1.1rem; margin: 0 0 .75rem; }
+.credentials h3:not(:first-child) { margin-top: 1.5rem; }
+.credentials ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .9rem; }
+.credentials li { display: flex; flex-direction: column; gap: .15rem; line-height: 1.5; }
+.credentials strong { font-weight: 600; font-size: .95rem; color: #eddfc0; }
+.credentials span { font-size: .85rem; color: #b9c1b2; }

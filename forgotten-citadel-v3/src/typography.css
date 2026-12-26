@@ -1,12 +1,16 @@
-/* Latin WOFF2 subsets from Fontsource. Each family ships with its OFL license. */
+/* Latin WOFF2 subsets from Fontsource. Each family ships with its OFL license.
+   Uncharted's own wordmark is bespoke lettering owned by its publisher and is
+   not licensable, so the display face is an open inscriptional Roman instead. */
 @font-face {
-  font-family: 'Archivo Black';
-  src: url('/assets/fonts/archivo-black/archivo-black-latin-400-normal.woff2') format('woff2');
+  font-family: 'Cinzel';
+  src: url('/assets/fonts/cinzel/cinzel-latin-wght-normal.woff2') format('woff2');
+  font-weight: 400 900;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Water Brush';
-  src: url('/assets/fonts/water-brush/water-brush-latin-400-normal.woff2') format('woff2');
+  font-family: 'Caveat';
+  src: url('/assets/fonts/caveat/caveat-latin-wght-normal.woff2') format('woff2');
+  font-weight: 400 700;
   font-display: swap;
 }
 @font-face {
@@ -17,17 +21,18 @@
 }
 
 :root {
-  --display: 'Archivo Black', 'Arial Black', sans-serif;
-  --script: 'Water Brush', 'Segoe Script', cursive;
+  --display: 'Cinzel', 'Trajan Pro', Georgia, serif;
+  --script: 'Caveat', 'Segoe Script', cursive;
   --body: 'Source Sans 3', 'Segoe UI', sans-serif;
   font-family: var(--body);
 }
 
 .arrival, .summit-contact, .field-journal, .quick-portfolio { container-type: inline-size; }
+/* Roman capitals need air between them; negative tracking closes their counters. */
 .arrival h1, .summit-contact h2, .quick-heading h2, .brand {
-  font: 400 9.55cqi/1.04 var(--display);
+  font: 700 7.5cqi/1.1 var(--display);
   text-transform: uppercase;
-  letter-spacing: -.045em;
+  letter-spacing: .012em;
   color: #fff6e5;
   text-shadow: 0 2px 4px #10120f80;
 }
@@ -36,17 +41,17 @@
   max-width: none;
 }
 .initials { color: #f06b50; }
-.brand { font-size: .9rem; letter-spacing: .025em; line-height: 1.18; }
-.brand small { font-family: var(--body); font-weight: 600; }
-.quick-heading h2 { font-size: clamp(1.05rem, 4.65vw, 2rem); }
+.brand { font-size: .82rem; letter-spacing: .07em; line-height: 1.18; }
+.brand small { font-family: var(--body); font-weight: 600; letter-spacing: .02em; }
+.quick-heading h2 { font-size: clamp(1rem, 4.1vw, 1.75rem); }
 
 .arrival .profession, .summit-contact .profession, .quick-heading .profession {
   color: #f4d69e;
-  font: 400 clamp(2rem, 8cqi, 3rem)/1.22 var(--script);
+  font: 600 clamp(2rem, 7.4cqi, 2.9rem)/1.24 var(--script);
   letter-spacing: .015em;
   text-shadow: 0 2px 5px #15160ecc;
 }
-.quick-heading .profession { font-size: 1.8rem; }
+.quick-heading .profession { font-size: 1.7rem; }
 .arrival-intro, .summit-contact > p:not(.eyebrow):not(.profession), .journal-content .journal-lead,
 .engineer-note, .cipher-riddle, .inscription, .respawning {
   font-family: var(--body);
@@ -63,23 +68,24 @@
 .arrival-actions > .primary { font-size: 1rem; }
 .journal-heading h2, .locked-chapter h2, .pause-panel h2, .failure h2, .traversal-overlay h2 {
   font-family: var(--display);
-  letter-spacing: -.035em;
-  line-height: 1.13;
+  font-weight: 700;
+  letter-spacing: .005em;
+  line-height: 1.2;
   overflow-wrap: anywhere;
 }
-.journal-heading h2 { font-size: clamp(1.85rem, 3.25vw, 2.7rem); }
-.journal-heading em { font: 400 1.17em/1.2 var(--script); letter-spacing: 0; }
+.journal-heading h2 { font-size: clamp(1.6rem, 2.8vw, 2.3rem); }
+.journal-heading em { font: 500 1.17em/1.2 var(--script); letter-spacing: 0; }
 h3, .case-study h4 { font-family: var(--body); font-weight: 650; }
 
 @media (max-width: 700px) {
-  .brand { font-size: .75rem; }
-  .quick-heading .profession { font-size: 1.45rem; }
+  .brand { font-size: .72rem; }
+  .quick-heading .profession { font-size: 1.4rem; }
   .quick-nav button, .journal-nav button { font-size: .8rem; letter-spacing: .02em; }
   .arrival-intro { font-size: 1rem; line-height: 1.45; }
 }
 @container (max-width: 440px) {
   .journal-nav button { flex-direction: column; font-size: .8rem; padding-inline: .15rem; letter-spacing: .02em; }
-  .locked-chapter h2 { font-size: 1.85rem; }
+  .locked-chapter h2 { font-size: 1.6rem; }
 }
 @container (max-width: 335px) {
   .quick-nav, .journal-nav { display: grid; grid-template-columns: 1fr 1fr; }

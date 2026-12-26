@@ -26,9 +26,17 @@ export function ContactLinks({ compact = false }: { compact?: boolean }) {
 
 function About({ navigate }: { navigate: (section: JournalSection) => void }) {
   return <>
-    <div className="journal-heading"><p className="eyebrow">A LITTLE ABOUT THE BUILDER</p><h2>Curiosity,<br /><em>put to work.</em></h2></div>
+    <div className="journal-heading"><p className="eyebrow">ABOUT</p><h2>What I build.</h2></div>
     <p className="journal-lead">{portfolio.introduction}</p>
-    <p>My work brings together AI, full-stack development, and computer vision. I’m interested in making useful ideas feel clear and approachable, from a study tool to a real-time browser application.</p>
+    <p>I designed and deployed a multi-agent retrieval-augmented generation platform on the Groq API, with sentence-transformer embeddings and ChromaDB vector search. My work covers prompt engineering, semantic retrieval and LLM-based output verification, served behind REST APIs with authentication and role-based access.</p>
+    <div className="credentials">
+      <h3>Education</h3>
+      <ul>{portfolio.education.map(item => <li key={item.qualification}>
+        <strong>{item.qualification}</strong><span>{item.institution}</span><span>{item.detail} · {item.period}</span>
+      </li>)}</ul>
+      <h3>Certificates</h3>
+      <ul>{portfolio.certifications.map(item => <li key={item}><strong>{item}</strong></li>)}</ul>
+    </div>
     <div className="story-note"><Icon name="compass" size={27} /><div><h3>A portfolio you can explore.</h3><p>Follow the harbor steps to my skills, look inside the clock tower for my projects, and find a place to connect at the summit.</p></div></div>
     <p className="journal-note">Each discovery adds a page to this journal. Follow the clues to uncover the rest of my work.</p>
     <button className="text-button" onClick={() => navigate('projects')}>Explore my projects</button>
@@ -36,14 +44,8 @@ function About({ navigate }: { navigate: (section: JournalSection) => void }) {
 }
 
 function Skills({ navigate }: { navigate: (section: JournalSection) => void }) {
-  const groups = [
-    { title: 'AI & Vision', icon: 'chip', items: portfolio.skills.ai },
-    { title: 'Full Stack', icon: 'layers', items: portfolio.skills.fullStack },
-    { title: 'Data & Deployment', icon: 'database', items: portfolio.skills.dataAndDeployment },
-  ];
-  return <><div className="journal-heading"><p className="eyebrow">THE ROOFTOP WORKSHOP</p><h2>Tools of my craft</h2></div>
-    <p>The technologies behind the things I build.</p>
-    <div className="skill-groups">{groups.map(group => <section className="skill-group" key={group.title}><span className="skill-icon"><Icon name={group.icon} size={27} /></span><div><h3>{group.title}</h3><ul className="skill-tags">{group.items.map(item => <li key={item}>{item}</li>)}</ul></div></section>)}</div>
+  return <><div className="journal-heading"><p className="eyebrow">THE ROOFTOP WORKSHOP</p><h2>Skills</h2></div>
+    <div className="skill-groups">{portfolio.skills.map(group => <section className="skill-group" key={group.title}><span className="skill-icon"><Icon name={group.icon} size={27} /></span><div><h3>{group.title}</h3><ul className="skill-tags">{group.items.map(item => <li key={item}>{item}</li>)}</ul></div></section>)}</div>
     <button className="text-button" onClick={() => navigate('projects')}>See them in my projects</button>
   </>;
 }
@@ -71,8 +73,8 @@ function Projects() {
 }
 
 function Contact() {
-  return <><div className="journal-heading"><p className="eyebrow">A CONVERSATION STARTS HERE</p><h2>Let’s build<br /><em>something together.</em></h2></div>
-    <p className="journal-lead">Every discovery begins with curiosity.</p><p>Have an idea, an opportunity, or a question about my work? I’d love to hear from you.</p>
+  return <><div className="journal-heading"><p className="eyebrow">CONTACT</p><h2>Get in touch.</h2></div>
+    <p className="journal-lead">A final-year B.E. Computer Science (Cyber Security) student seeking a Generative AI engineer role, to build LLM applications, RAG pipelines and agentic systems.</p>
     <ContactLinks /><a className="email-address" href={`mailto:${portfolio.contact.email}`}>{portfolio.contact.email}</a>
   </>;
 }
