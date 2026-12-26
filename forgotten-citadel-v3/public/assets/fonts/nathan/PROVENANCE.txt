@@ -1,0 +1,13 @@
+Nathan (Medium) -- nathan.ttf
+
+Supplied by the site owner on 2026-12-26 as the reference typeface for the
+whole portfolio. The name table credits "Joannavu" and carries no license
+entry, no vendor URL and no designer URL.
+
+The file ships no license terms, so redistribution rights are unverified.
+The owner asked for this face across the whole site with that known.
+
+Glyph coverage is 62 codepoints: A-Z, a-z, space, comma, period, apostrophe,
+underscore, tilde. It has no digits and almost no punctuation, so
+Source Sans 3 remains in the stack purely as a per-character fallback for
+what this font cannot draw.

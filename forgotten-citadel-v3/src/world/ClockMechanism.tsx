@@ -9,6 +9,7 @@ import { CRANK_SECONDS, crankAngle, mechanismPose } from '../mission/mechanism';
 import { summitGate } from './mission';
 import { CLOCK_CRANK,CLOCK_DRUMS } from './workshopLayout';
 import { createArtBuilder } from './harborArt';
+import { useFontReady, WORLD_FONT } from './canvasFont';
 
 function symbolAtlas() {
   const canvas=document.createElement('canvas');canvas.width=1024;canvas.height=256;const c=canvas.getContext('2d')!;
@@ -19,9 +20,9 @@ function symbolAtlas() {
     if(n===0) {c.beginPath();c.arc(x,106,28,0,Math.PI*2);c.fill();for(let i=0;i<8;i++){const a=i*Math.PI/4;c.beginPath();c.moveTo(x+Math.sin(a)*40,106+Math.cos(a)*40);c.lineTo(x+Math.sin(a)*59,106+Math.cos(a)*59);c.stroke();}}
     if(n===1) {c.beginPath();c.arc(x-7,106,48,0,Math.PI*2);c.fill();c.fillStyle='#29302b';c.beginPath();c.arc(x+17,91,43,0,Math.PI*2);c.fill();c.fillStyle='#e0c184';}
     if(n===2) {c.beginPath();c.moveTo(x,45);c.lineTo(x+20,109);c.lineTo(x,167);c.lineTo(x-20,109);c.closePath();c.stroke();c.beginPath();c.moveTo(x-59,106);c.lineTo(x+59,106);c.stroke();}
-    c.textAlign='center';c.font='25px Georgia';c.fillText(['SUN','MOON','COMPASS'][n],x,221);
+    c.textAlign='center';c.font=`25px ${WORLD_FONT}`;c.fillText(['SUN','MOON','COMPASS'][n],x,221);
   }
-  c.textAlign='center';c.font='28px Georgia';c.fillText('TURN',896,112);c.font='19px sans-serif';c.fillText('THE CRANK',896,154);
+  c.textAlign='center';c.font=`28px ${WORLD_FONT}`;c.fillText('TURN',896,112);c.font=`19px ${WORLD_FONT}`;c.fillText('THE CRANK',896,154);
   const texture=new CanvasTexture(canvas);texture.colorSpace=SRGBColorSpace;return texture;
 }
 function panelTile(tile:number,width:number,height:number) { const g=new PlaneGeometry(width,height),uv=g.getAttribute('uv');for(let i=0;i<uv.count;i++)uv.setX(i,(uv.getX(i)+tile)/4);return g; }
@@ -40,6 +41,7 @@ function gearGeometry(radius:number,teeth:number) {
 export function ClockMechanism({stone,wood,iron}:{stone:Material;wood:Material;iron:Material}) {
   const opened=useGame(s=>s.mechanism.opened), door=useRef<Group>(null), drum0=useRef<Group>(null), drum1=useRef<Group>(null), drum2=useRef<Group>(null), gearA=useRef<Group>(null),gearB=useRef<Group>(null),bell=useRef<Group>(null),dust=useRef<Points>(null),chains=useRef<InstancedMesh>(null);
   const handle=useRef<Group>(null),turn=useRef({serial:-1,elapsed:CRANK_SECONDS,accepted:false});
+  const fontReady=useFontReady();
   const art=useMemo(()=>{
     const atlas=symbolAtlas(),mats={stone:stone.clone() as MeshStandardMaterial,wood:wood.clone() as MeshStandardMaterial,iron:iron.clone() as MeshStandardMaterial,brass:new MeshStandardMaterial({color:'#bfa16a',metalness:.65,roughness:.48})};
     Object.values(mats).forEach(m=>{m.vertexColors=true;});
@@ -56,7 +58,7 @@ export function ClockMechanism({stone,wood,iron}:{stone:Material;wood:Material;i
     const points=new BufferGeometry();points.setAttribute('position',new BufferAttribute(new Float32Array(48*3),3));
     return {atlas,mats,base:b.finish('ClockHousing'),leaf:leaf.finish('StoneDoor'),rotor,symbols,ga,gb,crank,points,chain:new TorusGeometry(.065,.013,6,10),linkPose:new Object3D(),
       emblem:new MeshStandardMaterial({map:atlas,roughness:.8,metalness:.15}),bronze:new MeshStandardMaterial({color:'#b49a65',metalness:.65,roughness:.48})};
-  },[stone,wood,iron]);
+  },[stone,wood,iron,fontReady]);
   useEffect(()=>()=>{art.base.dispose();art.leaf.dispose();for(const g of [art.rotor,art.symbols,art.ga,art.gb,art.crank,art.points,art.chain])g.dispose();art.atlas.dispose();art.emblem.dispose();art.bronze.dispose();Object.values(art.mats).forEach(m=>m.dispose());},[art]);
   useFrame((_,dt)=>{
     if(turn.current.serial!==runtime.presentation.serial){

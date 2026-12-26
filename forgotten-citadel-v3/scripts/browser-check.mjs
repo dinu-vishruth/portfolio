@@ -429,7 +429,7 @@ try {
   const arrival = await screenshot('arrival');
   const loadedFonts = await evaluate(`document.fonts.ready.then(fonts => Array.from(fonts)
     .filter(font => font.status === 'loaded').map(font => font.family.replace(/["']/g, '')))`);
-  for (const family of ['Cinzel', 'Caveat', 'Source Sans 3']) {
+  for (const family of ['Nathan', 'Source Sans 3']) {
     assert(loadedFonts.includes(family), 'Missing portfolio typeface: ' + family);
   }
   const liveDesktop = await captureCanvas('harbor-desktop');

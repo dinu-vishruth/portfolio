@@ -1,16 +1,11 @@
-/* Latin WOFF2 subsets from Fontsource. Each family ships with its OFL license.
-   Uncharted's own wordmark is bespoke lettering owned by its publisher and is
-   not licensable, so the display face is an open inscriptional Roman instead. */
+/* Nathan is the site's typeface, supplied by the owner. It carries 62 glyphs:
+   A-Z, a-z, space, comma, period, apostrophe, underscore, tilde. It has no
+   digits and almost no punctuation, so Source Sans 3 follows it in every stack
+   as a per-character fallback for figures, colons, hyphens and brackets.
+   See public/assets/fonts/nathan/PROVENANCE.txt. */
 @font-face {
-  font-family: 'Cinzel';
-  src: url('/assets/fonts/cinzel/cinzel-latin-wght-normal.woff2') format('woff2');
-  font-weight: 400 900;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Caveat';
-  src: url('/assets/fonts/caveat/caveat-latin-wght-normal.woff2') format('woff2');
-  font-weight: 400 700;
+  font-family: 'Nathan';
+  src: url('/assets/fonts/nathan/nathan.ttf') format('truetype');
   font-display: swap;
 }
 @font-face {
@@ -21,18 +16,29 @@
 }
 
 :root {
-  --display: 'Cinzel', 'Trajan Pro', Georgia, serif;
-  --script: 'Caveat', 'Segoe Script', cursive;
-  --body: 'Source Sans 3', 'Segoe UI', sans-serif;
-  font-family: var(--body);
+  --display: 'Nathan', 'Source Sans 3', 'Segoe UI', sans-serif;
+  --script: var(--display);
+  --body: var(--display);
+  font-family: var(--display);
+}
+
+/* Everything that sets a face anywhere in the app resolves to the same one. */
+body, button, select, input, a, kbd, h1, h2, h3, h4, h5, h6, p, li, dt, dd,
+summary, label, small, strong, em, td, th, legend, textarea, option,
+.profession, .arrival-intro, .journal-lead, .engineer-note, .cipher-riddle,
+.inscription, .respawning, .case-study h4, .debug, .quick-nav button,
+.journal-nav button, .arrival-actions > .primary, .pause-panel > button {
+  font-family: var(--display);
 }
 
 .arrival, .summit-contact, .field-journal, .quick-portfolio { container-type: inline-size; }
-/* Roman capitals need air between them; negative tracking closes their counters. */
+/* Nathan is a wide script face: "Dinuvishruth NV" measures 14.1 ems set as
+   written and 21.9 ems in capitals, so the old uppercase treatment overflowed
+   a phone column and lost legibility. Sentence case matches the reference
+   image's own lettering, and 6.6cqi keeps the full name on one line at 390px. */
 .arrival h1, .summit-contact h2, .quick-heading h2, .brand {
-  font: 700 7.5cqi/1.1 var(--display);
-  text-transform: uppercase;
-  letter-spacing: .012em;
+  font: 400 6.6cqi/1.25 var(--display);
+  letter-spacing: .01em;
   color: #fff6e5;
   text-shadow: 0 2px 4px #10120f80;
 }
@@ -41,51 +47,57 @@
   max-width: none;
 }
 .initials { color: #f06b50; }
-.brand { font-size: .82rem; letter-spacing: .07em; line-height: 1.18; }
-.brand small { font-family: var(--body); font-weight: 600; letter-spacing: .02em; }
-.quick-heading h2 { font-size: clamp(1rem, 4.1vw, 1.75rem); }
+.brand { font-size: .8rem; letter-spacing: .03em; line-height: 1.4; }
+.brand small { font-weight: 400; letter-spacing: .02em; }
+.quick-heading h2 { font-size: clamp(1.05rem, 4.3vw, 1.85rem); }
 
 .arrival .profession, .summit-contact .profession, .quick-heading .profession {
   color: #f4d69e;
-  font: 600 clamp(2rem, 7.4cqi, 2.9rem)/1.24 var(--script);
-  letter-spacing: .015em;
+  font: 400 clamp(1.75rem, 6.4cqi, 2.6rem)/1.26 var(--display);
+  letter-spacing: .02em;
   text-shadow: 0 2px 5px #15160ecc;
 }
-.quick-heading .profession { font-size: 1.7rem; }
+.quick-heading .profession { font-size: 1.5rem; }
 .arrival-intro, .summit-contact > p:not(.eyebrow):not(.profession), .journal-content .journal-lead,
 .engineer-note, .cipher-riddle, .inscription, .respawning {
-  font-family: var(--body);
   font-style: normal;
 }
-.arrival-intro { font-size: clamp(1.05rem, 1.35vw, 1.2rem); line-height: 1.5; }
-.eyebrow { font-weight: 700; }
+/* Nathan has a small x-height for its cap height, so body copy needs a touch
+   more size and line height than a conventional text face at the same rem. */
+.arrival-intro { font-size: clamp(1.1rem, 1.4vw, 1.25rem); line-height: 1.6; }
+.journal-content p, .journal-content li { line-height: 1.8; }
+/* Wide letterforms plus wide tracking overflowed the eyebrow and the buttons,
+   so both keep their emphasis from case and weight rather than from spacing. */
+.eyebrow { font-weight: 400; letter-spacing: .08em; }
 .arrival-actions > .primary, .quick-nav button, .journal-nav button, .pause-panel > button {
-  font-family: var(--body);
-  text-transform: uppercase;
-  font-weight: 700;
-  letter-spacing: .065em;
+  letter-spacing: .02em;
 }
-.arrival-actions > .primary { font-size: 1rem; }
+.arrival-actions > .primary { font-size: 1.05rem; }
 .journal-heading h2, .locked-chapter h2, .pause-panel h2, .failure h2, .traversal-overlay h2 {
-  font-family: var(--display);
-  font-weight: 700;
-  letter-spacing: .005em;
-  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: .015em;
+  line-height: 1.22;
   overflow-wrap: anywhere;
 }
-.journal-heading h2 { font-size: clamp(1.6rem, 2.8vw, 2.3rem); }
-.journal-heading em { font: 500 1.17em/1.2 var(--script); letter-spacing: 0; }
-h3, .case-study h4 { font-family: var(--body); font-weight: 650; }
+.journal-heading h2 { font-size: clamp(1.7rem, 2.9vw, 2.4rem); }
+.journal-heading em { font-size: 1.1em; letter-spacing: .015em; }
+h3, .case-study h4 { font-weight: 400; }
+/* Figures fall back to Source Sans 3, so keep the diagnostics columns aligned. */
+.debug { font-variant-numeric: tabular-nums; }
 
 @media (max-width: 700px) {
-  .brand { font-size: .72rem; }
-  .quick-heading .profession { font-size: 1.4rem; }
-  .quick-nav button, .journal-nav button { font-size: .8rem; letter-spacing: .02em; }
-  .arrival-intro { font-size: 1rem; line-height: 1.45; }
+  /* "THE FORGOTTEN CITADEL" measures 28 ems in this face, so at phone width it
+     wraps whatever size it takes. Keep it to two tight lines clear of the
+     buttons instead of three that run underneath them. */
+  .brand { font-size: .62rem; letter-spacing: 0; line-height: 1.3; }
+  .arrival > .eyebrow { font-size: .68rem; letter-spacing: .03em; margin-bottom: .6rem; }
+  .quick-heading .profession { font-size: 1.3rem; }
+  .quick-nav button, .journal-nav button { font-size: .82rem; letter-spacing: .03em; }
+  .arrival-intro { font-size: 1.05rem; line-height: 1.55; }
 }
 @container (max-width: 440px) {
-  .journal-nav button { flex-direction: column; font-size: .8rem; padding-inline: .15rem; letter-spacing: .02em; }
-  .locked-chapter h2 { font-size: 1.6rem; }
+  .journal-nav button { flex-direction: column; font-size: .82rem; padding-inline: .15rem; letter-spacing: .02em; }
+  .locked-chapter h2 { font-size: 1.7rem; }
 }
 @container (max-width: 335px) {
   .quick-nav, .journal-nav { display: grid; grid-template-columns: 1fr 1fr; }

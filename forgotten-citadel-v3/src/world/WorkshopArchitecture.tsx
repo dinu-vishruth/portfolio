@@ -1,10 +1,12 @@
 import { useEffect, useMemo } from 'react';
 import { CanvasTexture, MeshStandardMaterial, SRGBColorSpace, type Material } from 'three';
 import { createArtBuilder } from './harborArt';
+import { useFontReady, WORLD_FONT } from './canvasFont';
 import { ARTIFACTS, workshopCourse } from './workshopLayout';
 import { portfolio } from '../portfolio/content';
 
 export function WorkshopArchitecture({ stone, wood, iron }: { stone: Material; wood: Material; iron: Material }) {
+  const fontReady = useFontReady();
   const art = useMemo(() => {
     const plaster=(stone as MeshStandardMaterial).clone(); plaster.color.set('#c3b69b');plaster.normalScale.set(.1,.1);
     const mats={stone:stone.clone() as MeshStandardMaterial,wood:wood.clone() as MeshStandardMaterial,iron:iron.clone() as MeshStandardMaterial,
@@ -53,10 +55,10 @@ export function WorkshopArchitecture({ stone, wood, iron }: { stone: Material; w
   },[stone,wood,iron]);
   const labels=useMemo(()=>ARTIFACTS.map(a=>{
     const canvas=document.createElement('canvas');canvas.width=768;canvas.height=192;const c=canvas.getContext('2d')!;
-    c.fillStyle='#25302d';c.fillRect(0,0,768,192);c.strokeStyle='#ad9160';c.strokeRect(8,8,752,176);c.fillStyle='#eee0bf';c.textAlign='center';c.font='32px Georgia';c.fillText(portfolio.projects[a.index].name,384,75);
-    c.fillStyle='#c7bfa8';c.font='22px sans-serif';c.fillText(['Study material into practice','Browser vision and alertness','Inventory, orders and forecasts'][a.index],384,125);
+    c.fillStyle='#25302d';c.fillRect(0,0,768,192);c.strokeStyle='#ad9160';c.strokeRect(8,8,752,176);c.fillStyle='#eee0bf';c.textAlign='center';c.font=`32px ${WORLD_FONT}`;c.fillText(portfolio.projects[a.index].name,384,75);
+    c.fillStyle='#c7bfa8';c.font=`22px ${WORLD_FONT}`;c.fillText(['Study material into practice','Browser vision and alertness','Inventory, orders and forecasts'][a.index],384,125);
     const t=new CanvasTexture(canvas);t.colorSpace=SRGBColorSpace;return t;
-  }),[]);
+  }),[fontReady]);
   useEffect(()=>()=>{art.dispose();Object.values(art.mats).forEach(m=>m.dispose());},[art]);
   useEffect(()=>()=>labels.forEach(t=>t.dispose()),[labels]);
   return <>
